@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/connectivity_plus-Swift.h</key>
 		<data>
-		Rb7CKYdlADmIHGtBuiKpmcZF8J4=
+		lMWoYohrJrxIv/U1kWq4EgEyP+0=
 		</data>
 		<key>Headers/connectivity_plus-umbrella.h</key>
 		<data>
@@ -14,55 +14,55 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		LPSdr4kRe4MgnrVXPUhaT1jlNF4=
+		OQwNXlXxW06DqvhiZn7hYR9viUw=
 		</data>
 		<key>Modules/connectivity_plus.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		ZItfBrdmpKteNEXSlUZAsgAPL+Q=
+		74IXlUlVCYOlCGmvEB050azHljk=
 		</data>
 		<key>Modules/connectivity_plus.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		UvrH9C/XIciXXbrUsDRZtZZncVY=
+		5O+8aMhdX9smezfCWekRpepB870=
 		</data>
 		<key>Modules/connectivity_plus.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		T7FhuQr3SFP2WfTI+cKG/DMK8HA=
+		1zFR0anfLWJcx4XTndi5I1BvOGA=
 		</data>
 		<key>Modules/connectivity_plus.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		lIo/QnyU3TzDkPy5Q3uf2wEd2Pc=
+		KYiqXP3szuTJLEF8zm3DqcfKJ0M=
 		</data>
 		<key>Modules/connectivity_plus.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		DHHOeRx1pmvC4uwx/JtGBfWYM/I=
+		R3bLQFqoewbG/dvKyEgH18VZZVE=
 		</data>
 		<key>Modules/connectivity_plus.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		lIo/QnyU3TzDkPy5Q3uf2wEd2Pc=
+		KYiqXP3szuTJLEF8zm3DqcfKJ0M=
 		</data>
 		<key>Modules/connectivity_plus.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		/zeuqzJOiMZtHEI4+rvEvOVjCgs=
+		kejPYKcKFUpTyjvrnelhJ0FHucA=
 		</data>
 		<key>Modules/connectivity_plus.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		T7FhuQr3SFP2WfTI+cKG/DMK8HA=
+		1zFR0anfLWJcx4XTndi5I1BvOGA=
 		</data>
 		<key>Modules/connectivity_plus.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		rsTFqWywdNYsKWDySlEUux6yP5c=
+		xULhfSyX/WFpvLw5LzCa9HCmQus=
 		</data>
 		<key>Modules/connectivity_plus.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		otz+V7L2Oi2X/bsQnexA4/AELqA=
+		87SlnfPpszaWhv4MtlTEqRPhalg=
 		</data>
 		<key>Modules/connectivity_plus.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		rsTFqWywdNYsKWDySlEUux6yP5c=
+		xULhfSyX/WFpvLw5LzCa9HCmQus=
 		</data>
 		<key>Modules/connectivity_plus.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		qy++y3eMH8R7OYxKKKBxT5Xso+s=
+		DaI6OEbkOyxzymV9S92JDHwWHAk=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		</data>
 		<key>connectivity_plus_privacy.bundle/Info.plist</key>
 		<data>
-		o0vd0JkTGL1S3OJ4KEE1a2r0YsU=
+		6sA7rJLu0QTazn1HdBDLLDbqBKY=
 		</data>
 		<key>connectivity_plus_privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -83,7 +83,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			J1kZjYUiu7/fH8Dj2cO318Fed6NCVT7SI4IHBn4U3Io=
+			vPmFtd8hLHwjGlZ+ZJNPy4IjJm6derwaNbLPF4qh9zo=
 			</data>
 		</dict>
 		<key>Headers/connectivity_plus-umbrella.h</key>
@@ -97,84 +97,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kHAP1XGHKouTGIbgjQK1AmAW9uxapauCZYc7loI2SpY=
+			D3OFgKdN97aYSM3k8HpCPDGjUjcEoZm2/g4mJJ2oElg=
 			</data>
 		</dict>
 		<key>Modules/connectivity_plus.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XCbFsbdGGfUIpaQC/cEa+6xtwpitLZGj/e80QWxJXXc=
+			jI9JBtFotjFhqKzaRQTaPVefILx5NaYCwVJaHpfjetM=
 			</data>
 		</dict>
 		<key>Modules/connectivity_plus.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ySaEBk11XIFiuLkjQ3ByKgTH0J7C+xOqLcewURXntoY=
+			CL+OfEgng7NhR3HNILMUXrQORZVdAzROMMCXOSd03Cc=
 			</data>
 		</dict>
 		<key>Modules/connectivity_plus.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			y2MKtcNoRoTWZSY1SGgDWpboFT3FVDHL32G00kLC0dg=
+			QBvFS79kpen4BaNQEdp3LS4q2Fs3XLM+el/4ocPnG4c=
 			</data>
 		</dict>
 		<key>Modules/connectivity_plus.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PXCgu4HZknX/NyoRtN+mK2LA1OD75GSLjpwXVMoTJ+Y=
+			z4MUE921DdqyrD7JKToC6UfF6qnSaCq6y9iIvlG5ecA=
 			</data>
 		</dict>
 		<key>Modules/connectivity_plus.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			y2MKtcNoRoTWZSY1SGgDWpboFT3FVDHL32G00kLC0dg=
+			QBvFS79kpen4BaNQEdp3LS4q2Fs3XLM+el/4ocPnG4c=
 			</data>
 		</dict>
 		<key>Modules/connectivity_plus.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			U6H2R/ArrPsupySgibKZNNR34DpiAqvTDLie+OA0iH8=
+			yxEDoxgOM3w1Ncn8O5gGj8MEpeG+TJ9qn5QC/4qvHt0=
 			</data>
 		</dict>
 		<key>Modules/connectivity_plus.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ySaEBk11XIFiuLkjQ3ByKgTH0J7C+xOqLcewURXntoY=
+			CL+OfEgng7NhR3HNILMUXrQORZVdAzROMMCXOSd03Cc=
 			</data>
 		</dict>
 		<key>Modules/connectivity_plus.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			faJlIPdEMIw4NUuZmtmvEsHOl7YgfmLtjtDwX6MNipY=
+			YVENN5rld+eM2QLEXBVsSGiZnpv1L7Kbmzqbr7IRdeg=
 			</data>
 		</dict>
 		<key>Modules/connectivity_plus.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WOBRNANDpxtrxvVsv7A500tUAaSgWvvbwkeCmxt2558=
+			pgJfAYHwTb+W6HCXTatRdRVxXRgqUP7ZGI+fDFu24qc=
 			</data>
 		</dict>
 		<key>Modules/connectivity_plus.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			faJlIPdEMIw4NUuZmtmvEsHOl7YgfmLtjtDwX6MNipY=
+			YVENN5rld+eM2QLEXBVsSGiZnpv1L7Kbmzqbr7IRdeg=
 			</data>
 		</dict>
 		<key>Modules/connectivity_plus.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KiF2SVSmSLPenMwnl5DcOdClhIGUYMEAc7yEN2Lf41k=
+			WPFd69cObrLB7o9DG29RNSk4Gbwsm6dplZmRSeIMyos=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -188,7 +188,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iJSceej/3mTw8HCr1xb0uZG9gwpMQad7pT061EDRK7s=
+			BrT0eL2tSOa8VMkARX0A4wQek+bo4DYXZnAj1VxhXlU=
 			</data>
 		</dict>
 		<key>connectivity_plus_privacy.bundle/PrivacyInfo.xcprivacy</key>

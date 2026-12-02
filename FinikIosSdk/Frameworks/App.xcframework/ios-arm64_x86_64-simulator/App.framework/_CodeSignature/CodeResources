@@ -6,15 +6,11 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		T7ae0s1yqPVdrLK0y5gqABVb1PU=
+		6atUMHapXBAKrnXZp7Z2tEWckm0=
 		</data>
 		<key>flutter_assets/AssetManifest.bin</key>
 		<data>
-		1Og5CDi+FfmKqKHNZ/hqMsNDaCY=
-		</data>
-		<key>flutter_assets/AssetManifest.json</key>
-		<data>
-		TPFTTDso1T5ECzBwfReT9NxAdeI=
+		jOFdOclmA4m3NI3rs6CuRtTXcSw=
 		</data>
 		<key>flutter_assets/FontManifest.json</key>
 		<data>
@@ -22,11 +18,11 @@
 		</data>
 		<key>flutter_assets/NOTICES.Z</key>
 		<data>
-		fFCeceLGAh82prLKE+WxOrNHKJs=
+		C22XLPjb03znoivK9Dp5v/xtpa8=
 		</data>
 		<key>flutter_assets/NativeAssetsManifest.json</key>
 		<data>
-		re4p7E8rPLLsN+wzaPN/+AVpXTY=
+		KiK0+PQTtqIIBqlR5f21zedU3SM=
 		</data>
 		<key>flutter_assets/fonts/MaterialIcons-Regular.otf</key>
 		<data>
@@ -124,6 +120,10 @@
 		<data>
 		gLrYZvAm5ARzZcKsGyUBIItJ+p0=
 		</data>
+		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_card.svg</key>
+		<data>
+		C74nTf4tY6+mAnqNGcVO/mlKADU=
+		</data>
 		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_content_copy.svg</key>
 		<data>
 		eLHba3SwZOPoBvQ+ApV+LuLorLc=
@@ -164,9 +164,9 @@
 		<data>
 		6GCzkexqVNWGDFP4bYrxBv55AQ8=
 		</data>
-		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_qr_code_add.svg</key>
+		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_qr_code_print.svg</key>
 		<data>
-		xINW+eC2Pl3Q7Tdln6JKnZFfklA=
+		nkNFKVkBn40v2vf38wLY/ULXEhY=
 		</data>
 		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_refresh.svg</key>
 		<data>
@@ -180,17 +180,21 @@
 		<data>
 		1XZ7G3yU+t1Ms39UfinerisZC7Q=
 		</data>
-		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_visa.svg</key>
-		<data>
-		ByNUQtvFbqUUhZ8WCQGd+/9wQjQ=
-		</data>
 		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_whatsapp.svg</key>
 		<data>
 		+BhtTdZpkDgN6GkQGmsI+Rzk1yA=
 		</data>
+		<key>flutter_assets/packages/material_ui/shaders/ink_sparkle.frag</key>
+		<data>
+		rliV4wEoshXOIZn56y6twNMDKwU=
+		</data>
 		<key>flutter_assets/shaders/ink_sparkle.frag</key>
 		<data>
-		VvTF10G1gIeea4aI0DhJjCjHgXQ=
+		rliV4wEoshXOIZn56y6twNMDKwU=
+		</data>
+		<key>flutter_assets/shaders/stretch_effect.frag</key>
+		<data>
+		oF3vzikJfeSpIcWLzeBHGrs5u+w=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -199,14 +203,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UdEzQiPbTUol+3PzJ4UuR+0935Lpp5ErMIA3MiPoMXc=
-			</data>
-		</dict>
-		<key>flutter_assets/AssetManifest.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			M1w4GHElrYOUf/Fab5dltKi5C/8d4eZyySuJjJZkdKI=
+			yUfFzcQdzMqqyFzDtXKIzPkllZ1iKEQdTDLImq2ndhc=
 			</data>
 		</dict>
 		<key>flutter_assets/FontManifest.json</key>
@@ -220,14 +217,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OQtbr7Ed/+1lutn7CYpPcNJDlFN5GOBWbMIqNvlokjw=
+			tThVV3Ja7Lwjd45pOGk/987GExO1i04IwNWJnU83SFo=
 			</data>
 		</dict>
 		<key>flutter_assets/NativeAssetsManifest.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lUijHkoEgTXB2U+Rkyi/tirix7s8q5ZVfHlB2ql3dss=
+			/pLlplCFI+AokHJDkjlyDEDwd/Y7atov0vQN5/SHuZI=
 			</data>
 		</dict>
 		<key>flutter_assets/fonts/MaterialIcons-Regular.otf</key>
@@ -398,6 +395,13 @@
 			k8S269eo14dcz8jEplwMp0JNVWqRNrBSx8sobMuyJ7M=
 			</data>
 		</dict>
+		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_card.svg</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			hJdNv+25QzjVRNJA3K2qGigghjYNQQE1Qmn5R/xEJ4I=
+			</data>
+		</dict>
 		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_content_copy.svg</key>
 		<dict>
 			<key>hash2</key>
@@ -468,11 +472,11 @@
 			oGF+5T9kRhMs/Mql1ubIeLI8cwLmjOij5N1OUJ8UdzE=
 			</data>
 		</dict>
-		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_qr_code_add.svg</key>
+		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_qr_code_print.svg</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/n9dWOlxcQRIeBitGbF694T5/5aNsplg0WRYqmzwi4o=
+			GFrb0bcQ1mhqjCA1CLelkvO5FW4CjsTAtXxpSEBHNPM=
 			</data>
 		</dict>
 		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_refresh.svg</key>
@@ -496,13 +500,6 @@
 			jPp5vznWyz05Pbkn7E67x1aE3Lox56Gx4CTgKv2DJ/k=
 			</data>
 		</dict>
-		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_visa.svg</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			VSbdBo2I8rT151+f/APL8IFGDBTvrlAactEVOJmmI7Q=
-			</data>
-		</dict>
 		<key>flutter_assets/packages/finik_sdk/assets/svg/ic_whatsapp.svg</key>
 		<dict>
 			<key>hash2</key>
@@ -510,11 +507,25 @@
 			bh/3SJ2bRMqBMhS5fxvzYCeSVc0WEl9SYnHCW7/mBnU=
 			</data>
 		</dict>
+		<key>flutter_assets/packages/material_ui/shaders/ink_sparkle.frag</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			CK6hCuswZNUJ+Sa7iiMBC5ILlfRmF+T9t8lcHG1Pvus=
+			</data>
+		</dict>
 		<key>flutter_assets/shaders/ink_sparkle.frag</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TGVjYgE+Oyl6guvhhPPrWfynkxkJeFjSzSLsQqn7Q3M=
+			CK6hCuswZNUJ+Sa7iiMBC5ILlfRmF+T9t8lcHG1Pvus=
+			</data>
+		</dict>
+		<key>flutter_assets/shaders/stretch_effect.frag</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Ic3y7MmxE2cfsihiDZUuuuDxAqeKOanfibbr32rsMVo=
 			</data>
 		</dict>
 	</dict>

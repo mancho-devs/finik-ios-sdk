@@ -469,6 +469,130 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "webview_flutter_wkwebview"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ColorProxyAPIDelegate",
+        "printedName": "ColorProxyAPIDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "pigeonDefaultConstructor",
+            "printedName": "pigeonDefaultConstructor(pigeonApi:red:green:blue:alpha:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIColor",
+                "printedName": "UIKit.UIColor",
+                "usr": "c:objc(cs)UIColor"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PigeonApiUIColor",
+                "printedName": "webview_flutter_wkwebview.PigeonApiUIColor",
+                "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25webview_flutter_wkwebview21ColorProxyAPIDelegateC24pigeonDefaultConstructor0G3Api3red5green4blue5alphaSo7UIColorCAA06PigeonjO0C_S4dtKF",
+            "mangledName": "$s25webview_flutter_wkwebview21ColorProxyAPIDelegateC24pigeonDefaultConstructor0G3Api3red5green4blue5alphaSo7UIColorCAA06PigeonjO0C_S4dtKF",
+            "moduleName": "webview_flutter_wkwebview",
+            "isOpen": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ColorProxyAPIDelegate",
+                "printedName": "webview_flutter_wkwebview.ColorProxyAPIDelegate",
+                "usr": "s:25webview_flutter_wkwebview21ColorProxyAPIDelegateC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:25webview_flutter_wkwebview21ColorProxyAPIDelegateCACycfc",
+            "mangledName": "$s25webview_flutter_wkwebview21ColorProxyAPIDelegateCACycfc",
+            "moduleName": "webview_flutter_wkwebview",
+            "implicit": true,
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:25webview_flutter_wkwebview21ColorProxyAPIDelegateC",
+        "mangledName": "$s25webview_flutter_wkwebview21ColorProxyAPIDelegateC",
+        "moduleName": "webview_flutter_wkwebview",
+        "isOpen": true,
+        "declAttributes": [
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "PigeonApiDelegateUIColor",
+            "printedName": "PigeonApiDelegateUIColor",
+            "usr": "s:25webview_flutter_wkwebview24PigeonApiDelegateUIColorP",
+            "mangledName": "$s25webview_flutter_wkwebview24PigeonApiDelegateUIColorP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "webview_flutter_wkwebview",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
         "kind": "TypeDecl",
         "name": "ErrorProxyAPIDelegate",
         "printedName": "ErrorProxyAPIDelegate",
@@ -845,6 +969,271 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "PlatformViewImpl",
+        "printedName": "PlatformViewImpl",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "uiView",
+            "printedName": "uiView",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WeakStorage",
+                "printedName": "UIKit.UIView?"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview16PlatformViewImplC02uiE0So6UIViewCSgvp",
+            "mangledName": "$s25webview_flutter_wkwebview16PlatformViewImplC02uiE0So6UIViewCSgvp",
+            "moduleName": "webview_flutter_wkwebview",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "ReferenceOwnership",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 0,
+            "ownership": 1,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIView?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIView",
+                        "printedName": "UIKit.UIView",
+                        "usr": "c:objc(cs)UIView"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview16PlatformViewImplC02uiE0So6UIViewCSgvg",
+                "mangledName": "$s25webview_flutter_wkwebview16PlatformViewImplC02uiE0So6UIViewCSgvg",
+                "moduleName": "webview_flutter_wkwebview",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIView?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIView",
+                        "printedName": "UIKit.UIView",
+                        "usr": "c:objc(cs)UIView"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview16PlatformViewImplC02uiE0So6UIViewCSgvs",
+                "mangledName": "$s25webview_flutter_wkwebview16PlatformViewImplC02uiE0So6UIViewCSgvs",
+                "moduleName": "webview_flutter_wkwebview",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview16PlatformViewImplC02uiE0So6UIViewCSgvM",
+                "mangledName": "$s25webview_flutter_wkwebview16PlatformViewImplC02uiE0So6UIViewCSgvM",
+                "moduleName": "webview_flutter_wkwebview",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(uiView:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PlatformViewImpl",
+                "printedName": "webview_flutter_wkwebview.PlatformViewImpl",
+                "usr": "c:@M@webview_flutter_wkwebview@objc(cs)PlatformViewImpl"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:25webview_flutter_wkwebview16PlatformViewImplC02uiE0ACSo6UIViewC_tcfc",
+            "mangledName": "$s25webview_flutter_wkwebview16PlatformViewImplC02uiE0ACSo6UIViewC_tcfc",
+            "moduleName": "webview_flutter_wkwebview",
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "view",
+            "printedName": "view()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@webview_flutter_wkwebview@objc(cs)PlatformViewImpl(im)view",
+            "mangledName": "$s25webview_flutter_wkwebview16PlatformViewImplC4viewSo6UIViewCyF",
+            "moduleName": "webview_flutter_wkwebview",
+            "isOpen": true,
+            "objc_name": "view",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PlatformViewImpl",
+                "printedName": "webview_flutter_wkwebview.PlatformViewImpl",
+                "usr": "c:@M@webview_flutter_wkwebview@objc(cs)PlatformViewImpl"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@webview_flutter_wkwebview@objc(cs)PlatformViewImpl(im)init",
+            "mangledName": "$s25webview_flutter_wkwebview16PlatformViewImplCACycfc",
+            "moduleName": "webview_flutter_wkwebview",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@webview_flutter_wkwebview@objc(cs)PlatformViewImpl",
+        "mangledName": "$s25webview_flutter_wkwebview16PlatformViewImplC",
+        "moduleName": "webview_flutter_wkwebview",
+        "isOpen": true,
+        "declAttributes": [
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "FlutterViewFactory",
         "printedName": "FlutterViewFactory",
         "children": [
@@ -894,211 +1283,6 @@
                   "Final"
                 ],
                 "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "TypeDecl",
-            "name": "PlatformViewImpl",
-            "printedName": "PlatformViewImpl",
-            "children": [
-              {
-                "kind": "Var",
-                "name": "uiView",
-                "printedName": "uiView",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIView",
-                    "printedName": "UIKit.UIView",
-                    "usr": "c:objc(cs)UIView"
-                  }
-                ],
-                "declKind": "Var",
-                "usr": "s:25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplC02uiE0So6UIViewCvp",
-                "mangledName": "$s25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplC02uiE0So6UIViewCvp",
-                "moduleName": "webview_flutter_wkwebview",
-                "declAttributes": [
-                  "Final",
-                  "HasStorage"
-                ],
-                "fixedbinaryorder": 0,
-                "isLet": true,
-                "hasStorage": true,
-                "accessors": [
-                  {
-                    "kind": "Accessor",
-                    "name": "Get",
-                    "printedName": "Get()",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "UIView",
-                        "printedName": "UIKit.UIView",
-                        "usr": "c:objc(cs)UIView"
-                      }
-                    ],
-                    "declKind": "Accessor",
-                    "usr": "s:25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplC02uiE0So6UIViewCvg",
-                    "mangledName": "$s25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplC02uiE0So6UIViewCvg",
-                    "moduleName": "webview_flutter_wkwebview",
-                    "implicit": true,
-                    "declAttributes": [
-                      "Final"
-                    ],
-                    "accessorKind": "get"
-                  }
-                ]
-              },
-              {
-                "kind": "Constructor",
-                "name": "init",
-                "printedName": "init(uiView:)",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "PlatformViewImpl",
-                    "printedName": "webview_flutter_wkwebview.FlutterViewFactory.PlatformViewImpl",
-                    "usr": "s:25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplC"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIView",
-                    "printedName": "UIKit.UIView",
-                    "usr": "c:objc(cs)UIView"
-                  }
-                ],
-                "declKind": "Constructor",
-                "usr": "s:25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplC02uiE0AESo6UIViewC_tcfc",
-                "mangledName": "$s25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplC02uiE0AESo6UIViewC_tcfc",
-                "moduleName": "webview_flutter_wkwebview",
-                "init_kind": "Designated"
-              },
-              {
-                "kind": "Function",
-                "name": "view",
-                "printedName": "view()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIView",
-                    "printedName": "UIKit.UIView",
-                    "usr": "c:objc(cs)UIView"
-                  }
-                ],
-                "declKind": "Func",
-                "usr": "s:25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplC4viewSo6UIViewCyF",
-                "mangledName": "$s25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplC4viewSo6UIViewCyF",
-                "moduleName": "webview_flutter_wkwebview",
-                "isOpen": true,
-                "objc_name": "view",
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "funcSelfKind": "NonMutating"
-              },
-              {
-                "kind": "Constructor",
-                "name": "init",
-                "printedName": "init()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "PlatformViewImpl",
-                    "printedName": "webview_flutter_wkwebview.FlutterViewFactory.PlatformViewImpl",
-                    "usr": "s:25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplC"
-                  }
-                ],
-                "declKind": "Constructor",
-                "usr": "s:25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplCAEycfc",
-                "mangledName": "$s25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplCAEycfc",
-                "moduleName": "webview_flutter_wkwebview",
-                "overriding": true,
-                "implicit": true,
-                "objc_name": "init",
-                "declAttributes": [
-                  "Dynamic",
-                  "ObjC",
-                  "Override"
-                ],
-                "init_kind": "Designated"
-              }
-            ],
-            "declKind": "Class",
-            "usr": "s:25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplC",
-            "mangledName": "$s25webview_flutter_wkwebview18FlutterViewFactoryC08PlatformE4ImplC",
-            "moduleName": "webview_flutter_wkwebview",
-            "isOpen": true,
-            "declAttributes": [
-              "ObjC"
-            ],
-            "superclassUsr": "c:objc(cs)NSObject",
-            "superclassNames": [
-              "ObjectiveC.NSObject"
-            ],
-            "conformances": [
-              {
-                "kind": "Conformance",
-                "name": "_KeyValueCodingAndObserving",
-                "printedName": "_KeyValueCodingAndObserving",
-                "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-                "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-              },
-              {
-                "kind": "Conformance",
-                "name": "_KeyValueCodingAndObservingPublishing",
-                "printedName": "_KeyValueCodingAndObservingPublishing",
-                "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-                "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-              },
-              {
-                "kind": "Conformance",
-                "name": "CVarArg",
-                "printedName": "CVarArg",
-                "usr": "s:s7CVarArgP",
-                "mangledName": "$ss7CVarArgP"
-              },
-              {
-                "kind": "Conformance",
-                "name": "Copyable",
-                "printedName": "Copyable",
-                "usr": "s:s8CopyableP",
-                "mangledName": "$ss8CopyableP"
-              },
-              {
-                "kind": "Conformance",
-                "name": "CustomDebugStringConvertible",
-                "printedName": "CustomDebugStringConvertible",
-                "usr": "s:s28CustomDebugStringConvertibleP",
-                "mangledName": "$ss28CustomDebugStringConvertibleP"
-              },
-              {
-                "kind": "Conformance",
-                "name": "CustomStringConvertible",
-                "printedName": "CustomStringConvertible",
-                "usr": "s:s23CustomStringConvertibleP",
-                "mangledName": "$ss23CustomStringConvertibleP"
-              },
-              {
-                "kind": "Conformance",
-                "name": "Equatable",
-                "printedName": "Equatable",
-                "usr": "s:SQ",
-                "mangledName": "$sSQ"
-              },
-              {
-                "kind": "Conformance",
-                "name": "Escapable",
-                "printedName": "Escapable",
-                "usr": "s:s9EscapableP",
-                "mangledName": "$ss9EscapableP"
-              },
-              {
-                "kind": "Conformance",
-                "name": "Hashable",
-                "printedName": "Hashable",
-                "usr": "s:SH",
-                "mangledName": "$sSH"
               }
             ]
           },
@@ -1998,6 +2182,76 @@
             "declKind": "Func",
             "usr": "s:25webview_flutter_wkwebview31HTTPCookieStoreProxyAPIDelegateC9setCookie9pigeonApi0J8Instance6cookie10completionyAA06Pigeonk12WKHTTPCookieE0C_So0pE0CSo12NSHTTPCookieCys6ResultOyyts5Error_pGctF",
             "mangledName": "$s25webview_flutter_wkwebview31HTTPCookieStoreProxyAPIDelegateC9setCookie9pigeonApi0J8Instance6cookie10completionyAA06Pigeonk12WKHTTPCookieE0C_So0pE0CSo12NSHTTPCookieCys6ResultOyyts5Error_pGctF",
+            "moduleName": "webview_flutter_wkwebview",
+            "isOpen": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getAllCookies",
+            "printedName": "getAllCookies(pigeonApi:pigeonInstance:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PigeonApiWKHTTPCookieStore",
+                "printedName": "webview_flutter_wkwebview.PigeonApiWKHTTPCookieStore",
+                "usr": "s:25webview_flutter_wkwebview26PigeonApiWKHTTPCookieStoreC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKHTTPCookieStore",
+                "printedName": "WebKit.WKHTTPCookieStore",
+                "usr": "c:objc(cs)WKHTTPCookieStore"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<[Foundation.HTTPCookie], any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<[Foundation.HTTPCookie], any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Foundation.HTTPCookie]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "HTTPCookie",
+                            "printedName": "Foundation.HTTPCookie",
+                            "usr": "c:objc(cs)NSHTTPCookie"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25webview_flutter_wkwebview31HTTPCookieStoreProxyAPIDelegateC13getAllCookies9pigeonApi0K8Instance10completionyAA06Pigeonl12WKHTTPCookieE0C_So0pE0Cys6ResultOySaySo12NSHTTPCookieCGs5Error_pGctF",
+            "mangledName": "$s25webview_flutter_wkwebview31HTTPCookieStoreProxyAPIDelegateC13getAllCookies9pigeonApi0K8Instance10completionyAA06Pigeonl12WKHTTPCookieE0C_So0pE0Cys6ResultOySaySo12NSHTTPCookieCGs5Error_pGctF",
             "moduleName": "webview_flutter_wkwebview",
             "isOpen": true,
             "funcSelfKind": "NonMutating"
@@ -3898,6 +4152,43 @@
             "funcSelfKind": "NonMutating"
           },
           {
+            "kind": "Function",
+            "name": "setJavaScriptCanOpenWindowsAutomatically",
+            "printedName": "setJavaScriptCanOpenWindowsAutomatically(pigeonApi:pigeonInstance:enabled:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PigeonApiWKPreferences",
+                "printedName": "webview_flutter_wkwebview.PigeonApiWKPreferences",
+                "usr": "s:25webview_flutter_wkwebview22PigeonApiWKPreferencesC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKPreferences",
+                "printedName": "WebKit.WKPreferences",
+                "usr": "c:objc(cs)WKPreferences"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25webview_flutter_wkwebview27PreferencesProxyAPIDelegateC40setJavaScriptCanOpenWindowsAutomatically9pigeonApi0N8Instance7enabledyAA06PigeonO13WKPreferencesC_So0S0CSbtKF",
+            "mangledName": "$s25webview_flutter_wkwebview27PreferencesProxyAPIDelegateC40setJavaScriptCanOpenWindowsAutomatically9pigeonApi0N8Instance7enabledyAA06PigeonO13WKPreferencesC_So0S0CSbtKF",
+            "moduleName": "webview_flutter_wkwebview",
+            "isOpen": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init()",
@@ -5227,6 +5518,31 @@
             "declKind": "Func",
             "usr": "s:25webview_flutter_wkwebview16ProxyAPIDelegateC23pigeonApiSecCertificateyAA06PigeonghI0CAA013WebKitLibraryjdG9RegistrarCF",
             "mangledName": "$s25webview_flutter_wkwebview16ProxyAPIDelegateC23pigeonApiSecCertificateyAA06PigeonghI0CAA013WebKitLibraryjdG9RegistrarCF",
+            "moduleName": "webview_flutter_wkwebview",
+            "isOpen": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "pigeonApiUIColor",
+            "printedName": "pigeonApiUIColor(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PigeonApiUIColor",
+                "printedName": "webview_flutter_wkwebview.PigeonApiUIColor",
+                "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WebKitLibraryPigeonProxyApiRegistrar",
+                "printedName": "webview_flutter_wkwebview.WebKitLibraryPigeonProxyApiRegistrar",
+                "usr": "s:25webview_flutter_wkwebview36WebKitLibraryPigeonProxyApiRegistrarC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25webview_flutter_wkwebview16ProxyAPIDelegateC16pigeonApiUIColoryAA06PigeongH0CAA013WebKitLibraryidG9RegistrarCF",
+            "mangledName": "$s25webview_flutter_wkwebview16ProxyAPIDelegateC16pigeonApiUIColoryAA06PigeongH0CAA013WebKitLibraryidG9RegistrarCF",
             "moduleName": "webview_flutter_wkwebview",
             "isOpen": true,
             "funcSelfKind": "NonMutating"
@@ -8669,21 +8985,21 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Swift.Int64?",
+                "printedName": "UIKit.UIColor?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Int64",
-                    "printedName": "Swift.Int64",
-                    "usr": "s:s5Int64V"
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
                   }
                 ],
                 "usr": "s:Sq"
               }
             ],
             "declKind": "Func",
-            "usr": "s:25webview_flutter_wkwebview22UIViewProxyAPIDelegateC18setBackgroundColor9pigeonApi0J8Instance5valueyAA06PigeonkD0C_So0D0Cs5Int64VSgtKF",
-            "mangledName": "$s25webview_flutter_wkwebview22UIViewProxyAPIDelegateC18setBackgroundColor9pigeonApi0J8Instance5valueyAA06PigeonkD0C_So0D0Cs5Int64VSgtKF",
+            "usr": "s:25webview_flutter_wkwebview22UIViewProxyAPIDelegateC18setBackgroundColor9pigeonApi0J8Instance5valueyAA06PigeonkD0C_So0D0CSo7UIColorCSgtKF",
+            "mangledName": "$s25webview_flutter_wkwebview22UIViewProxyAPIDelegateC18setBackgroundColor9pigeonApi0J8Instance5valueyAA06PigeonkD0C_So0D0CSo7UIColorCSgtKF",
             "moduleName": "webview_flutter_wkwebview",
             "isOpen": true,
             "throwing": true,
@@ -10722,6 +11038,80 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "WebKitLibraryPigeonInternal",
+        "printedName": "WebKitLibraryPigeonInternal",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "isNullish",
+            "printedName": "isNullish(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25webview_flutter_wkwebview27WebKitLibraryPigeonInternalO9isNullishySbypSgFZ",
+            "mangledName": "$s25webview_flutter_wkwebview27WebKitLibraryPigeonInternalO9isNullishySbypSgFZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:25webview_flutter_wkwebview27WebKitLibraryPigeonInternalO",
+        "mangledName": "$s25webview_flutter_wkwebview27WebKitLibraryPigeonInternalO",
+        "moduleName": "webview_flutter_wkwebview",
+        "isEnumExhaustive": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "WebKitLibraryPigeonInternalFinalizerDelegate",
         "printedName": "WebKitLibraryPigeonInternalFinalizerDelegate",
         "children": [
@@ -12732,6 +13122,37 @@
           },
           {
             "kind": "Function",
+            "name": "pigeonApiUIColor",
+            "printedName": "pigeonApiUIColor(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PigeonApiUIColor",
+                "printedName": "webview_flutter_wkwebview.PigeonApiUIColor",
+                "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WebKitLibraryPigeonProxyApiRegistrar",
+                "printedName": "webview_flutter_wkwebview.WebKitLibraryPigeonProxyApiRegistrar",
+                "usr": "s:25webview_flutter_wkwebview36WebKitLibraryPigeonProxyApiRegistrarC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25webview_flutter_wkwebview35WebKitLibraryPigeonProxyApiDelegateP06pigeonI7UIColoryAA0giL0CAA0defghI9RegistrarCF",
+            "mangledName": "$s25webview_flutter_wkwebview35WebKitLibraryPigeonProxyApiDelegateP06pigeonI7UIColoryAA0giL0CAA0defghI9RegistrarCF",
+            "moduleName": "webview_flutter_wkwebview",
+            "genericSig": "<τ_0_0 where τ_0_0 : webview_flutter_wkwebview.WebKitLibraryPigeonProxyApiDelegate>",
+            "sugared_genericSig": "<Self where Self : webview_flutter_wkwebview.WebKitLibraryPigeonProxyApiDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "pigeonApiURLResponse",
             "printedName": "pigeonApiURLResponse(_:)",
             "children": [
@@ -13415,6 +13836,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.KeyValueObservingOptions]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KeyValueObservingOptions",
+                    "printedName": "webview_flutter_wkwebview.KeyValueObservingOptions",
+                    "usr": "s:25webview_flutter_wkwebview24KeyValueObservingOptionsO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview24KeyValueObservingOptionsO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview24KeyValueObservingOptionsO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.KeyValueObservingOptions]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KeyValueObservingOptions",
+                        "printedName": "webview_flutter_wkwebview.KeyValueObservingOptions",
+                        "usr": "s:25webview_flutter_wkwebview24KeyValueObservingOptionsO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview24KeyValueObservingOptionsO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview24KeyValueObservingOptionsO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -13429,24 +13910,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.KeyValueObservingOptions]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KeyValueObservingOptions",
+                        "printedName": "webview_flutter_wkwebview.KeyValueObservingOptions",
+                        "usr": "s:25webview_flutter_wkwebview24KeyValueObservingOptionsO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -13479,17 +13983,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -13774,6 +14285,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.KeyValueChange]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KeyValueChange",
+                    "printedName": "webview_flutter_wkwebview.KeyValueChange",
+                    "usr": "s:25webview_flutter_wkwebview14KeyValueChangeO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview14KeyValueChangeO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview14KeyValueChangeO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.KeyValueChange]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KeyValueChange",
+                        "printedName": "webview_flutter_wkwebview.KeyValueChange",
+                        "usr": "s:25webview_flutter_wkwebview14KeyValueChangeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview14KeyValueChangeO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview14KeyValueChangeO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -13788,24 +14359,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.KeyValueChange]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KeyValueChange",
+                        "printedName": "webview_flutter_wkwebview.KeyValueChange",
+                        "usr": "s:25webview_flutter_wkwebview14KeyValueChangeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -13838,17 +14432,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -14174,6 +14775,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.KeyValueChangeKey]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KeyValueChangeKey",
+                    "printedName": "webview_flutter_wkwebview.KeyValueChangeKey",
+                    "usr": "s:25webview_flutter_wkwebview014KeyValueChangeD0O"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview014KeyValueChangeD0O8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview014KeyValueChangeD0O8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.KeyValueChangeKey]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KeyValueChangeKey",
+                        "printedName": "webview_flutter_wkwebview.KeyValueChangeKey",
+                        "usr": "s:25webview_flutter_wkwebview014KeyValueChangeD0O"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview014KeyValueChangeD0O8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview014KeyValueChangeD0O8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -14188,24 +14849,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.KeyValueChangeKey]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KeyValueChangeKey",
+                        "printedName": "webview_flutter_wkwebview.KeyValueChangeKey",
+                        "usr": "s:25webview_flutter_wkwebview014KeyValueChangeD0O"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -14238,17 +14922,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -14451,6 +15142,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.UserScriptInjectionTime]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UserScriptInjectionTime",
+                    "printedName": "webview_flutter_wkwebview.UserScriptInjectionTime",
+                    "usr": "s:25webview_flutter_wkwebview23UserScriptInjectionTimeO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview23UserScriptInjectionTimeO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview23UserScriptInjectionTimeO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.UserScriptInjectionTime]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UserScriptInjectionTime",
+                        "printedName": "webview_flutter_wkwebview.UserScriptInjectionTime",
+                        "usr": "s:25webview_flutter_wkwebview23UserScriptInjectionTimeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview23UserScriptInjectionTimeO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview23UserScriptInjectionTimeO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -14465,24 +15216,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.UserScriptInjectionTime]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UserScriptInjectionTime",
+                        "printedName": "webview_flutter_wkwebview.UserScriptInjectionTime",
+                        "usr": "s:25webview_flutter_wkwebview23UserScriptInjectionTimeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -14515,17 +15289,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -14769,6 +15550,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.AudiovisualMediaType]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudiovisualMediaType",
+                    "printedName": "webview_flutter_wkwebview.AudiovisualMediaType",
+                    "usr": "s:25webview_flutter_wkwebview20AudiovisualMediaTypeO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview20AudiovisualMediaTypeO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview20AudiovisualMediaTypeO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.AudiovisualMediaType]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudiovisualMediaType",
+                        "printedName": "webview_flutter_wkwebview.AudiovisualMediaType",
+                        "usr": "s:25webview_flutter_wkwebview20AudiovisualMediaTypeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview20AudiovisualMediaTypeO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview20AudiovisualMediaTypeO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -14783,24 +15624,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.AudiovisualMediaType]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudiovisualMediaType",
+                        "printedName": "webview_flutter_wkwebview.AudiovisualMediaType",
+                        "usr": "s:25webview_flutter_wkwebview20AudiovisualMediaTypeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -14833,17 +15697,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -15251,6 +16122,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.WebsiteDataType]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WebsiteDataType",
+                    "printedName": "webview_flutter_wkwebview.WebsiteDataType",
+                    "usr": "s:25webview_flutter_wkwebview15WebsiteDataTypeO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview15WebsiteDataTypeO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview15WebsiteDataTypeO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.WebsiteDataType]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "WebsiteDataType",
+                        "printedName": "webview_flutter_wkwebview.WebsiteDataType",
+                        "usr": "s:25webview_flutter_wkwebview15WebsiteDataTypeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview15WebsiteDataTypeO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview15WebsiteDataTypeO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -15265,24 +16196,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.WebsiteDataType]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "WebsiteDataType",
+                        "printedName": "webview_flutter_wkwebview.WebsiteDataType",
+                        "usr": "s:25webview_flutter_wkwebview15WebsiteDataTypeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -15315,17 +16269,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -15528,6 +16489,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.NavigationActionPolicy]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NavigationActionPolicy",
+                    "printedName": "webview_flutter_wkwebview.NavigationActionPolicy",
+                    "usr": "s:25webview_flutter_wkwebview22NavigationActionPolicyO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview22NavigationActionPolicyO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview22NavigationActionPolicyO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.NavigationActionPolicy]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NavigationActionPolicy",
+                        "printedName": "webview_flutter_wkwebview.NavigationActionPolicy",
+                        "usr": "s:25webview_flutter_wkwebview22NavigationActionPolicyO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview22NavigationActionPolicyO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview22NavigationActionPolicyO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -15542,24 +16563,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.NavigationActionPolicy]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NavigationActionPolicy",
+                        "printedName": "webview_flutter_wkwebview.NavigationActionPolicy",
+                        "usr": "s:25webview_flutter_wkwebview22NavigationActionPolicyO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -15592,17 +16636,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -15805,6 +16856,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.NavigationResponsePolicy]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NavigationResponsePolicy",
+                    "printedName": "webview_flutter_wkwebview.NavigationResponsePolicy",
+                    "usr": "s:25webview_flutter_wkwebview24NavigationResponsePolicyO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview24NavigationResponsePolicyO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview24NavigationResponsePolicyO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.NavigationResponsePolicy]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NavigationResponsePolicy",
+                        "printedName": "webview_flutter_wkwebview.NavigationResponsePolicy",
+                        "usr": "s:25webview_flutter_wkwebview24NavigationResponsePolicyO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview24NavigationResponsePolicyO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview24NavigationResponsePolicyO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -15819,24 +16930,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.NavigationResponsePolicy]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NavigationResponsePolicy",
+                        "printedName": "webview_flutter_wkwebview.NavigationResponsePolicy",
+                        "usr": "s:25webview_flutter_wkwebview24NavigationResponsePolicyO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -15869,17 +17003,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -16574,6 +17715,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.HttpCookiePropertyKey]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "HttpCookiePropertyKey",
+                    "printedName": "webview_flutter_wkwebview.HttpCookiePropertyKey",
+                    "usr": "s:25webview_flutter_wkwebview21HttpCookiePropertyKeyO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview21HttpCookiePropertyKeyO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview21HttpCookiePropertyKeyO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.HttpCookiePropertyKey]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "HttpCookiePropertyKey",
+                        "printedName": "webview_flutter_wkwebview.HttpCookiePropertyKey",
+                        "usr": "s:25webview_flutter_wkwebview21HttpCookiePropertyKeyO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview21HttpCookiePropertyKeyO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview21HttpCookiePropertyKeyO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -16588,24 +17789,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.HttpCookiePropertyKey]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "HttpCookiePropertyKey",
+                        "printedName": "webview_flutter_wkwebview.HttpCookiePropertyKey",
+                        "usr": "s:25webview_flutter_wkwebview21HttpCookiePropertyKeyO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -16638,17 +17862,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -17015,6 +18246,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.NavigationType]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NavigationType",
+                    "printedName": "webview_flutter_wkwebview.NavigationType",
+                    "usr": "s:25webview_flutter_wkwebview14NavigationTypeO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview14NavigationTypeO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview14NavigationTypeO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.NavigationType]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NavigationType",
+                        "printedName": "webview_flutter_wkwebview.NavigationType",
+                        "usr": "s:25webview_flutter_wkwebview14NavigationTypeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview14NavigationTypeO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview14NavigationTypeO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -17029,24 +18320,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.NavigationType]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NavigationType",
+                        "printedName": "webview_flutter_wkwebview.NavigationType",
+                        "usr": "s:25webview_flutter_wkwebview14NavigationTypeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -17079,17 +18393,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -17292,6 +18613,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.PermissionDecision]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PermissionDecision",
+                    "printedName": "webview_flutter_wkwebview.PermissionDecision",
+                    "usr": "s:25webview_flutter_wkwebview18PermissionDecisionO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview18PermissionDecisionO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview18PermissionDecisionO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.PermissionDecision]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PermissionDecision",
+                        "printedName": "webview_flutter_wkwebview.PermissionDecision",
+                        "usr": "s:25webview_flutter_wkwebview18PermissionDecisionO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview18PermissionDecisionO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview18PermissionDecisionO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -17306,24 +18687,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.PermissionDecision]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PermissionDecision",
+                        "printedName": "webview_flutter_wkwebview.PermissionDecision",
+                        "usr": "s:25webview_flutter_wkwebview18PermissionDecisionO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -17356,17 +18760,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -17610,6 +19021,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.MediaCaptureType]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MediaCaptureType",
+                    "printedName": "webview_flutter_wkwebview.MediaCaptureType",
+                    "usr": "s:25webview_flutter_wkwebview16MediaCaptureTypeO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview16MediaCaptureTypeO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview16MediaCaptureTypeO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.MediaCaptureType]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MediaCaptureType",
+                        "printedName": "webview_flutter_wkwebview.MediaCaptureType",
+                        "usr": "s:25webview_flutter_wkwebview16MediaCaptureTypeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview16MediaCaptureTypeO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview16MediaCaptureTypeO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -17624,24 +19095,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.MediaCaptureType]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MediaCaptureType",
+                        "printedName": "webview_flutter_wkwebview.MediaCaptureType",
+                        "usr": "s:25webview_flutter_wkwebview16MediaCaptureTypeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -17674,17 +19168,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -17969,6 +19470,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.UrlSessionAuthChallengeDisposition]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UrlSessionAuthChallengeDisposition",
+                    "printedName": "webview_flutter_wkwebview.UrlSessionAuthChallengeDisposition",
+                    "usr": "s:25webview_flutter_wkwebview34UrlSessionAuthChallengeDispositionO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview34UrlSessionAuthChallengeDispositionO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview34UrlSessionAuthChallengeDispositionO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.UrlSessionAuthChallengeDisposition]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UrlSessionAuthChallengeDisposition",
+                        "printedName": "webview_flutter_wkwebview.UrlSessionAuthChallengeDisposition",
+                        "usr": "s:25webview_flutter_wkwebview34UrlSessionAuthChallengeDispositionO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview34UrlSessionAuthChallengeDispositionO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview34UrlSessionAuthChallengeDispositionO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -17983,24 +19544,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.UrlSessionAuthChallengeDisposition]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UrlSessionAuthChallengeDisposition",
+                        "printedName": "webview_flutter_wkwebview.UrlSessionAuthChallengeDisposition",
+                        "usr": "s:25webview_flutter_wkwebview34UrlSessionAuthChallengeDispositionO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -18033,17 +19617,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -18287,6 +19878,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.UrlCredentialPersistence]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UrlCredentialPersistence",
+                    "printedName": "webview_flutter_wkwebview.UrlCredentialPersistence",
+                    "usr": "s:25webview_flutter_wkwebview24UrlCredentialPersistenceO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview24UrlCredentialPersistenceO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview24UrlCredentialPersistenceO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.UrlCredentialPersistence]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UrlCredentialPersistence",
+                        "printedName": "webview_flutter_wkwebview.UrlCredentialPersistence",
+                        "usr": "s:25webview_flutter_wkwebview24UrlCredentialPersistenceO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview24UrlCredentialPersistenceO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview24UrlCredentialPersistenceO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -18301,24 +19952,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.UrlCredentialPersistence]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UrlCredentialPersistence",
+                        "printedName": "webview_flutter_wkwebview.UrlCredentialPersistence",
+                        "usr": "s:25webview_flutter_wkwebview24UrlCredentialPersistenceO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -18351,17 +20025,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -18810,6 +20491,66 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[webview_flutter_wkwebview.DartSecTrustResultType]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DartSecTrustResultType",
+                    "printedName": "webview_flutter_wkwebview.DartSecTrustResultType",
+                    "usr": "s:25webview_flutter_wkwebview22DartSecTrustResultTypeO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview22DartSecTrustResultTypeO8allCasesSayACGvpZ",
+            "mangledName": "$s25webview_flutter_wkwebview22DartSecTrustResultTypeO8allCasesSayACGvpZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.DartSecTrustResultType]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DartSecTrustResultType",
+                        "printedName": "webview_flutter_wkwebview.DartSecTrustResultType",
+                        "usr": "s:25webview_flutter_wkwebview22DartSecTrustResultTypeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview22DartSecTrustResultTypeO8allCasesSayACGvgZ",
+                "mangledName": "$s25webview_flutter_wkwebview22DartSecTrustResultTypeO8allCasesSayACGvgZ",
+                "moduleName": "webview_flutter_wkwebview",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -18824,24 +20565,47 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[webview_flutter_wkwebview.DartSecTrustResultType]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DartSecTrustResultType",
+                        "printedName": "webview_flutter_wkwebview.DartSecTrustResultType",
+                        "usr": "s:25webview_flutter_wkwebview22DartSecTrustResultTypeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -18874,17 +20638,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -25138,21 +26909,21 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Swift.Int64?",
+                "printedName": "UIKit.UIColor?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Int64",
-                    "printedName": "Swift.Int64",
-                    "usr": "s:s5Int64V"
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
                   }
                 ],
                 "usr": "s:Sq"
               }
             ],
             "declKind": "Func",
-            "usr": "s:25webview_flutter_wkwebview23PigeonApiDelegateUIViewP18setBackgroundColor06pigeonE00K8Instance5valueyAA0deG0C_So0G0Cs5Int64VSgtKF",
-            "mangledName": "$s25webview_flutter_wkwebview23PigeonApiDelegateUIViewP18setBackgroundColor06pigeonE00K8Instance5valueyAA0deG0C_So0G0Cs5Int64VSgtKF",
+            "usr": "s:25webview_flutter_wkwebview23PigeonApiDelegateUIViewP18setBackgroundColor06pigeonE00K8Instance5valueyAA0deG0C_So0G0CSo7UIColorCSgtKF",
+            "mangledName": "$s25webview_flutter_wkwebview23PigeonApiDelegateUIViewP18setBackgroundColor06pigeonE00K8Instance5valueyAA0deG0C_So0G0CSo7UIColorCSgtKF",
             "moduleName": "webview_flutter_wkwebview",
             "genericSig": "<τ_0_0 where τ_0_0 : webview_flutter_wkwebview.PigeonApiDelegateUIView>",
             "sugared_genericSig": "<Self where Self : webview_flutter_wkwebview.PigeonApiDelegateUIView>",
@@ -27827,6 +29598,49 @@
             "declKind": "Func",
             "usr": "s:25webview_flutter_wkwebview30PigeonApiDelegateWKPreferencesP20setJavaScriptEnabled06pigeonE00L8Instance7enabledyAA0deG0C_So0G0CSbtKF",
             "mangledName": "$s25webview_flutter_wkwebview30PigeonApiDelegateWKPreferencesP20setJavaScriptEnabled06pigeonE00L8Instance7enabledyAA0deG0C_So0G0CSbtKF",
+            "moduleName": "webview_flutter_wkwebview",
+            "genericSig": "<τ_0_0 where τ_0_0 : webview_flutter_wkwebview.PigeonApiDelegateWKPreferences>",
+            "sugared_genericSig": "<Self where Self : webview_flutter_wkwebview.PigeonApiDelegateWKPreferences>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setJavaScriptCanOpenWindowsAutomatically",
+            "printedName": "setJavaScriptCanOpenWindowsAutomatically(pigeonApi:pigeonInstance:enabled:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PigeonApiWKPreferences",
+                "printedName": "webview_flutter_wkwebview.PigeonApiWKPreferences",
+                "usr": "s:25webview_flutter_wkwebview22PigeonApiWKPreferencesC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKPreferences",
+                "printedName": "WebKit.WKPreferences",
+                "usr": "c:objc(cs)WKPreferences"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25webview_flutter_wkwebview30PigeonApiDelegateWKPreferencesP40setJavaScriptCanOpenWindowsAutomatically06pigeonE00O8Instance7enabledyAA0deG0C_So0G0CSbtKF",
+            "mangledName": "$s25webview_flutter_wkwebview30PigeonApiDelegateWKPreferencesP40setJavaScriptCanOpenWindowsAutomatically06pigeonE00O8Instance7enabledyAA0deG0C_So0G0CSbtKF",
             "moduleName": "webview_flutter_wkwebview",
             "genericSig": "<τ_0_0 where τ_0_0 : webview_flutter_wkwebview.PigeonApiDelegateWKPreferences>",
             "sugared_genericSig": "<Self where Self : webview_flutter_wkwebview.PigeonApiDelegateWKPreferences>",
@@ -34409,6 +36223,82 @@
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getAllCookies",
+            "printedName": "getAllCookies(pigeonApi:pigeonInstance:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PigeonApiWKHTTPCookieStore",
+                "printedName": "webview_flutter_wkwebview.PigeonApiWKHTTPCookieStore",
+                "usr": "s:25webview_flutter_wkwebview26PigeonApiWKHTTPCookieStoreC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKHTTPCookieStore",
+                "printedName": "WebKit.WKHTTPCookieStore",
+                "usr": "c:objc(cs)WKHTTPCookieStore"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<[Foundation.HTTPCookie], any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<[Foundation.HTTPCookie], any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Foundation.HTTPCookie]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "HTTPCookie",
+                            "printedName": "Foundation.HTTPCookie",
+                            "usr": "c:objc(cs)NSHTTPCookie"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25webview_flutter_wkwebview34PigeonApiDelegateWKHTTPCookieStoreP13getAllCookies06pigeonE00L8Instance10completionyAA0degH0C_So0gH0Cys6ResultOySaySo12NSHTTPCookieCGs5Error_pGctF",
+            "mangledName": "$s25webview_flutter_wkwebview34PigeonApiDelegateWKHTTPCookieStoreP13getAllCookies06pigeonE00L8Instance10completionyAA0degH0C_So0gH0Cys6ResultOySaySo12NSHTTPCookieCGs5Error_pGctF",
+            "moduleName": "webview_flutter_wkwebview",
+            "genericSig": "<τ_0_0 where τ_0_0 : webview_flutter_wkwebview.PigeonApiDelegateWKHTTPCookieStore>",
+            "sugared_genericSig": "<Self where Self : webview_flutter_wkwebview.PigeonApiDelegateWKHTTPCookieStore>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Protocol",
@@ -39064,6 +40954,423 @@
         ]
       },
       {
+        "kind": "TypeDecl",
+        "name": "PigeonApiDelegateUIColor",
+        "printedName": "PigeonApiDelegateUIColor",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "pigeonDefaultConstructor",
+            "printedName": "pigeonDefaultConstructor(pigeonApi:red:green:blue:alpha:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIColor",
+                "printedName": "UIKit.UIColor",
+                "usr": "c:objc(cs)UIColor"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PigeonApiUIColor",
+                "printedName": "webview_flutter_wkwebview.PigeonApiUIColor",
+                "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25webview_flutter_wkwebview24PigeonApiDelegateUIColorP24pigeonDefaultConstructor0hE03red5green4blue5alphaSo0G0CAA0deG0C_S4dtKF",
+            "mangledName": "$s25webview_flutter_wkwebview24PigeonApiDelegateUIColorP24pigeonDefaultConstructor0hE03red5green4blue5alphaSo0G0CAA0deG0C_S4dtKF",
+            "moduleName": "webview_flutter_wkwebview",
+            "genericSig": "<τ_0_0 where τ_0_0 : webview_flutter_wkwebview.PigeonApiDelegateUIColor>",
+            "sugared_genericSig": "<Self where Self : webview_flutter_wkwebview.PigeonApiDelegateUIColor>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:25webview_flutter_wkwebview24PigeonApiDelegateUIColorP",
+        "mangledName": "$s25webview_flutter_wkwebview24PigeonApiDelegateUIColorP",
+        "moduleName": "webview_flutter_wkwebview",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PigeonApiProtocolUIColor",
+        "printedName": "PigeonApiProtocolUIColor",
+        "declKind": "Protocol",
+        "usr": "s:25webview_flutter_wkwebview24PigeonApiProtocolUIColorP",
+        "mangledName": "$s25webview_flutter_wkwebview24PigeonApiProtocolUIColorP",
+        "moduleName": "webview_flutter_wkwebview",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PigeonApiUIColor",
+        "printedName": "PigeonApiUIColor",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "pigeonRegistrar",
+            "printedName": "pigeonRegistrar",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UnownedStorage",
+                "printedName": "webview_flutter_wkwebview.WebKitLibraryPigeonProxyApiRegistrar"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC15pigeonRegistrarAA013WebKitLibraryd5ProxyeH0Cvp",
+            "mangledName": "$s25webview_flutter_wkwebview16PigeonApiUIColorC15pigeonRegistrarAA013WebKitLibraryd5ProxyeH0Cvp",
+            "moduleName": "webview_flutter_wkwebview",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "ReferenceOwnership"
+            ],
+            "fixedbinaryorder": 0,
+            "ownership": 2,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WebKitLibraryPigeonProxyApiRegistrar",
+                    "printedName": "webview_flutter_wkwebview.WebKitLibraryPigeonProxyApiRegistrar",
+                    "usr": "s:25webview_flutter_wkwebview36WebKitLibraryPigeonProxyApiRegistrarC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC15pigeonRegistrarAA013WebKitLibraryd5ProxyeH0Cvg",
+                "mangledName": "$s25webview_flutter_wkwebview16PigeonApiUIColorC15pigeonRegistrarAA013WebKitLibraryd5ProxyeH0Cvg",
+                "moduleName": "webview_flutter_wkwebview",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent",
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "pigeonDelegate",
+            "printedName": "pigeonDelegate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PigeonApiDelegateUIColor",
+                "printedName": "any webview_flutter_wkwebview.PigeonApiDelegateUIColor",
+                "usr": "s:25webview_flutter_wkwebview24PigeonApiDelegateUIColorP"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC14pigeonDelegateAA0dehF0_pvp",
+            "mangledName": "$s25webview_flutter_wkwebview16PigeonApiUIColorC14pigeonDelegateAA0dehF0_pvp",
+            "moduleName": "webview_flutter_wkwebview",
+            "declAttributes": [
+              "Final",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 1,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PigeonApiDelegateUIColor",
+                    "printedName": "any webview_flutter_wkwebview.PigeonApiDelegateUIColor",
+                    "usr": "s:25webview_flutter_wkwebview24PigeonApiDelegateUIColorP"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC14pigeonDelegateAA0dehF0_pvg",
+                "mangledName": "$s25webview_flutter_wkwebview16PigeonApiUIColorC14pigeonDelegateAA0dehF0_pvg",
+                "moduleName": "webview_flutter_wkwebview",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent",
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "pigeonApiNSObject",
+            "printedName": "pigeonApiNSObject",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PigeonApiNSObject",
+                "printedName": "webview_flutter_wkwebview.PigeonApiNSObject",
+                "usr": "s:25webview_flutter_wkwebview17PigeonApiNSObjectC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC06pigeonE8NSObjectAA0deH0Cvp",
+            "mangledName": "$s25webview_flutter_wkwebview16PigeonApiUIColorC06pigeonE8NSObjectAA0deH0Cvp",
+            "moduleName": "webview_flutter_wkwebview",
+            "declAttributes": [
+              "Final",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PigeonApiNSObject",
+                    "printedName": "webview_flutter_wkwebview.PigeonApiNSObject",
+                    "usr": "s:25webview_flutter_wkwebview17PigeonApiNSObjectC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC06pigeonE8NSObjectAA0deH0Cvg",
+                "mangledName": "$s25webview_flutter_wkwebview16PigeonApiUIColorC06pigeonE8NSObjectAA0deH0Cvg",
+                "moduleName": "webview_flutter_wkwebview",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(pigeonRegistrar:delegate:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PigeonApiUIColor",
+                "printedName": "webview_flutter_wkwebview.PigeonApiUIColor",
+                "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WebKitLibraryPigeonProxyApiRegistrar",
+                "printedName": "webview_flutter_wkwebview.WebKitLibraryPigeonProxyApiRegistrar",
+                "usr": "s:25webview_flutter_wkwebview36WebKitLibraryPigeonProxyApiRegistrarC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PigeonApiDelegateUIColor",
+                "printedName": "any webview_flutter_wkwebview.PigeonApiDelegateUIColor",
+                "usr": "s:25webview_flutter_wkwebview24PigeonApiDelegateUIColorP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC15pigeonRegistrar8delegateAcA013WebKitLibraryd5ProxyeH0C_AA0de8DelegateF0_ptcfc",
+            "mangledName": "$s25webview_flutter_wkwebview16PigeonApiUIColorC15pigeonRegistrar8delegateAcA013WebKitLibraryd5ProxyeH0C_AA0de8DelegateF0_ptcfc",
+            "moduleName": "webview_flutter_wkwebview",
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "setUpMessageHandlers",
+            "printedName": "setUpMessageHandlers(binaryMessenger:api:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FlutterBinaryMessenger",
+                "printedName": "any Flutter.FlutterBinaryMessenger",
+                "usr": "c:objc(pl)FlutterBinaryMessenger"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "webview_flutter_wkwebview.PigeonApiUIColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PigeonApiUIColor",
+                    "printedName": "webview_flutter_wkwebview.PigeonApiUIColor",
+                    "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC20setUpMessageHandlers15binaryMessenger3apiySo013FlutterBinaryL0_p_ACSgtFZ",
+            "mangledName": "$s25webview_flutter_wkwebview16PigeonApiUIColorC20setUpMessageHandlers15binaryMessenger3apiySo013FlutterBinaryL0_p_ACSgtFZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "declAttributes": [
+              "Final"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "pigeonNewInstance",
+            "printedName": "pigeonNewInstance(pigeonInstance:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIColor",
+                "printedName": "UIKit.UIColor",
+                "usr": "c:objc(cs)UIColor"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<(), webview_flutter_wkwebview.PigeonError>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<(), webview_flutter_wkwebview.PigeonError>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PigeonError",
+                        "printedName": "webview_flutter_wkwebview.PigeonError",
+                        "usr": "s:25webview_flutter_wkwebview11PigeonErrorC"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC17pigeonNewInstance0gI010completionySo0F0C_ys6ResultOyytAA0D5ErrorCGctF",
+            "mangledName": "$s25webview_flutter_wkwebview16PigeonApiUIColorC17pigeonNewInstance0gI010completionySo0F0C_ys6ResultOyytAA0D5ErrorCGctF",
+            "moduleName": "webview_flutter_wkwebview",
+            "declAttributes": [
+              "Final",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:25webview_flutter_wkwebview16PigeonApiUIColorC",
+        "mangledName": "$s25webview_flutter_wkwebview16PigeonApiUIColorC",
+        "moduleName": "webview_flutter_wkwebview",
+        "declAttributes": [
+          "Final"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "PigeonApiProtocolUIColor",
+            "printedName": "PigeonApiProtocolUIColor",
+            "usr": "s:25webview_flutter_wkwebview24PigeonApiProtocolUIColorP",
+            "mangledName": "$s25webview_flutter_wkwebview24PigeonApiProtocolUIColorP"
+          }
+        ]
+      },
+      {
         "kind": "Import",
         "name": "WebKit",
         "printedName": "WebKit",
@@ -40048,6 +42355,68 @@
               "Override"
             ],
             "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "applicationWillTerminate",
+            "printedName": "applicationWillTerminate(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIApplication",
+                "printedName": "UIKit.UIApplication",
+                "usr": "c:objc(cs)UIApplication"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@webview_flutter_wkwebview@objc(cs)WebViewFlutterPlugin(im)applicationWillTerminate:",
+            "mangledName": "$s25webview_flutter_wkwebview20WebViewFlutterPluginC24applicationWillTerminateyySo13UIApplicationCF",
+            "moduleName": "webview_flutter_wkwebview",
+            "isOpen": true,
+            "objc_name": "applicationWillTerminate:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "sceneDidDisconnect",
+            "printedName": "sceneDidDisconnect(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIScene",
+                "printedName": "UIKit.UIScene",
+                "usr": "c:objc(cs)UIScene"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@webview_flutter_wkwebview@objc(cs)WebViewFlutterPlugin(im)sceneDidDisconnect:",
+            "mangledName": "$s25webview_flutter_wkwebview20WebViewFlutterPluginC18sceneDidDisconnectyySo7UISceneCF",
+            "moduleName": "webview_flutter_wkwebview",
+            "isOpen": true,
+            "objc_name": "sceneDidDisconnect:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Class",
@@ -40189,7 +42558,55 @@
             "mangledName": "$s25webview_flutter_wkwebview022FWFWebViewFlutterWKWebE11ExternalAPIC03webE013forIdentifier18withPluginRegistrySo0gE0CSgs5Int64V_So0fnO0_ptFZ",
             "moduleName": "webview_flutter_wkwebview",
             "static": true,
+            "deprecated": true,
             "objc_name": "webViewForIdentifier:withPluginRegistry:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "Available",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "webView",
+            "printedName": "webView(forIdentifier:withPluginRegistrar:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "WebKit.WKWebView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WKWebView",
+                    "printedName": "WebKit.WKWebView",
+                    "usr": "c:objc(cs)WKWebView"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int64",
+                "printedName": "Swift.Int64",
+                "usr": "s:s5Int64V"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FlutterPluginRegistrar",
+                "printedName": "any Flutter.FlutterPluginRegistrar",
+                "usr": "c:objc(pl)FlutterPluginRegistrar"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@webview_flutter_wkwebview@objc(cs)FWFWebViewFlutterWKWebViewExternalAPI(cm)webViewForIdentifier:withPluginRegistrar:",
+            "mangledName": "$s25webview_flutter_wkwebview022FWFWebViewFlutterWKWebE11ExternalAPIC03webE013forIdentifier19withPluginRegistrarSo0gE0CSgs5Int64V_So0fnO0_ptFZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "objc_name": "webViewForIdentifier:withPluginRegistrar:",
             "declAttributes": [
               "Final",
               "AccessControl",
@@ -42806,611 +45223,611 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 2303,
+      "offset": 2492,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 4751,
+      "offset": 4940,
       "length": 5,
       "value": "65536"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "StringLiteral",
-      "offset": 4805,
+      "offset": 4994,
       "length": 36,
       "value": "\"WebKitLibraryPigeonInstanceManager\""
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "BooleanLiteral",
-      "offset": 25392,
+      "offset": 25827,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 50780,
+      "offset": 51882,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 50904,
+      "offset": 52006,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51067,
+      "offset": 52169,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51251,
+      "offset": 52353,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51510,
+      "offset": 52626,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51640,
+      "offset": 52756,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51767,
+      "offset": 52883,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51897,
+      "offset": 53013,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51966,
+      "offset": 53082,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 52435,
+      "offset": 53565,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 52591,
+      "offset": 53721,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 52857,
-      "length": 1,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 53057,
-      "length": 1,
-      "value": "3"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 53330,
-      "length": 1,
-      "value": "4"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 53399,
-      "length": 1,
-      "value": "5"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 53769,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 53918,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
       "offset": 53987,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 54253,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54348,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54443,
-      "length": 1,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54521,
+      "offset": 54187,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 54783,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54830,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54873,
-      "length": 1,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54946,
-      "length": 1,
-      "value": "3"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54996,
+      "offset": 54460,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55050,
+      "offset": 54529,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55101,
-      "length": 1,
-      "value": "6"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 55158,
-      "length": 1,
-      "value": "7"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 55439,
+      "offset": 54913,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55486,
+      "offset": 55062,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55543,
+      "offset": 55131,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55829,
+      "offset": 55411,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55876,
+      "offset": 55506,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55933,
+      "offset": 55601,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 56218,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 56320,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 56442,
-      "length": 1,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 56521,
+      "offset": 55679,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 56631,
+      "offset": 55955,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 56002,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 56045,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 56118,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 56168,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 56774,
+      "offset": 56222,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 56859,
+      "offset": 56273,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 56950,
+      "offset": 56330,
       "length": 1,
       "value": "7"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57024,
+      "offset": 56625,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 56672,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 56729,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57029,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57076,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57133,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57432,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57534,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57656,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57735,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57845,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57988,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 58073,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 58164,
+      "length": 1,
+      "value": "7"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 58238,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57148,
+      "offset": 58362,
       "length": 1,
       "value": "9"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57237,
+      "offset": 58451,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57360,
+      "offset": 58574,
       "length": 2,
       "value": "11"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57436,
+      "offset": 58650,
       "length": 2,
       "value": "12"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57520,
+      "offset": 58734,
       "length": 2,
       "value": "13"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57590,
+      "offset": 58804,
       "length": 2,
       "value": "14"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57804,
+      "offset": 59032,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57863,
+      "offset": 59091,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57943,
+      "offset": 59171,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58000,
+      "offset": 59228,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58063,
+      "offset": 59291,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58146,
+      "offset": 59374,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58215,
+      "offset": 59443,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58460,
+      "offset": 59702,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58527,
+      "offset": 59769,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58610,
+      "offset": 59852,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58865,
+      "offset": 60121,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58962,
+      "offset": 60218,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59029,
+      "offset": 60285,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59098,
+      "offset": 60354,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59375,
+      "offset": 60645,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59517,
+      "offset": 60787,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59591,
+      "offset": 60861,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59756,
+      "offset": 61026,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59825,
+      "offset": 61095,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60067,
+      "offset": 61351,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60150,
+      "offset": 61434,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60226,
+      "offset": 61510,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60416,
+      "offset": 61700,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60657,
+      "offset": 61955,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60796,
+      "offset": 62094,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60881,
+      "offset": 62179,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60969,
+      "offset": 62267,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 61052,
+      "offset": 62350,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 61142,
+      "offset": 62440,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 61214,
+      "offset": 62512,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 61288,
+      "offset": 62586,
       "length": 1,
       "value": "7"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 61357,
+      "offset": 62655,
       "length": 1,
       "value": "8"
     }

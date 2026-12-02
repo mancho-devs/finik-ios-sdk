@@ -2,478 +2,483 @@
 triple:          'arm64-apple-darwin'
 binary-path:     '/Users/k.asanov/Projects/averspay-flutter-sdk/flutter_module/build/ios/framework/Release/iphoneos/Release-iphoneos/sqflite_darwin/sqflite_darwin.framework/sqflite_darwin'
 relocations:
-  - { offset: 0x761D, size: 0x8, addend: 0x0, symName: _sqflite_darwinVersionString, symObjAddr: 0x0, symBinAddr: 0x125A0, symSize: 0x0 }
-  - { offset: 0x7651, size: 0x8, addend: 0x0, symName: _sqflite_darwinVersionNumber, symObjAddr: 0x30, symBinAddr: 0x125D0, symSize: 0x0 }
-  - { offset: 0x768D, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor cursorId]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0xC }
-  - { offset: 0x795C, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor cursorId]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0xC }
-  - { offset: 0x7990, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor setCursorId:]', symObjAddr: 0xC, symBinAddr: 0x400C, symSize: 0x8 }
-  - { offset: 0x79CB, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor pageSize]', symObjAddr: 0x14, symBinAddr: 0x4014, symSize: 0xC }
-  - { offset: 0x79FF, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor setPageSize:]', symObjAddr: 0x20, symBinAddr: 0x4020, symSize: 0x8 }
-  - { offset: 0x7A3A, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor resultSet]', symObjAddr: 0x28, symBinAddr: 0x4028, symSize: 0xC }
-  - { offset: 0x7A6E, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor setResultSet:]', symObjAddr: 0x34, symBinAddr: 0x4034, symSize: 0x8 }
-  - { offset: 0x7AA9, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor .cxx_destruct]', symObjAddr: 0x3C, symBinAddr: 0x403C, symSize: 0x3C }
-  - { offset: 0x7B2B, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase databaseWithPath:]', symObjAddr: 0x0, symBinAddr: 0x4078, symSize: 0x48 }
-  - { offset: 0x7B4B, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase SqfliteDarwinDBVersion]', symObjAddr: 0x220, symBinAddr: 0x4298, symSize: 0x74 }
-  - { offset: 0x7B74, size: 0x8, addend: 0x0, symName: _SqfliteDarwinDBVersion.once, symObjAddr: 0x184B8, symBinAddr: 0x21250, symSize: 0x0 }
-  - { offset: 0x7B89, size: 0x8, addend: 0x0, symName: _SqfliteDarwinDBVersion.SqfliteDarwinDBVersionVal, symObjAddr: 0x184C0, symBinAddr: 0x21258, symSize: 0x0 }
-  - { offset: 0x7C53, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase inSavePoint:]', symObjAddr: 0x2B30, symBinAddr: 0x6BA8, symSize: 0x13C }
-  - { offset: 0x7C7E, size: 0x8, addend: 0x0, symName: '_inSavePoint:.savePointIdx', symObjAddr: 0x184C8, symBinAddr: 0x21260, symSize: 0x0 }
-  - { offset: 0x80F3, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase databaseWithPath:]', symObjAddr: 0x0, symBinAddr: 0x4078, symSize: 0x48 }
-  - { offset: 0x8136, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase databaseWithURL:]', symObjAddr: 0x48, symBinAddr: 0x40C0, symSize: 0x48 }
-  - { offset: 0x8179, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase init]', symObjAddr: 0x90, symBinAddr: 0x4108, symSize: 0x8 }
-  - { offset: 0x81AB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase initWithURL:]', symObjAddr: 0x98, symBinAddr: 0x4110, symSize: 0x4C }
-  - { offset: 0x81EE, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase initWithPath:]', symObjAddr: 0xE4, symBinAddr: 0x415C, symSize: 0xB8 }
-  - { offset: 0x8241, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase dealloc]', symObjAddr: 0x19C, symBinAddr: 0x4214, symSize: 0x44 }
-  - { offset: 0x8257, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase initWithPath:].cold.1', symObjAddr: 0x3374, symBinAddr: 0xF3C4, symSize: 0x28 }
-  - { offset: 0x826E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase dealloc]', symObjAddr: 0x19C, symBinAddr: 0x4214, symSize: 0x44 }
-  - { offset: 0x829E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase databaseURL]', symObjAddr: 0x1E0, symBinAddr: 0x4258, symSize: 0x34 }
-  - { offset: 0x82D2, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase SqfliteDarwinDBUserVersion]', symObjAddr: 0x214, symBinAddr: 0x428C, symSize: 0xC }
-  - { offset: 0x8399, size: 0x8, addend: 0x0, symName: '___47+[SqfliteDarwinDatabase SqfliteDarwinDBVersion]_block_invoke', symObjAddr: 0x294, symBinAddr: 0x430C, symSize: 0x16C }
-  - { offset: 0x8466, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase sqliteLibVersion]', symObjAddr: 0x400, symBinAddr: 0x4478, symSize: 0x40 }
-  - { offset: 0x84AF, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase isSQLiteThreadSafe]', symObjAddr: 0x440, symBinAddr: 0x44B8, symSize: 0x1C }
-  - { offset: 0x84EC, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase sqliteHandle]', symObjAddr: 0x45C, symBinAddr: 0x44D4, symSize: 0x8 }
-  - { offset: 0x8520, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase sqlitePath]', symObjAddr: 0x464, symBinAddr: 0x44DC, symSize: 0x50 }
-  - { offset: 0x8554, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase limitFor:value:]', symObjAddr: 0x4B4, symBinAddr: 0x452C, symSize: 0x10 }
-  - { offset: 0x85E0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase open]', symObjAddr: 0x4C4, symBinAddr: 0x453C, symSize: 0x90 }
-  - { offset: 0x865E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase openWithFlags:]', symObjAddr: 0x554, symBinAddr: 0x45CC, symSize: 0x8 }
-  - { offset: 0x869E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase openWithFlags:vfs:]', symObjAddr: 0x55C, symBinAddr: 0x45D4, symSize: 0xD8 }
-  - { offset: 0x874F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase close]', symObjAddr: 0x634, symBinAddr: 0x46AC, symSize: 0xC4 }
-  - { offset: 0x8888, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setMaxBusyRetryTimeInterval:]', symObjAddr: 0x6F8, symBinAddr: 0x4770, symSize: 0x34 }
-  - { offset: 0x8923, size: 0x8, addend: 0x0, symName: _SqfliteDarwinDBDatabaseBusyHandler, symObjAddr: 0x72C, symBinAddr: 0x47A4, symSize: 0xA8 }
-  - { offset: 0x8A10, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase maxBusyRetryTimeInterval]', symObjAddr: 0x7D4, symBinAddr: 0x484C, symSize: 0x8 }
-  - { offset: 0x8A43, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase busyRetryTimeout]', symObjAddr: 0x7DC, symBinAddr: 0x4854, symSize: 0x44 }
-  - { offset: 0x8A8F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setBusyRetryTimeout:]', symObjAddr: 0x820, symBinAddr: 0x4898, symSize: 0x40 }
-  - { offset: 0x8AE4, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase hasOpenResultSets]', symObjAddr: 0x860, symBinAddr: 0x48D8, symSize: 0x20 }
-  - { offset: 0x8B1A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase closeOpenResultSets]', symObjAddr: 0x880, symBinAddr: 0x48F8, symSize: 0x13C }
-  - { offset: 0x8B92, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultSetDidClose:]', symObjAddr: 0x9BC, symBinAddr: 0x4A34, symSize: 0x44 }
-  - { offset: 0x8BE4, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase clearCachedStatements]', symObjAddr: 0xA00, symBinAddr: 0x4A78, symSize: 0x1A0 }
-  - { offset: 0x8C43, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase cachedStatementForQuery:]', symObjAddr: 0xBA0, symBinAddr: 0x4C18, symSize: 0x70 }
-  - { offset: 0x8C99, size: 0x8, addend: 0x0, symName: '___49-[SqfliteDarwinDatabase cachedStatementForQuery:]_block_invoke', symObjAddr: 0xC10, symBinAddr: 0x4C88, symSize: 0x2C }
-  - { offset: 0x8CE6, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setCachedStatement:forQuery:]', symObjAddr: 0xC3C, symBinAddr: 0x4CB4, symSize: 0xD4 }
-  - { offset: 0x8D55, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase rekey:]', symObjAddr: 0xD10, symBinAddr: 0x4D88, symSize: 0xAC }
-  - { offset: 0x8DD1, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase rekeyWithData:]', symObjAddr: 0xDBC, symBinAddr: 0x4E34, symSize: 0x8 }
-  - { offset: 0x8E10, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setKey:]', symObjAddr: 0xDC4, symBinAddr: 0x4E3C, symSize: 0xAC }
-  - { offset: 0x8E7A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setKeyWithData:]', symObjAddr: 0xE70, symBinAddr: 0x4EE8, symSize: 0x8 }
-  - { offset: 0x8EB8, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase storeableDateFormat:]', symObjAddr: 0xE78, symBinAddr: 0x4EF0, symSize: 0xAC }
-  - { offset: 0x8F0A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase hasDateFormatter]', symObjAddr: 0xF24, symBinAddr: 0x4F9C, symSize: 0x10 }
-  - { offset: 0x8F40, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setDateFormat:]', symObjAddr: 0xF34, symBinAddr: 0x4FAC, symSize: 0x30 }
-  - { offset: 0x8F82, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase dateFromString:]', symObjAddr: 0xF64, symBinAddr: 0x4FDC, symSize: 0x8 }
-  - { offset: 0x8FC7, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase stringFromDate:]', symObjAddr: 0xF6C, symBinAddr: 0x4FE4, symSize: 0x8 }
-  - { offset: 0x900C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase goodConnection]', symObjAddr: 0xF74, symBinAddr: 0x4FEC, symSize: 0x64 }
-  - { offset: 0x9052, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase warnInUse]', symObjAddr: 0xFD8, symBinAddr: 0x5050, symSize: 0x28 }
-  - { offset: 0x9091, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase databaseExists]', symObjAddr: 0x1000, symBinAddr: 0x5078, symSize: 0x3C }
-  - { offset: 0x90D3, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase lastErrorMessage]', symObjAddr: 0x103C, symBinAddr: 0x50B4, symSize: 0x30 }
-  - { offset: 0x9129, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase hadError]', symObjAddr: 0x106C, symBinAddr: 0x50E4, symSize: 0x20 }
-  - { offset: 0x916F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase lastErrorCode]', symObjAddr: 0x108C, symBinAddr: 0x5104, symSize: 0x8 }
-  - { offset: 0x91C6, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase lastExtendedErrorCode]', symObjAddr: 0x1094, symBinAddr: 0x510C, symSize: 0x8 }
-  - { offset: 0x921C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase errorWithMessage:]', symObjAddr: 0x109C, symBinAddr: 0x5114, symSize: 0x88 }
-  - { offset: 0x927E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase lastError]', symObjAddr: 0x1124, symBinAddr: 0x519C, symSize: 0x50 }
-  - { offset: 0x92B4, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase lastInsertRowId]', symObjAddr: 0x1174, symBinAddr: 0x51EC, symSize: 0x4C }
-  - { offset: 0x9319, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase changes]', symObjAddr: 0x11C0, symBinAddr: 0x5238, symSize: 0x4C }
-  - { offset: 0x937E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase bindObject:toColumn:inStatement:]', symObjAddr: 0x120C, symBinAddr: 0x5284, symSize: 0x3FC }
-  - { offset: 0x9568, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase extractSQL:argumentsList:intoString:arguments:]', symObjAddr: 0x1608, symBinAddr: 0x5680, symSize: 0x4A4 }
-  - { offset: 0x965E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQuery:withParameterDictionary:]', symObjAddr: 0x1AAC, symBinAddr: 0x5B24, symSize: 0x14 }
-  - { offset: 0x96B0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQuery:withArgumentsInArray:orDictionary:orVAList:shouldBind:]', symObjAddr: 0x1AC0, symBinAddr: 0x5B38, symSize: 0x2D8 }
-  - { offset: 0x9806, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase bindStatement:WithArgumentsInArray:orDictionary:orVAList:]', symObjAddr: 0x1D98, symBinAddr: 0x5E10, symSize: 0x408 }
-  - { offset: 0x984A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase bindStatement:WithArgumentsInArray:orDictionary:orVAList:]', symObjAddr: 0x1D98, symBinAddr: 0x5E10, symSize: 0x408 }
-  - { offset: 0x9A5B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQuery:]', symObjAddr: 0x21A0, symBinAddr: 0x6218, symSize: 0x3C }
-  - { offset: 0x9AC1, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQueryWithFormat:]', symObjAddr: 0x21DC, symBinAddr: 0x6254, symSize: 0xD0 }
-  - { offset: 0x9B38, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQuery:withArgumentsInArray:]', symObjAddr: 0x22AC, symBinAddr: 0x6324, symSize: 0x10 }
-  - { offset: 0x9B89, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQuery:values:error:]', symObjAddr: 0x22BC, symBinAddr: 0x6334, symSize: 0x68 }
-  - { offset: 0x9BFF, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQuery:withVAList:]', symObjAddr: 0x2324, symBinAddr: 0x639C, symSize: 0x14 }
-  - { offset: 0x9C53, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:error:withArgumentsInArray:orDictionary:orVAList:]', symObjAddr: 0x2338, symBinAddr: 0x63B0, symSize: 0x98 }
-  - { offset: 0x9CEA, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:]', symObjAddr: 0x23D0, symBinAddr: 0x6448, symSize: 0x34 }
-  - { offset: 0x9D51, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:withArgumentsInArray:]', symObjAddr: 0x2404, symBinAddr: 0x647C, symSize: 0x14 }
-  - { offset: 0x9DA4, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:values:error:]', symObjAddr: 0x2418, symBinAddr: 0x6490, symSize: 0x18 }
-  - { offset: 0x9E07, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:withParameterDictionary:]', symObjAddr: 0x2430, symBinAddr: 0x64A8, symSize: 0x14 }
-  - { offset: 0x9E5A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:withVAList:]', symObjAddr: 0x2444, symBinAddr: 0x64BC, symSize: 0x14 }
-  - { offset: 0x9EAE, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdateWithFormat:]', symObjAddr: 0x2458, symBinAddr: 0x64D0, symSize: 0xC8 }
-  - { offset: 0x9F25, size: 0x8, addend: 0x0, symName: _SqfliteDarwinDBExecuteBulkSQLCallback, symObjAddr: 0x2520, symBinAddr: 0x6598, symSize: 0x130 }
-  - { offset: 0xA007, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeStatements:]', symObjAddr: 0x2650, symBinAddr: 0x66C8, symSize: 0x8 }
-  - { offset: 0xA04A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeStatements:withResultBlock:]', symObjAddr: 0x2658, symBinAddr: 0x66D0, symSize: 0xE0 }
-  - { offset: 0xA15F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:withErrorAndBindings:]', symObjAddr: 0x2738, symBinAddr: 0x67B0, symSize: 0x30 }
-  - { offset: 0xA1D6, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase update:withErrorAndBindings:]', symObjAddr: 0x2768, symBinAddr: 0x67E0, symSize: 0x30 }
-  - { offset: 0xA24D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase prepare:]', symObjAddr: 0x2798, symBinAddr: 0x6810, symSize: 0x14 }
-  - { offset: 0xA290, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase rollback]', symObjAddr: 0x27AC, symBinAddr: 0x6824, symSize: 0x30 }
-  - { offset: 0xA2D3, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase commit]', symObjAddr: 0x27DC, symBinAddr: 0x6854, symSize: 0x30 }
-  - { offset: 0xA316, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase beginTransaction]', symObjAddr: 0x280C, symBinAddr: 0x6884, symSize: 0x34 }
-  - { offset: 0xA359, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase beginDeferredTransaction]', symObjAddr: 0x2840, symBinAddr: 0x68B8, symSize: 0x34 }
-  - { offset: 0xA39C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase beginImmediateTransaction]', symObjAddr: 0x2874, symBinAddr: 0x68EC, symSize: 0x34 }
-  - { offset: 0xA3DF, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase beginExclusiveTransaction]', symObjAddr: 0x28A8, symBinAddr: 0x6920, symSize: 0x34 }
-  - { offset: 0xA422, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase inTransaction]', symObjAddr: 0x28DC, symBinAddr: 0x6954, symSize: 0x8 }
-  - { offset: 0xA458, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase interrupt]', symObjAddr: 0x28E4, symBinAddr: 0x695C, symSize: 0x30 }
-  - { offset: 0xA4C6, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase startSavePointWithName:error:]', symObjAddr: 0x2914, symBinAddr: 0x698C, symSize: 0xB4 }
-  - { offset: 0xA54C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase releaseSavePointWithName:error:]', symObjAddr: 0x29C8, symBinAddr: 0x6A40, symSize: 0xB4 }
-  - { offset: 0xA5D2, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase rollbackToSavePointWithName:error:]', symObjAddr: 0x2A7C, symBinAddr: 0x6AF4, symSize: 0xB4 }
-  - { offset: 0xA658, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase checkpoint:error:]', symObjAddr: 0x2C6C, symBinAddr: 0x6CE4, symSize: 0x14 }
-  - { offset: 0xA6AB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase checkpoint:name:error:]', symObjAddr: 0x2C80, symBinAddr: 0x6CF8, symSize: 0x10 }
-  - { offset: 0xA70D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase checkpoint:name:logFrameCount:checkpointCount:error:]', symObjAddr: 0x2C90, symBinAddr: 0x6D08, symSize: 0xF4 }
-  - { offset: 0xA7E2, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase shouldCacheStatements]', symObjAddr: 0x2D84, symBinAddr: 0x6DFC, symSize: 0x8 }
-  - { offset: 0xA819, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase shouldCacheStatements]', symObjAddr: 0x2D84, symBinAddr: 0x6DFC, symSize: 0x8 }
-  - { offset: 0xA84F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setShouldCacheStatements:]', symObjAddr: 0x2D8C, symBinAddr: 0x6E04, symSize: 0x74 }
-  - { offset: 0xA88E, size: 0x8, addend: 0x0, symName: _SqfliteDarwinDBBlockSQLiteCallBackFunction, symObjAddr: 0x2E00, symBinAddr: 0x6E78, symSize: 0x74 }
-  - { offset: 0xA937, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase makeFunctionNamed:maximumArguments:withBlock:]', symObjAddr: 0x2E74, symBinAddr: 0x6EEC, symSize: 0x4 }
-  - { offset: 0xA994, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase makeFunctionNamed:arguments:block:]', symObjAddr: 0x2E78, symBinAddr: 0x6EF0, symSize: 0xD8 }
-  - { offset: 0xAA97, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase valueType:]', symObjAddr: 0x2F50, symBinAddr: 0x6FC8, symSize: 0x8 }
-  - { offset: 0xAB02, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase valueInt:]', symObjAddr: 0x2F58, symBinAddr: 0x6FD0, symSize: 0x8 }
-  - { offset: 0xAB6D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase valueLong:]', symObjAddr: 0x2F60, symBinAddr: 0x6FD8, symSize: 0x8 }
-  - { offset: 0xABD8, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase valueDouble:]', symObjAddr: 0x2F68, symBinAddr: 0x6FE0, symSize: 0x8 }
-  - { offset: 0xAC42, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase valueData:]', symObjAddr: 0x2F70, symBinAddr: 0x6FE8, symSize: 0x5C }
-  - { offset: 0xACF2, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase valueString:]', symObjAddr: 0x2FCC, symBinAddr: 0x7044, symSize: 0x34 }
-  - { offset: 0xAD7D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultNullInContext:]', symObjAddr: 0x3000, symBinAddr: 0x7078, symSize: 0x8 }
-  - { offset: 0xADE0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultInt:context:]', symObjAddr: 0x3008, symBinAddr: 0x7080, symSize: 0xC }
-  - { offset: 0xAE5F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultLong:context:]', symObjAddr: 0x3014, symBinAddr: 0x708C, symSize: 0xC }
-  - { offset: 0xAEDE, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultDouble:context:]', symObjAddr: 0x3020, symBinAddr: 0x7098, symSize: 0x8 }
-  - { offset: 0xAF5F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultData:context:]', symObjAddr: 0x3028, symBinAddr: 0x70A0, symSize: 0x68 }
-  - { offset: 0xAFD9, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultString:context:]', symObjAddr: 0x3090, symBinAddr: 0x7108, symSize: 0x38 }
-  - { offset: 0xB053, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultError:context:]', symObjAddr: 0x30C8, symBinAddr: 0x7140, symSize: 0x34 }
-  - { offset: 0xB0C8, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultErrorCode:context:]', symObjAddr: 0x30FC, symBinAddr: 0x7174, symSize: 0xC }
-  - { offset: 0xB147, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultErrorNoMemoryInContext:]', symObjAddr: 0x3108, symBinAddr: 0x7180, symSize: 0x8 }
-  - { offset: 0xB1AA, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultErrorTooBigInContext:]', symObjAddr: 0x3110, symBinAddr: 0x7188, symSize: 0x8 }
-  - { offset: 0xB20D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase traceExecution]', symObjAddr: 0x3118, symBinAddr: 0x7190, symSize: 0xC }
-  - { offset: 0xB241, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setTraceExecution:]', symObjAddr: 0x3124, symBinAddr: 0x719C, symSize: 0x8 }
-  - { offset: 0xB27C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase checkedOut]', symObjAddr: 0x312C, symBinAddr: 0x71A4, symSize: 0xC }
-  - { offset: 0xB2B0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setCheckedOut:]', symObjAddr: 0x3138, symBinAddr: 0x71B0, symSize: 0x8 }
-  - { offset: 0xB2EB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase crashOnErrors]', symObjAddr: 0x3140, symBinAddr: 0x71B8, symSize: 0xC }
-  - { offset: 0xB31F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setCrashOnErrors:]', symObjAddr: 0x314C, symBinAddr: 0x71C4, symSize: 0x8 }
-  - { offset: 0xB35A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase logsErrors]', symObjAddr: 0x3154, symBinAddr: 0x71CC, symSize: 0xC }
-  - { offset: 0xB38E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setLogsErrors:]', symObjAddr: 0x3160, symBinAddr: 0x71D8, symSize: 0x8 }
-  - { offset: 0xB3C8, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase cachedStatements]', symObjAddr: 0x3168, symBinAddr: 0x71E0, symSize: 0xC }
-  - { offset: 0xB3FC, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setCachedStatements:]', symObjAddr: 0x3174, symBinAddr: 0x71EC, symSize: 0x8 }
-  - { offset: 0xB438, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase isOpen]', symObjAddr: 0x317C, symBinAddr: 0x71F4, symSize: 0x8 }
-  - { offset: 0xB46C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setIsOpen:]', symObjAddr: 0x3184, symBinAddr: 0x71FC, symSize: 0x8 }
-  - { offset: 0xB4A5, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase isInTransaction]', symObjAddr: 0x318C, symBinAddr: 0x7204, symSize: 0x8 }
-  - { offset: 0xB4DB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase databasePath]', symObjAddr: 0x3194, symBinAddr: 0x720C, symSize: 0x8 }
-  - { offset: 0xB510, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase .cxx_destruct]', symObjAddr: 0x319C, symBinAddr: 0x7214, symSize: 0x54 }
-  - { offset: 0xB541, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement dealloc]', symObjAddr: 0x31F0, symBinAddr: 0x7268, symSize: 0x44 }
-  - { offset: 0xB573, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement close]', symObjAddr: 0x3234, symBinAddr: 0x72AC, symSize: 0x30 }
-  - { offset: 0xB5B2, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement reset]', symObjAddr: 0x3264, symBinAddr: 0x72DC, symSize: 0x2C }
-  - { offset: 0xB603, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement description]', symObjAddr: 0x3290, symBinAddr: 0x7308, symSize: 0x90 }
-  - { offset: 0xB639, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement useCount]', symObjAddr: 0x3320, symBinAddr: 0x7398, symSize: 0x8 }
-  - { offset: 0xB66F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement setUseCount:]', symObjAddr: 0x3328, symBinAddr: 0x73A0, symSize: 0x8 }
-  - { offset: 0xB6AA, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement query]', symObjAddr: 0x3330, symBinAddr: 0x73A8, symSize: 0xC }
-  - { offset: 0xB6E0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement setQuery:]', symObjAddr: 0x333C, symBinAddr: 0x73B4, symSize: 0x8 }
-  - { offset: 0xB71D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement statement]', symObjAddr: 0x3344, symBinAddr: 0x73BC, symSize: 0x8 }
-  - { offset: 0xB753, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement setStatement:]', symObjAddr: 0x334C, symBinAddr: 0x73C4, symSize: 0x8 }
-  - { offset: 0xB78E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement inUse]', symObjAddr: 0x3354, symBinAddr: 0x73CC, symSize: 0xC }
-  - { offset: 0xB7C4, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement setInUse:]', symObjAddr: 0x3360, symBinAddr: 0x73D8, symSize: 0x8 }
-  - { offset: 0xB800, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement .cxx_destruct]', symObjAddr: 0x3368, symBinAddr: 0x73E0, symSize: 0xC }
-  - { offset: 0xBBF4, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) stringForQuery:]', symObjAddr: 0x0, symBinAddr: 0x73EC, symSize: 0x8C }
-  - { offset: 0xBC77, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) stringForQuery:]', symObjAddr: 0x0, symBinAddr: 0x73EC, symSize: 0x8C }
-  - { offset: 0xBCEB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) intForQuery:]', symObjAddr: 0x8C, symBinAddr: 0x7478, symSize: 0x88 }
-  - { offset: 0xBD5F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) longForQuery:]', symObjAddr: 0x114, symBinAddr: 0x7500, symSize: 0x84 }
-  - { offset: 0xBDD3, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) boolForQuery:]', symObjAddr: 0x198, symBinAddr: 0x7584, symSize: 0x88 }
-  - { offset: 0xBE43, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) doubleForQuery:]', symObjAddr: 0x220, symBinAddr: 0x760C, symSize: 0x8C }
-  - { offset: 0xBEB7, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) dataForQuery:]', symObjAddr: 0x2AC, symBinAddr: 0x7698, symSize: 0x8C }
-  - { offset: 0xBF2B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) dateForQuery:]', symObjAddr: 0x338, symBinAddr: 0x7724, symSize: 0x8C }
-  - { offset: 0xBF9F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) tableExists:]', symObjAddr: 0x3C4, symBinAddr: 0x77B0, symSize: 0x84 }
-  - { offset: 0xC002, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) getSchema]', symObjAddr: 0x448, symBinAddr: 0x7834, symSize: 0xC }
-  - { offset: 0xC040, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) getTableSchema:]', symObjAddr: 0x454, symBinAddr: 0x7840, symSize: 0x6C }
-  - { offset: 0xC093, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) columnExists:inTableWithName:]', symObjAddr: 0x4C0, symBinAddr: 0x78AC, symSize: 0x110 }
-  - { offset: 0xC105, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) applicationID]', symObjAddr: 0x5D0, symBinAddr: 0x79BC, symSize: 0x64 }
-  - { offset: 0xC159, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) setApplicationID:]', symObjAddr: 0x634, symBinAddr: 0x7A20, symSize: 0x78 }
-  - { offset: 0xC1B9, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) userVersion]', symObjAddr: 0x6AC, symBinAddr: 0x7A98, symSize: 0x64 }
-  - { offset: 0xC20D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) setUserVersion:]', symObjAddr: 0x710, symBinAddr: 0x7AFC, symSize: 0x78 }
-  - { offset: 0xC26E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) columnExists:columnName:]', symObjAddr: 0x788, symBinAddr: 0x7B74, symSize: 0x10 }
-  - { offset: 0xC2BE, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) validateSQL:error:]', symObjAddr: 0x798, symBinAddr: 0x7B84, symSize: 0x140 }
-  - { offset: 0xC61F, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabaseQueue databaseQueueWithPath:]', symObjAddr: 0x0, symBinAddr: 0x7CC4, symSize: 0x48 }
-  - { offset: 0xC638, size: 0x8, addend: 0x0, symName: _kDispatchQueueSpecificKey, symObjAddr: 0x1448, symBinAddr: 0x180B8, symSize: 0x0 }
-  - { offset: 0xC65F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inSavePoint:]', symObjAddr: 0x930, symBinAddr: 0x85F4, symSize: 0xE8 }
-  - { offset: 0xC68A, size: 0x8, addend: 0x0, symName: '_inSavePoint:.savePointIdx', symObjAddr: 0x8648, symBinAddr: 0x21268, symSize: 0x0 }
-  - { offset: 0xC937, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabaseQueue databaseQueueWithPath:]', symObjAddr: 0x0, symBinAddr: 0x7CC4, symSize: 0x48 }
-  - { offset: 0xC98A, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabaseQueue databaseQueueWithURL:]', symObjAddr: 0x48, symBinAddr: 0x7D0C, symSize: 0x54 }
-  - { offset: 0xC9CD, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabaseQueue databaseQueueWithPath:flags:]', symObjAddr: 0x9C, symBinAddr: 0x7D60, symSize: 0x58 }
-  - { offset: 0xCA2F, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabaseQueue databaseQueueWithURL:flags:]', symObjAddr: 0xF4, symBinAddr: 0x7DB8, symSize: 0x64 }
-  - { offset: 0xCA81, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabaseQueue databaseClass]', symObjAddr: 0x158, symBinAddr: 0x7E1C, symSize: 0xC }
-  - { offset: 0xCAB1, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue initWithURL:flags:vfs:]', symObjAddr: 0x164, symBinAddr: 0x7E28, symSize: 0x78 }
-  - { offset: 0xCB12, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue initWithPath:flags:vfs:]', symObjAddr: 0x1DC, symBinAddr: 0x7EA0, symSize: 0x188 }
-  - { offset: 0xCC16, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue initWithPath:flags:]', symObjAddr: 0x364, symBinAddr: 0x8028, symSize: 0x8 }
-  - { offset: 0xCC64, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue initWithURL:flags:]', symObjAddr: 0x36C, symBinAddr: 0x8030, symSize: 0x60 }
-  - { offset: 0xCCB6, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue initWithURL:]', symObjAddr: 0x3CC, symBinAddr: 0x8090, symSize: 0x4C }
-  - { offset: 0xCCF9, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue initWithPath:]', symObjAddr: 0x418, symBinAddr: 0x80DC, symSize: 0xC }
-  - { offset: 0xCD39, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue init]', symObjAddr: 0x424, symBinAddr: 0x80E8, symSize: 0x8 }
-  - { offset: 0xCD6B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue dealloc]', symObjAddr: 0x42C, symBinAddr: 0x80F0, symSize: 0x50 }
-  - { offset: 0xCD9B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue close]', symObjAddr: 0x47C, symBinAddr: 0x8140, symSize: 0x58 }
-  - { offset: 0xCDF9, size: 0x8, addend: 0x0, symName: '___35-[SqfliteDarwinDatabaseQueue close]_block_invoke', symObjAddr: 0x4D4, symBinAddr: 0x8198, symSize: 0x34 }
-  - { offset: 0xCE38, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0x508, symBinAddr: 0x81CC, symSize: 0x8 }
-  - { offset: 0xCE5F, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0x510, symBinAddr: 0x81D4, symSize: 0x8 }
-  - { offset: 0xCE7D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue interrupt]', symObjAddr: 0x518, symBinAddr: 0x81DC, symSize: 0x30 }
-  - { offset: 0xCEAD, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue database]', symObjAddr: 0x548, symBinAddr: 0x820C, symSize: 0xB0 }
-  - { offset: 0xCF05, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inDatabase:]', symObjAddr: 0x5F8, symBinAddr: 0x82BC, symSize: 0xB8 }
-  - { offset: 0xCF7E, size: 0x8, addend: 0x0, symName: '___41-[SqfliteDarwinDatabaseQueue inDatabase:]_block_invoke', symObjAddr: 0x6B0, symBinAddr: 0x8374, symSize: 0x5C }
-  - { offset: 0xCF9B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inDatabase:].cold.1', symObjAddr: 0xE64, symBinAddr: 0xF3EC, symSize: 0x28 }
-  - { offset: 0xCFB2, size: 0x8, addend: 0x0, symName: '___41-[SqfliteDarwinDatabaseQueue inDatabase:]_block_invoke', symObjAddr: 0x6B0, symBinAddr: 0x8374, symSize: 0x5C }
-  - { offset: 0xD03F, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b, symObjAddr: 0x70C, symBinAddr: 0x83D0, symSize: 0x34 }
-  - { offset: 0xD068, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s, symObjAddr: 0x740, symBinAddr: 0x8404, symSize: 0x28 }
-  - { offset: 0xD086, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue beginTransaction:withBlock:]', symObjAddr: 0x768, symBinAddr: 0x842C, symSize: 0x94 }
-  - { offset: 0xD0EE, size: 0x8, addend: 0x0, symName: '___57-[SqfliteDarwinDatabaseQueue beginTransaction:withBlock:]_block_invoke', symObjAddr: 0x7FC, symBinAddr: 0x84C0, symSize: 0x104 }
-  - { offset: 0xD18A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inTransaction:]', symObjAddr: 0x900, symBinAddr: 0x85C4, symSize: 0xC }
-  - { offset: 0xD1C8, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inDeferredTransaction:]', symObjAddr: 0x90C, symBinAddr: 0x85D0, symSize: 0xC }
-  - { offset: 0xD206, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inExclusiveTransaction:]', symObjAddr: 0x918, symBinAddr: 0x85DC, symSize: 0xC }
-  - { offset: 0xD244, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inImmediateTransaction:]', symObjAddr: 0x924, symBinAddr: 0x85E8, symSize: 0xC }
-  - { offset: 0xD282, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0xA18, symBinAddr: 0x86DC, symSize: 0x10 }
-  - { offset: 0xD2A7, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0xA28, symBinAddr: 0x86EC, symSize: 0x8 }
-  - { offset: 0xD2C6, size: 0x8, addend: 0x0, symName: '___42-[SqfliteDarwinDatabaseQueue inSavePoint:]_block_invoke', symObjAddr: 0xA30, symBinAddr: 0x86F4, symSize: 0x1A8 }
-  - { offset: 0xD375, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b48r, symObjAddr: 0xBD8, symBinAddr: 0x889C, symSize: 0x44 }
-  - { offset: 0xD39E, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48r, symObjAddr: 0xC1C, symBinAddr: 0x88E0, symSize: 0x34 }
-  - { offset: 0xD3BD, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue checkpoint:error:]', symObjAddr: 0xC50, symBinAddr: 0x8914, symSize: 0x14 }
-  - { offset: 0xD410, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue checkpoint:name:error:]', symObjAddr: 0xC64, symBinAddr: 0x8928, symSize: 0x10 }
-  - { offset: 0xD472, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue checkpoint:name:logFrameCount:checkpointCount:error:]', symObjAddr: 0xC74, symBinAddr: 0x8938, symSize: 0xE8 }
-  - { offset: 0xD528, size: 0x8, addend: 0x0, symName: '___82-[SqfliteDarwinDatabaseQueue checkpoint:name:logFrameCount:checkpointCount:error:]_block_invoke', symObjAddr: 0xD5C, symBinAddr: 0x8A20, symSize: 0x54 }
-  - { offset: 0xD5CA, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48r, symObjAddr: 0xDB0, symBinAddr: 0x8A74, symSize: 0x3C }
-  - { offset: 0xD5F2, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue path]', symObjAddr: 0xDEC, symBinAddr: 0x8AB0, symSize: 0xC }
-  - { offset: 0xD626, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue setPath:]', symObjAddr: 0xDF8, symBinAddr: 0x8ABC, symSize: 0x8 }
-  - { offset: 0xD661, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue openFlags]', symObjAddr: 0xE00, symBinAddr: 0x8AC4, symSize: 0x8 }
-  - { offset: 0xD695, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue vfsName]', symObjAddr: 0xE08, symBinAddr: 0x8ACC, symSize: 0xC }
-  - { offset: 0xD6C9, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue setVfsName:]', symObjAddr: 0xE14, symBinAddr: 0x8AD8, symSize: 0x8 }
-  - { offset: 0xD704, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue .cxx_destruct]', symObjAddr: 0xE1C, symBinAddr: 0x8AE0, symSize: 0x48 }
-  - { offset: 0xDBEC, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinResultSet resultSetWithStatement:usingParentDatabase:shouldAutoClose:]', symObjAddr: 0x0, symBinAddr: 0x8B28, symSize: 0x90 }
-  - { offset: 0xDF18, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinResultSet resultSetWithStatement:usingParentDatabase:shouldAutoClose:]', symObjAddr: 0x0, symBinAddr: 0x8B28, symSize: 0x90 }
-  - { offset: 0xDF86, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dealloc]', symObjAddr: 0x90, symBinAddr: 0x8BB8, symSize: 0x5C }
-  - { offset: 0xDFB6, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet close]', symObjAddr: 0xEC, symBinAddr: 0x8C14, symSize: 0x44 }
-  - { offset: 0xDFE6, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet columnCount]', symObjAddr: 0x130, symBinAddr: 0x8C58, symSize: 0x18 }
-  - { offset: 0xE040, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet columnNameToIndexMap]', symObjAddr: 0x148, symBinAddr: 0x8C70, symSize: 0x128 }
-  - { offset: 0xE0DC, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet kvcMagic:]', symObjAddr: 0x270, symBinAddr: 0x8D98, symSize: 0xE8 }
-  - { offset: 0xE1D7, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet resultDict]', symObjAddr: 0x358, symBinAddr: 0x8E80, symSize: 0x124 }
-  - { offset: 0xE2B6, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet resultDictionary]', symObjAddr: 0x47C, symBinAddr: 0x8FA4, symSize: 0x108 }
-  - { offset: 0xE3A4, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet next]', symObjAddr: 0x584, symBinAddr: 0x90AC, symSize: 0x8 }
-  - { offset: 0xE3D6, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet nextWithError:]', symObjAddr: 0x58C, symBinAddr: 0x90B4, symSize: 0x1C }
-  - { offset: 0xE42A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet step]', symObjAddr: 0x5A8, symBinAddr: 0x90D0, symSize: 0x8 }
-  - { offset: 0xE45C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet stepWithError:]', symObjAddr: 0x5B0, symBinAddr: 0x90D8, symSize: 0x1C }
-  - { offset: 0xE4AF, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet internalStepWithError:]', symObjAddr: 0x5CC, symBinAddr: 0x90F4, symSize: 0x1C4 }
-  - { offset: 0xE59A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet hasAnotherRow]', symObjAddr: 0x790, symBinAddr: 0x92B8, symSize: 0x24 }
-  - { offset: 0xE5EE, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet columnIndexForName:]', symObjAddr: 0x7B4, symBinAddr: 0x92DC, symSize: 0xAC }
-  - { offset: 0xE64E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet intForColumn:]', symObjAddr: 0x860, symBinAddr: 0x9388, symSize: 0x28 }
-  - { offset: 0xE691, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet intForColumnIndex:]', symObjAddr: 0x888, symBinAddr: 0x93B0, symSize: 0x28 }
-  - { offset: 0xE6FA, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet longForColumn:]', symObjAddr: 0x8B0, symBinAddr: 0x93D8, symSize: 0x28 }
-  - { offset: 0xE73F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet longForColumnIndex:]', symObjAddr: 0x8D8, symBinAddr: 0x9400, symSize: 0x28 }
-  - { offset: 0xE7AA, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet longLongIntForColumn:]', symObjAddr: 0x900, symBinAddr: 0x9428, symSize: 0x28 }
-  - { offset: 0xE7EF, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet longLongIntForColumnIndex:]', symObjAddr: 0x928, symBinAddr: 0x9450, symSize: 0x28 }
-  - { offset: 0xE842, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet unsignedLongLongIntForColumn:]', symObjAddr: 0x950, symBinAddr: 0x9478, symSize: 0x28 }
-  - { offset: 0xE888, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet unsignedLongLongIntForColumnIndex:]', symObjAddr: 0x978, symBinAddr: 0x94A0, symSize: 0x4 }
-  - { offset: 0xE8CB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet boolForColumn:]', symObjAddr: 0x97C, symBinAddr: 0x94A4, symSize: 0x28 }
-  - { offset: 0xE911, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet boolForColumnIndex:]', symObjAddr: 0x9A4, symBinAddr: 0x94CC, symSize: 0x1C }
-  - { offset: 0xE956, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet doubleForColumn:]', symObjAddr: 0x9C0, symBinAddr: 0x94E8, symSize: 0x28 }
-  - { offset: 0xE99B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet doubleForColumnIndex:]', symObjAddr: 0x9E8, symBinAddr: 0x9510, symSize: 0x28 }
-  - { offset: 0xEA06, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet stringForColumnIndex:]', symObjAddr: 0xA10, symBinAddr: 0x9538, symSize: 0x8C }
-  - { offset: 0xEAA8, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet stringForColumn:]', symObjAddr: 0xA9C, symBinAddr: 0x95C4, symSize: 0x28 }
-  - { offset: 0xEAED, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dateForColumn:]', symObjAddr: 0xAC4, symBinAddr: 0x95EC, symSize: 0x28 }
-  - { offset: 0xEB32, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dateForColumnIndex:]', symObjAddr: 0xAEC, symBinAddr: 0x9614, symSize: 0xDC }
-  - { offset: 0xEB98, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dataForColumn:]', symObjAddr: 0xBC8, symBinAddr: 0x96F0, symSize: 0x28 }
-  - { offset: 0xEBDD, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dataForColumnIndex:]', symObjAddr: 0xBF0, symBinAddr: 0x9718, symSize: 0xB0 }
-  - { offset: 0xECBB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dataNoCopyForColumn:]', symObjAddr: 0xCA0, symBinAddr: 0x97C8, symSize: 0x28 }
-  - { offset: 0xED00, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dataNoCopyForColumnIndex:]', symObjAddr: 0xCC8, symBinAddr: 0x97F0, symSize: 0xB0 }
-  - { offset: 0xEDBF, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet columnIndexIsNull:]', symObjAddr: 0xD78, symBinAddr: 0x98A0, symSize: 0x34 }
-  - { offset: 0xEE19, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet columnIsNull:]', symObjAddr: 0xDAC, symBinAddr: 0x98D4, symSize: 0x28 }
-  - { offset: 0xEE5E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet UTF8StringForColumnIndex:]', symObjAddr: 0xDD4, symBinAddr: 0x98FC, symSize: 0x6C }
-  - { offset: 0xEED2, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet UTF8StringForColumn:]', symObjAddr: 0xE40, symBinAddr: 0x9968, symSize: 0x28 }
-  - { offset: 0xEF18, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet UTF8StringForColumnName:]', symObjAddr: 0xE68, symBinAddr: 0x9990, symSize: 0x4 }
-  - { offset: 0xEF5A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet objectForColumnIndex:]', symObjAddr: 0xE6C, symBinAddr: 0x9994, symSize: 0x11C }
-  - { offset: 0xEFE1, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet objectForColumnName:]', symObjAddr: 0xF88, symBinAddr: 0x9AB0, symSize: 0x4 }
-  - { offset: 0xF023, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet objectForColumn:]', symObjAddr: 0xF8C, symBinAddr: 0x9AB4, symSize: 0x28 }
-  - { offset: 0xF068, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet typeForColumn:]', symObjAddr: 0xFB4, symBinAddr: 0x9ADC, symSize: 0x60 }
-  - { offset: 0xF0BB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet typeForColumnIndex:]', symObjAddr: 0x1014, symBinAddr: 0x9B3C, symSize: 0x28 }
-  - { offset: 0xF10E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet columnNameForIndex:]', symObjAddr: 0x103C, symBinAddr: 0x9B64, symSize: 0x3C }
-  - { offset: 0xF168, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet objectAtIndexedSubscript:]', symObjAddr: 0x1078, symBinAddr: 0x9BA0, symSize: 0x4 }
-  - { offset: 0xF1AB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet objectForKeyedSubscript:]', symObjAddr: 0x107C, symBinAddr: 0x9BA4, symSize: 0x4 }
-  - { offset: 0xF1EE, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet bindWithArray:orDictionary:orVAList:]', symObjAddr: 0x1080, symBinAddr: 0x9BA8, symSize: 0x90 }
-  - { offset: 0xF255, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet bindWithArray:]', symObjAddr: 0x1110, symBinAddr: 0x9C38, symSize: 0xC }
-  - { offset: 0xF298, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet bindWithDictionary:]', symObjAddr: 0x111C, symBinAddr: 0x9C44, symSize: 0x10 }
-  - { offset: 0xF2DB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet parentDB]', symObjAddr: 0x112C, symBinAddr: 0x9C54, symSize: 0x8 }
-  - { offset: 0xF30F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet setParentDB:]', symObjAddr: 0x1134, symBinAddr: 0x9C5C, symSize: 0x30 }
-  - { offset: 0xF34D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet query]', symObjAddr: 0x1164, symBinAddr: 0x9C8C, symSize: 0xC }
-  - { offset: 0xF381, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet setQuery:]', symObjAddr: 0x1170, symBinAddr: 0x9C98, symSize: 0x8 }
-  - { offset: 0xF3BC, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet statement]', symObjAddr: 0x1178, symBinAddr: 0x9CA0, symSize: 0xC }
-  - { offset: 0xF3F0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet setStatement:]', symObjAddr: 0x1184, symBinAddr: 0x9CAC, symSize: 0x8 }
-  - { offset: 0xF42C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet shouldAutoClose]', symObjAddr: 0x118C, symBinAddr: 0x9CB4, symSize: 0x8 }
-  - { offset: 0xF460, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet setShouldAutoClose:]', symObjAddr: 0x1194, symBinAddr: 0x9CBC, symSize: 0x8 }
-  - { offset: 0xF498, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet .cxx_destruct]', symObjAddr: 0x119C, symBinAddr: 0x9CC4, symSize: 0x48 }
-  - { offset: 0xF58D, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase init]', symObjAddr: 0x0, symBinAddr: 0x9D0C, symSize: 0x84 }
-  - { offset: 0xF7BB, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase init]', symObjAddr: 0x0, symBinAddr: 0x9D0C, symSize: 0x84 }
-  - { offset: 0xF7EF, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase inDatabase:]', symObjAddr: 0x84, symBinAddr: 0x9D90, symSize: 0xAC }
-  - { offset: 0xF8B8, size: 0x8, addend: 0x0, symName: '___30-[SqfliteDatabase inDatabase:]_block_invoke', symObjAddr: 0x130, symBinAddr: 0x9E3C, symSize: 0x3C }
-  - { offset: 0xF906, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbHandleError:result:]', symObjAddr: 0x1C8, symBinAddr: 0x9E78, symSize: 0xDC }
-  - { offset: 0xF969, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbHandleError:operation:]', symObjAddr: 0x2A4, symBinAddr: 0x9F54, symSize: 0x17C }
-  - { offset: 0xF9F2, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbRunQueuedOperations:]', symObjAddr: 0x420, symBinAddr: 0xA0D0, symSize: 0xE0 }
-  - { offset: 0xFA6E, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase wrapSqlOperationHandler:operation:handler:]', symObjAddr: 0x500, symBinAddr: 0xA1B0, symSize: 0x148 }
-  - { offset: 0xFB36, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbDoExecute:operation:]', symObjAddr: 0x648, symBinAddr: 0xA2F8, symSize: 0x84 }
-  - { offset: 0xFB88, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbExecute:operation:]', symObjAddr: 0x6CC, symBinAddr: 0xA37C, symSize: 0x50 }
-  - { offset: 0xFBD6, size: 0x8, addend: 0x0, symName: '___39-[SqfliteDatabase dbExecute:operation:]_block_invoke', symObjAddr: 0x71C, symBinAddr: 0xA3CC, symSize: 0x1B8 }
-  - { offset: 0xFCAB, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbExecuteOrError:operation:]', symObjAddr: 0x8E4, symBinAddr: 0xA584, symSize: 0x194 }
-  - { offset: 0xFDB8, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbInsert:operation:]', symObjAddr: 0xA78, symBinAddr: 0xA718, symSize: 0x50 }
-  - { offset: 0xFE07, size: 0x8, addend: 0x0, symName: '___38-[SqfliteDatabase dbInsert:operation:]_block_invoke', symObjAddr: 0xAC8, symBinAddr: 0xA768, symSize: 0x10 }
-  - { offset: 0xFE63, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbDoInsert:operation:]', symObjAddr: 0xAD8, symBinAddr: 0xA778, symSize: 0x144 }
-  - { offset: 0xFF09, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbUpdate:operation:]', symObjAddr: 0xC1C, symBinAddr: 0xA8BC, symSize: 0x50 }
-  - { offset: 0xFF58, size: 0x8, addend: 0x0, symName: '___38-[SqfliteDatabase dbUpdate:operation:]_block_invoke', symObjAddr: 0xC6C, symBinAddr: 0xA90C, symSize: 0x10 }
-  - { offset: 0xFFB4, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbDoUpdate:operation:]', symObjAddr: 0xC7C, symBinAddr: 0xA91C, symSize: 0x118 }
-  - { offset: 0x10030, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbQuery:operation:]', symObjAddr: 0xD94, symBinAddr: 0xAA34, symSize: 0x50 }
-  - { offset: 0x1007F, size: 0x8, addend: 0x0, symName: '___37-[SqfliteDatabase dbQuery:operation:]_block_invoke', symObjAddr: 0xDE4, symBinAddr: 0xAA84, symSize: 0x10 }
-  - { offset: 0x100DB, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbDoQuery:operation:]', symObjAddr: 0xDF4, symBinAddr: 0xAA94, symSize: 0x270 }
-  - { offset: 0x101EF, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbQueryCursorNext:operation:]', symObjAddr: 0x1064, symBinAddr: 0xAD04, symSize: 0x260 }
-  - { offset: 0x102F3, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbBatch:operation:]', symObjAddr: 0x12C4, symBinAddr: 0xAF64, symSize: 0x3C8 }
-  - { offset: 0x103BD, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase closeCursorById:]', symObjAddr: 0x168C, symBinAddr: 0xB32C, symSize: 0x44 }
-  - { offset: 0x1040F, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase closeCursor:]', symObjAddr: 0x16D0, symBinAddr: 0xB370, symSize: 0xA4 }
-  - { offset: 0x1047A, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase databaseId]', symObjAddr: 0x1774, symBinAddr: 0xB414, symSize: 0xC }
-  - { offset: 0x104AE, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setDatabaseId:]', symObjAddr: 0x1780, symBinAddr: 0xB420, symSize: 0x8 }
-  - { offset: 0x104E9, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase fmDatabaseQueue]', symObjAddr: 0x1788, symBinAddr: 0xB428, symSize: 0xC }
-  - { offset: 0x1051D, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setFmDatabaseQueue:]', symObjAddr: 0x1794, symBinAddr: 0xB434, symSize: 0x8 }
-  - { offset: 0x10558, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase cursorMap]', symObjAddr: 0x179C, symBinAddr: 0xB43C, symSize: 0xC }
-  - { offset: 0x1058C, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setCursorMap:]', symObjAddr: 0x17A8, symBinAddr: 0xB448, symSize: 0x8 }
-  - { offset: 0x105C7, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase logLevel]', symObjAddr: 0x17B0, symBinAddr: 0xB450, symSize: 0x8 }
-  - { offset: 0x105FB, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setLogLevel:]', symObjAddr: 0x17B8, symBinAddr: 0xB458, symSize: 0x8 }
-  - { offset: 0x10634, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase currentTransactionId]', symObjAddr: 0x17C0, symBinAddr: 0xB460, symSize: 0xC }
-  - { offset: 0x10668, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setCurrentTransactionId:]', symObjAddr: 0x17CC, symBinAddr: 0xB46C, symSize: 0x8 }
-  - { offset: 0x106A3, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase noTransactionOperationQueue]', symObjAddr: 0x17D4, symBinAddr: 0xB474, symSize: 0xC }
-  - { offset: 0x106D7, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setNoTransactionOperationQueue:]', symObjAddr: 0x17E0, symBinAddr: 0xB480, symSize: 0x8 }
-  - { offset: 0x10712, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase lastCursorId]', symObjAddr: 0x17E8, symBinAddr: 0xB488, symSize: 0x8 }
-  - { offset: 0x10746, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setLastCursorId:]', symObjAddr: 0x17F0, symBinAddr: 0xB490, symSize: 0x8 }
-  - { offset: 0x1077F, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase lastTransactionId]', symObjAddr: 0x17F8, symBinAddr: 0xB498, symSize: 0x8 }
-  - { offset: 0x107B3, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setLastTransactionId:]', symObjAddr: 0x1800, symBinAddr: 0xB4A0, symSize: 0x8 }
-  - { offset: 0x107EC, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase path]', symObjAddr: 0x1808, symBinAddr: 0xB4A8, symSize: 0xC }
-  - { offset: 0x10820, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setPath:]', symObjAddr: 0x1814, symBinAddr: 0xB4B4, symSize: 0x8 }
-  - { offset: 0x1085B, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase singleInstance]', symObjAddr: 0x181C, symBinAddr: 0xB4BC, symSize: 0x8 }
-  - { offset: 0x1088F, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setSingleInstance:]', symObjAddr: 0x1824, symBinAddr: 0xB4C4, symSize: 0x8 }
-  - { offset: 0x108C7, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase inTransaction]', symObjAddr: 0x182C, symBinAddr: 0xB4CC, symSize: 0x8 }
-  - { offset: 0x108FB, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setInTransaction:]', symObjAddr: 0x1834, symBinAddr: 0xB4D4, symSize: 0x8 }
-  - { offset: 0x10933, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase .cxx_destruct]', symObjAddr: 0x183C, symBinAddr: 0xB4DC, symSize: 0x60 }
-  - { offset: 0x10FAA, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getMethod]', symObjAddr: 0x0, symBinAddr: 0xB53C, symSize: 0x8 }
-  - { offset: 0x1131E, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getMethod]', symObjAddr: 0x0, symBinAddr: 0xB53C, symSize: 0x8 }
-  - { offset: 0x1134E, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getSql]', symObjAddr: 0x8, symBinAddr: 0xB544, symSize: 0x8 }
-  - { offset: 0x1137E, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getSqlArguments]', symObjAddr: 0x10, symBinAddr: 0xB54C, symSize: 0x8 }
-  - { offset: 0x113AE, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getNoResult]', symObjAddr: 0x18, symBinAddr: 0xB554, symSize: 0x8 }
-  - { offset: 0x113DE, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getContinueOnError]', symObjAddr: 0x20, symBinAddr: 0xB55C, symSize: 0x8 }
-  - { offset: 0x1140F, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation success:]', symObjAddr: 0x28, symBinAddr: 0xB564, symSize: 0x4 }
-  - { offset: 0x11447, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation error:]', symObjAddr: 0x2C, symBinAddr: 0xB568, symSize: 0x4 }
-  - { offset: 0x1147E, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getArgument:]', symObjAddr: 0x30, symBinAddr: 0xB56C, symSize: 0x8 }
-  - { offset: 0x114B9, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation hasArgument:]', symObjAddr: 0x38, symBinAddr: 0xB574, symSize: 0x8 }
-  - { offset: 0x114F4, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getTransactionId]', symObjAddr: 0x40, symBinAddr: 0xB57C, symSize: 0x70 }
-  - { offset: 0x11538, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getInTransactionChange]', symObjAddr: 0xB0, symBinAddr: 0xB5EC, symSize: 0x10 }
-  - { offset: 0x1156A, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation hasNullTransactionId]', symObjAddr: 0xC0, symBinAddr: 0xB5FC, symSize: 0x60 }
-  - { offset: 0x1159E, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation getMethod]', symObjAddr: 0x120, symBinAddr: 0xB65C, symSize: 0x14 }
-  - { offset: 0x115D2, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation getSql]', symObjAddr: 0x134, symBinAddr: 0xB670, symSize: 0x14 }
-  - { offset: 0x11606, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation getSqlArguments]', symObjAddr: 0x148, symBinAddr: 0xB684, symSize: 0x60 }
-  - { offset: 0x1164A, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation getNoResult]', symObjAddr: 0x1A8, symBinAddr: 0xB6E4, symSize: 0x8 }
-  - { offset: 0x1167E, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation getContinueOnError]', symObjAddr: 0x1B0, symBinAddr: 0xB6EC, symSize: 0x8 }
-  - { offset: 0x116B3, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation success:]', symObjAddr: 0x1B8, symBinAddr: 0xB6F4, symSize: 0x4 }
-  - { offset: 0x116F0, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation error:]', symObjAddr: 0x1BC, symBinAddr: 0xB6F8, symSize: 0x4 }
-  - { offset: 0x1172C, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation handleSuccess:]', symObjAddr: 0x1C0, symBinAddr: 0xB6FC, symSize: 0xD4 }
-  - { offset: 0x1176B, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation handleErrorContinue:]', symObjAddr: 0x294, symBinAddr: 0xB7D0, symSize: 0x1E8 }
-  - { offset: 0x117CA, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation handleError:]', symObjAddr: 0x47C, symBinAddr: 0xB9B8, symSize: 0x10 }
-  - { offset: 0x1181C, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation getArgument:]', symObjAddr: 0x48C, symBinAddr: 0xB9C8, symSize: 0x8 }
-  - { offset: 0x1185E, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation hasArgument:]', symObjAddr: 0x494, symBinAddr: 0xB9D0, symSize: 0x34 }
-  - { offset: 0x118A1, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation dictionary]', symObjAddr: 0x4C8, symBinAddr: 0xBA04, symSize: 0xC }
-  - { offset: 0x118D5, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation setDictionary:]', symObjAddr: 0x4D4, symBinAddr: 0xBA10, symSize: 0x8 }
-  - { offset: 0x11910, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation results]', symObjAddr: 0x4DC, symBinAddr: 0xBA18, symSize: 0xC }
-  - { offset: 0x11944, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation setResults:]', symObjAddr: 0x4E8, symBinAddr: 0xBA24, symSize: 0x8 }
-  - { offset: 0x1197F, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation error]', symObjAddr: 0x4F0, symBinAddr: 0xBA2C, symSize: 0xC }
-  - { offset: 0x119B3, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation setError:]', symObjAddr: 0x4FC, symBinAddr: 0xBA38, symSize: 0x8 }
-  - { offset: 0x119EE, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation noResult]', symObjAddr: 0x504, symBinAddr: 0xBA40, symSize: 0xC }
-  - { offset: 0x11A22, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation setNoResult:]', symObjAddr: 0x510, symBinAddr: 0xBA4C, symSize: 0x8 }
-  - { offset: 0x11A5B, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation continueOnError]', symObjAddr: 0x518, symBinAddr: 0xBA54, symSize: 0xC }
-  - { offset: 0x11A8F, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation setContinueOnError:]', symObjAddr: 0x524, symBinAddr: 0xBA60, symSize: 0x8 }
-  - { offset: 0x11AC8, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation .cxx_destruct]', symObjAddr: 0x52C, symBinAddr: 0xBA68, symSize: 0x3C }
-  - { offset: 0x11AF8, size: 0x8, addend: 0x0, symName: '+[SqfliteMethodCallOperation newWithCall:result:]', symObjAddr: 0x568, symBinAddr: 0xBAA4, symSize: 0x74 }
-  - { offset: 0x11B57, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation getMethod]', symObjAddr: 0x5DC, symBinAddr: 0xBB18, symSize: 0x8 }
-  - { offset: 0x11B8B, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation getSql]', symObjAddr: 0x5E4, symBinAddr: 0xBB20, symSize: 0x54 }
-  - { offset: 0x11BBF, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation getNoResult]', symObjAddr: 0x638, symBinAddr: 0xBB74, symSize: 0x68 }
-  - { offset: 0x11C03, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation getContinueOnError]', symObjAddr: 0x6A0, symBinAddr: 0xBBDC, symSize: 0x68 }
-  - { offset: 0x11C47, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation getSqlArguments]', symObjAddr: 0x708, symBinAddr: 0xBC44, symSize: 0x78 }
-  - { offset: 0x11C8C, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation success:]', symObjAddr: 0x780, symBinAddr: 0xBCBC, symSize: 0x10 }
-  - { offset: 0x11CE0, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation error:]', symObjAddr: 0x790, symBinAddr: 0xBCCC, symSize: 0x10 }
-  - { offset: 0x11D33, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation getArgument:]', symObjAddr: 0x7A0, symBinAddr: 0xBCDC, symSize: 0x6C }
-  - { offset: 0x11D76, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation flutterMethodCall]', symObjAddr: 0x80C, symBinAddr: 0xBD48, symSize: 0xC }
-  - { offset: 0x11DAA, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation setFlutterMethodCall:]', symObjAddr: 0x818, symBinAddr: 0xBD54, symSize: 0x8 }
-  - { offset: 0x11DE6, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation flutterResult]', symObjAddr: 0x820, symBinAddr: 0xBD5C, symSize: 0xC }
-  - { offset: 0x11E1A, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation setFlutterResult:]', symObjAddr: 0x82C, symBinAddr: 0xBD68, symSize: 0x8 }
-  - { offset: 0x11E56, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation .cxx_destruct]', symObjAddr: 0x834, symBinAddr: 0xBD70, symSize: 0x30 }
-  - { offset: 0x11E86, size: 0x8, addend: 0x0, symName: '-[SqfliteQueuedOperation operation]', symObjAddr: 0x864, symBinAddr: 0xBDA0, symSize: 0xC }
-  - { offset: 0x11EBA, size: 0x8, addend: 0x0, symName: '-[SqfliteQueuedOperation setOperation:]', symObjAddr: 0x870, symBinAddr: 0xBDAC, symSize: 0x8 }
-  - { offset: 0x11EF5, size: 0x8, addend: 0x0, symName: '-[SqfliteQueuedOperation handler]', symObjAddr: 0x878, symBinAddr: 0xBDB4, symSize: 0xC }
-  - { offset: 0x11F29, size: 0x8, addend: 0x0, symName: '-[SqfliteQueuedOperation setHandler:]', symObjAddr: 0x884, symBinAddr: 0xBDC0, symSize: 0x8 }
-  - { offset: 0x11F64, size: 0x8, addend: 0x0, symName: '-[SqfliteQueuedOperation .cxx_destruct]', symObjAddr: 0x88C, symBinAddr: 0xBDC8, symSize: 0x30 }
-  - { offset: 0x1202A, size: 0x8, addend: 0x0, symName: _sqfliteHasSqlLogLevel, symObjAddr: 0x0, symBinAddr: 0xBDF8, symSize: 0xC }
-  - { offset: 0x120ED, size: 0x8, addend: 0x0, symName: _SqfliteMethodExecute, symObjAddr: 0x4528, symBinAddr: 0x181E0, symSize: 0x0 }
-  - { offset: 0x12102, size: 0x8, addend: 0x0, symName: _SqfliteMethodInsert, symObjAddr: 0x4530, symBinAddr: 0x181E8, symSize: 0x0 }
-  - { offset: 0x12117, size: 0x8, addend: 0x0, symName: _SqfliteMethodUpdate, symObjAddr: 0x4538, symBinAddr: 0x181F0, symSize: 0x0 }
-  - { offset: 0x1212C, size: 0x8, addend: 0x0, symName: _SqfliteMethodQuery, symObjAddr: 0x4540, symBinAddr: 0x181F8, symSize: 0x0 }
-  - { offset: 0x12141, size: 0x8, addend: 0x0, symName: _SqliteErrorCode, symObjAddr: 0x4548, symBinAddr: 0x18200, symSize: 0x0 }
-  - { offset: 0x12156, size: 0x8, addend: 0x0, symName: _SqfliteErrorBadParam, symObjAddr: 0x4550, symBinAddr: 0x18208, symSize: 0x0 }
-  - { offset: 0x1216B, size: 0x8, addend: 0x0, symName: _SqfliteFsErrorCode, symObjAddr: 0x4558, symBinAddr: 0x18210, symSize: 0x0 }
-  - { offset: 0x12180, size: 0x8, addend: 0x0, symName: _SqfliteParamSql, symObjAddr: 0x4560, symBinAddr: 0x18218, symSize: 0x0 }
-  - { offset: 0x12195, size: 0x8, addend: 0x0, symName: _SqfliteParamSqlArguments, symObjAddr: 0x4568, symBinAddr: 0x18220, symSize: 0x0 }
-  - { offset: 0x121AA, size: 0x8, addend: 0x0, symName: _SqfliteParamInTransactionChange, symObjAddr: 0x4570, symBinAddr: 0x18228, symSize: 0x0 }
-  - { offset: 0x121BF, size: 0x8, addend: 0x0, symName: _SqfliteParamTransactionId, symObjAddr: 0x4578, symBinAddr: 0x18230, symSize: 0x0 }
-  - { offset: 0x121D4, size: 0x8, addend: 0x0, symName: _SqfliteParamNoResult, symObjAddr: 0x4580, symBinAddr: 0x18238, symSize: 0x0 }
-  - { offset: 0x121E9, size: 0x8, addend: 0x0, symName: _SqfliteParamContinueOnError, symObjAddr: 0x4588, symBinAddr: 0x18240, symSize: 0x0 }
-  - { offset: 0x121FE, size: 0x8, addend: 0x0, symName: _SqfliteParamMethod, symObjAddr: 0x4590, symBinAddr: 0x18248, symSize: 0x0 }
-  - { offset: 0x12213, size: 0x8, addend: 0x0, symName: _SqfliteParamResult, symObjAddr: 0x4598, symBinAddr: 0x18250, symSize: 0x0 }
-  - { offset: 0x12228, size: 0x8, addend: 0x0, symName: _SqfliteParamError, symObjAddr: 0x45A0, symBinAddr: 0x18258, symSize: 0x0 }
-  - { offset: 0x1223D, size: 0x8, addend: 0x0, symName: _SqfliteParamErrorCode, symObjAddr: 0x45A8, symBinAddr: 0x18260, symSize: 0x0 }
-  - { offset: 0x12252, size: 0x8, addend: 0x0, symName: _SqfliteParamErrorMessage, symObjAddr: 0x45B0, symBinAddr: 0x18268, symSize: 0x0 }
-  - { offset: 0x12267, size: 0x8, addend: 0x0, symName: _SqfliteParamErrorData, symObjAddr: 0x45B8, symBinAddr: 0x18270, symSize: 0x0 }
-  - { offset: 0x1227C, size: 0x8, addend: 0x0, symName: _SqfliteSqlPragmaSqliteDefensiveOff, symObjAddr: 0x45C0, symBinAddr: 0x18278, symSize: 0x0 }
-  - { offset: 0x122D8, size: 0x8, addend: 0x0, symName: _logLevel, symObjAddr: 0x13058, symBinAddr: 0x21270, symSize: 0x0 }
-  - { offset: 0x122ED, size: 0x8, addend: 0x0, symName: __lastDatabaseId, symObjAddr: 0x13060, symBinAddr: 0x21278, symSize: 0x0 }
-  - { offset: 0x12309, size: 0x8, addend: 0x0, symName: __databaseOpenCount, symObjAddr: 0x13068, symBinAddr: 0x21280, symSize: 0x0 }
-  - { offset: 0x123C3, size: 0x8, addend: 0x0, symName: _sqfliteHasSqlLogLevel, symObjAddr: 0x0, symBinAddr: 0xBDF8, symSize: 0xC }
-  - { offset: 0x123ED, size: 0x8, addend: 0x0, symName: _sqfliteHasVerboseLogLevel, symObjAddr: 0xC, symBinAddr: 0xBE04, symSize: 0xC }
-  - { offset: 0x12416, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin registerWithRegistrar:]', symObjAddr: 0x18, symBinAddr: 0xBE10, symSize: 0x10C }
-  - { offset: 0x12471, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin init]', symObjAddr: 0x124, symBinAddr: 0xBF1C, symSize: 0xB8 }
-  - { offset: 0x124A5, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin getDatabaseOrError:result:]', symObjAddr: 0x1DC, symBinAddr: 0xBFD4, symSize: 0x100 }
-  - { offset: 0x1254D, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleError:result:]', symObjAddr: 0x2DC, symBinAddr: 0xC0D4, symSize: 0xCC }
-  - { offset: 0x125B0, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleError:operation:]', symObjAddr: 0x3A8, symBinAddr: 0xC1A0, symSize: 0x16C }
-  - { offset: 0x12639, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin toSqlValue:]', symObjAddr: 0x514, symBinAddr: 0xC30C, symSize: 0x12C }
-  - { offset: 0x12700, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin fromSqlValue:]', symObjAddr: 0x640, symBinAddr: 0xC438, symSize: 0x94 }
-  - { offset: 0x1273F, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin arrayIsEmpty:]', symObjAddr: 0x6D4, symBinAddr: 0xC4CC, symSize: 0x84 }
-  - { offset: 0x1277E, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin toSqlArguments:]', symObjAddr: 0x758, symBinAddr: 0xC550, symSize: 0xD8 }
-  - { offset: 0x127EC, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin fromSqlDictionary:]', symObjAddr: 0x830, symBinAddr: 0xC628, symSize: 0x94 }
-  - { offset: 0x1283C, size: 0x8, addend: 0x0, symName: '___35+[SqflitePlugin fromSqlDictionary:]_block_invoke', symObjAddr: 0x8C4, symBinAddr: 0xC6BC, symSize: 0x70 }
-  - { offset: 0x1289F, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin rsObjectForColumn:index:]', symObjAddr: 0x944, symBinAddr: 0xC72C, symSize: 0x154 }
-  - { offset: 0x12971, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin resultSetToResults:cursorPageSize:]', symObjAddr: 0xA98, symBinAddr: 0xC880, symSize: 0x244 }
-  - { offset: 0x12A63, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin query:fmdb:operation:]', symObjAddr: 0xCDC, symBinAddr: 0xCAC4, symSize: 0x290 }
-  - { offset: 0x12B7E, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleQueryCall:result:]', symObjAddr: 0xF6C, symBinAddr: 0xCD54, symSize: 0xF0 }
-  - { offset: 0x12BE1, size: 0x8, addend: 0x0, symName: '___40-[SqflitePlugin handleQueryCall:result:]_block_invoke', symObjAddr: 0x105C, symBinAddr: 0xCE44, symSize: 0x78 }
-  - { offset: 0x12C6D, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48b, symObjAddr: 0x10D4, symBinAddr: 0xCEBC, symSize: 0x3C }
-  - { offset: 0x12C96, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s, symObjAddr: 0x1110, symBinAddr: 0xCEF8, symSize: 0x30 }
-  - { offset: 0x12CB5, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleQueryCursorNextCall:result:]', symObjAddr: 0x1140, symBinAddr: 0xCF28, symSize: 0xF0 }
-  - { offset: 0x12D18, size: 0x8, addend: 0x0, symName: '___50-[SqflitePlugin handleQueryCursorNextCall:result:]_block_invoke', symObjAddr: 0x1230, symBinAddr: 0xD018, symSize: 0x78 }
-  - { offset: 0x12DA4, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleInsertCall:result:]', symObjAddr: 0x12A8, symBinAddr: 0xD090, symSize: 0xF0 }
-  - { offset: 0x12E07, size: 0x8, addend: 0x0, symName: '___41-[SqflitePlugin handleInsertCall:result:]_block_invoke', symObjAddr: 0x1398, symBinAddr: 0xD180, symSize: 0x78 }
-  - { offset: 0x12E93, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleUpdateCall:result:]', symObjAddr: 0x1410, symBinAddr: 0xD1F8, symSize: 0xF0 }
-  - { offset: 0x12EF6, size: 0x8, addend: 0x0, symName: '___41-[SqflitePlugin handleUpdateCall:result:]_block_invoke', symObjAddr: 0x1500, symBinAddr: 0xD2E8, symSize: 0x78 }
-  - { offset: 0x12F82, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleExecuteCall:result:]', symObjAddr: 0x1578, symBinAddr: 0xD360, symSize: 0xF0 }
-  - { offset: 0x12FE5, size: 0x8, addend: 0x0, symName: '___42-[SqflitePlugin handleExecuteCall:result:]_block_invoke', symObjAddr: 0x1668, symBinAddr: 0xD450, symSize: 0x78 }
-  - { offset: 0x13071, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleBatchCall:result:]', symObjAddr: 0x16E0, symBinAddr: 0xD4C8, symSize: 0xF0 }
-  - { offset: 0x130D4, size: 0x8, addend: 0x0, symName: '___40-[SqflitePlugin handleBatchCall:result:]_block_invoke', symObjAddr: 0x17D0, symBinAddr: 0xD5B8, symSize: 0x78 }
-  - { offset: 0x13160, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin isInMemoryPath:]', symObjAddr: 0x1848, symBinAddr: 0xD630, symSize: 0x10 }
-  - { offset: 0x131A1, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin makeOpenResult:recovered:recoveredInTransaction:]', symObjAddr: 0x1858, symBinAddr: 0xD640, symSize: 0xD8 }
-  - { offset: 0x13213, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleOpenDatabaseCall:result:]', symObjAddr: 0x1930, symBinAddr: 0xD718, symSize: 0x650 }
-  - { offset: 0x134D0, size: 0x8, addend: 0x0, symName: '___47-[SqflitePlugin handleOpenDatabaseCall:result:]_block_invoke', symObjAddr: 0x1F80, symBinAddr: 0xDD68, symSize: 0x10 }
-  - { offset: 0x1350D, size: 0x8, addend: 0x0, symName: '___47-[SqflitePlugin handleOpenDatabaseCall:result:]_block_invoke_2', symObjAddr: 0x1F90, symBinAddr: 0xDD78, symSize: 0x1C }
-  - { offset: 0x13577, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleCloseDatabaseCall:result:]', symObjAddr: 0x1FAC, symBinAddr: 0xDD94, symSize: 0xF8 }
-  - { offset: 0x135E7, size: 0x8, addend: 0x0, symName: '___48-[SqflitePlugin handleCloseDatabaseCall:result:]_block_invoke', symObjAddr: 0x20A4, symBinAddr: 0xDE8C, symSize: 0x10 }
-  - { offset: 0x13636, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b, symObjAddr: 0x20B4, symBinAddr: 0xDE9C, symSize: 0x10 }
-  - { offset: 0x1365F, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin closeDatabase:callback:]', symObjAddr: 0x20C4, symBinAddr: 0xDEAC, symSize: 0x230 }
-  - { offset: 0x1370D, size: 0x8, addend: 0x0, symName: '___40-[SqflitePlugin closeDatabase:callback:]_block_invoke', symObjAddr: 0x22F4, symBinAddr: 0xE0DC, symSize: 0x2C }
-  - { offset: 0x13766, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin deleteSimpleFile:]', symObjAddr: 0x237C, symBinAddr: 0xE108, symSize: 0xB8 }
-  - { offset: 0x137C1, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin deleteDatabaseFile:]', symObjAddr: 0x2434, symBinAddr: 0xE1C0, symSize: 0xF8 }
-  - { offset: 0x1381D, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleDeleteDatabaseCall:result:]', symObjAddr: 0x252C, symBinAddr: 0xE2B8, symSize: 0x1F4 }
-  - { offset: 0x138C1, size: 0x8, addend: 0x0, symName: '___49-[SqflitePlugin handleDeleteDatabaseCall:result:]_block_invoke', symObjAddr: 0x2720, symBinAddr: 0xE4AC, symSize: 0x34 }
-  - { offset: 0x13934, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin databaseExists:]', symObjAddr: 0x2754, symBinAddr: 0xE4E0, symSize: 0x8C }
-  - { offset: 0x13990, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleDatabaseExistsCall:result:]', symObjAddr: 0x27E0, symBinAddr: 0xE56C, symSize: 0xB8 }
-  - { offset: 0x13A1B, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleDebugCall:result:]', symObjAddr: 0x2898, symBinAddr: 0xE624, symSize: 0x21C }
-  - { offset: 0x13AC5, size: 0x8, addend: 0x0, symName: '___40-[SqflitePlugin handleDebugCall:result:]_block_invoke', symObjAddr: 0x2AB4, symBinAddr: 0xE840, symSize: 0x16C }
-  - { offset: 0x13B5E, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0x2C20, symBinAddr: 0xE9AC, symSize: 0x28 }
-  - { offset: 0x13B87, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleDebugModeCall:result:]', symObjAddr: 0x2C48, symBinAddr: 0xE9D4, symSize: 0x88 }
-  - { offset: 0x13C1A, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleOptionsCall:result:]', symObjAddr: 0x2CD0, symBinAddr: 0xEA5C, symSize: 0xAC }
-  - { offset: 0x13C9D, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleGetDatabasesPath:result:]', symObjAddr: 0x2D7C, symBinAddr: 0xEB08, symSize: 0x7C }
-  - { offset: 0x13D4F, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleDarwinCreateUnprotectedFolder:result:]', symObjAddr: 0x2DF8, symBinAddr: 0xEB84, symSize: 0x284 }
-  - { offset: 0x13E4B, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleMethodCall:result:]', symObjAddr: 0x307C, symBinAddr: 0xEE08, symSize: 0x544 }
-  - { offset: 0x13EC7, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin databaseMap]', symObjAddr: 0x35C0, symBinAddr: 0xF34C, symSize: 0xC }
-  - { offset: 0x13EFB, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin setDatabaseMap:]', symObjAddr: 0x35CC, symBinAddr: 0xF358, symSize: 0x8 }
-  - { offset: 0x13F36, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin mapLock]', symObjAddr: 0x35D4, symBinAddr: 0xF360, symSize: 0xC }
-  - { offset: 0x13F6A, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin setMapLock:]', symObjAddr: 0x35E0, symBinAddr: 0xF36C, symSize: 0x8 }
-  - { offset: 0x13FA5, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin singleInstanceDatabaseMap]', symObjAddr: 0x35E8, symBinAddr: 0xF374, symSize: 0xC }
-  - { offset: 0x13FD9, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin setSingleInstanceDatabaseMap:]', symObjAddr: 0x35F4, symBinAddr: 0xF380, symSize: 0x8 }
-  - { offset: 0x14014, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin .cxx_destruct]', symObjAddr: 0x35FC, symBinAddr: 0xF388, symSize: 0x3C }
+  - { offset: 0x7849, size: 0x8, addend: 0x0, symName: _sqflite_darwinVersionString, symObjAddr: 0x0, symBinAddr: 0x13A08, symSize: 0x0 }
+  - { offset: 0x787D, size: 0x8, addend: 0x0, symName: _sqflite_darwinVersionNumber, symObjAddr: 0x30, symBinAddr: 0x13A38, symSize: 0x0 }
+  - { offset: 0x78B9, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor cursorId]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0xC }
+  - { offset: 0x7B94, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor cursorId]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0xC }
+  - { offset: 0x7BC8, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor setCursorId:]', symObjAddr: 0xC, symBinAddr: 0x400C, symSize: 0x8 }
+  - { offset: 0x7C03, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor pageSize]', symObjAddr: 0x14, symBinAddr: 0x4014, symSize: 0xC }
+  - { offset: 0x7C37, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor setPageSize:]', symObjAddr: 0x20, symBinAddr: 0x4020, symSize: 0x8 }
+  - { offset: 0x7C72, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor resultSet]', symObjAddr: 0x28, symBinAddr: 0x4028, symSize: 0xC }
+  - { offset: 0x7CA6, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor setResultSet:]', symObjAddr: 0x34, symBinAddr: 0x4034, symSize: 0x8 }
+  - { offset: 0x7CE1, size: 0x8, addend: 0x0, symName: '-[SqfliteCursor .cxx_destruct]', symObjAddr: 0x3C, symBinAddr: 0x403C, symSize: 0x3C }
+  - { offset: 0x7D63, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase databaseWithPath:]', symObjAddr: 0x0, symBinAddr: 0x4078, symSize: 0x48 }
+  - { offset: 0x7D83, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase SqfliteDarwinDBVersion]', symObjAddr: 0x220, symBinAddr: 0x4298, symSize: 0x74 }
+  - { offset: 0x7DAC, size: 0x8, addend: 0x0, symName: _SqfliteDarwinDBVersion.once, symObjAddr: 0x18328, symBinAddr: 0x22B60, symSize: 0x0 }
+  - { offset: 0x7DC1, size: 0x8, addend: 0x0, symName: _SqfliteDarwinDBVersion.SqfliteDarwinDBVersionVal, symObjAddr: 0x18330, symBinAddr: 0x22B68, symSize: 0x0 }
+  - { offset: 0x7EA7, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase inSavePoint:]', symObjAddr: 0x2B30, symBinAddr: 0x6BA8, symSize: 0x13C }
+  - { offset: 0x7ED2, size: 0x8, addend: 0x0, symName: '_inSavePoint:.savePointIdx', symObjAddr: 0x18338, symBinAddr: 0x22B70, symSize: 0x0 }
+  - { offset: 0x836F, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase databaseWithPath:]', symObjAddr: 0x0, symBinAddr: 0x4078, symSize: 0x48 }
+  - { offset: 0x83B2, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase databaseWithURL:]', symObjAddr: 0x48, symBinAddr: 0x40C0, symSize: 0x48 }
+  - { offset: 0x83F5, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase init]', symObjAddr: 0x90, symBinAddr: 0x4108, symSize: 0x8 }
+  - { offset: 0x8427, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase initWithURL:]', symObjAddr: 0x98, symBinAddr: 0x4110, symSize: 0x4C }
+  - { offset: 0x846A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase initWithPath:]', symObjAddr: 0xE4, symBinAddr: 0x415C, symSize: 0xB8 }
+  - { offset: 0x84BD, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase dealloc]', symObjAddr: 0x19C, symBinAddr: 0x4214, symSize: 0x44 }
+  - { offset: 0x84D3, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase initWithPath:].cold.1', symObjAddr: 0x336C, symBinAddr: 0xF6B8, symSize: 0x28 }
+  - { offset: 0x84EA, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase dealloc]', symObjAddr: 0x19C, symBinAddr: 0x4214, symSize: 0x44 }
+  - { offset: 0x851A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase databaseURL]', symObjAddr: 0x1E0, symBinAddr: 0x4258, symSize: 0x34 }
+  - { offset: 0x854E, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase SqfliteDarwinDBUserVersion]', symObjAddr: 0x214, symBinAddr: 0x428C, symSize: 0xC }
+  - { offset: 0x8615, size: 0x8, addend: 0x0, symName: '___47+[SqfliteDarwinDatabase SqfliteDarwinDBVersion]_block_invoke', symObjAddr: 0x294, symBinAddr: 0x430C, symSize: 0x16C }
+  - { offset: 0x86E2, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase sqliteLibVersion]', symObjAddr: 0x400, symBinAddr: 0x4478, symSize: 0x40 }
+  - { offset: 0x872B, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase isSQLiteThreadSafe]', symObjAddr: 0x440, symBinAddr: 0x44B8, symSize: 0x1C }
+  - { offset: 0x8768, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase sqliteHandle]', symObjAddr: 0x45C, symBinAddr: 0x44D4, symSize: 0x8 }
+  - { offset: 0x879C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase sqlitePath]', symObjAddr: 0x464, symBinAddr: 0x44DC, symSize: 0x50 }
+  - { offset: 0x87D0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase limitFor:value:]', symObjAddr: 0x4B4, symBinAddr: 0x452C, symSize: 0x10 }
+  - { offset: 0x885C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase open]', symObjAddr: 0x4C4, symBinAddr: 0x453C, symSize: 0x90 }
+  - { offset: 0x88DA, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase openWithFlags:]', symObjAddr: 0x554, symBinAddr: 0x45CC, symSize: 0x8 }
+  - { offset: 0x891A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase openWithFlags:vfs:]', symObjAddr: 0x55C, symBinAddr: 0x45D4, symSize: 0xD8 }
+  - { offset: 0x89CB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase close]', symObjAddr: 0x634, symBinAddr: 0x46AC, symSize: 0xC4 }
+  - { offset: 0x8B04, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setMaxBusyRetryTimeInterval:]', symObjAddr: 0x6F8, symBinAddr: 0x4770, symSize: 0x34 }
+  - { offset: 0x8B9F, size: 0x8, addend: 0x0, symName: _SqfliteDarwinDBDatabaseBusyHandler, symObjAddr: 0x72C, symBinAddr: 0x47A4, symSize: 0xA8 }
+  - { offset: 0x8C89, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase maxBusyRetryTimeInterval]', symObjAddr: 0x7D4, symBinAddr: 0x484C, symSize: 0x8 }
+  - { offset: 0x8CBC, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase busyRetryTimeout]', symObjAddr: 0x7DC, symBinAddr: 0x4854, symSize: 0x44 }
+  - { offset: 0x8D08, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setBusyRetryTimeout:]', symObjAddr: 0x820, symBinAddr: 0x4898, symSize: 0x40 }
+  - { offset: 0x8D5D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase hasOpenResultSets]', symObjAddr: 0x860, symBinAddr: 0x48D8, symSize: 0x20 }
+  - { offset: 0x8D93, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase closeOpenResultSets]', symObjAddr: 0x880, symBinAddr: 0x48F8, symSize: 0x138 }
+  - { offset: 0x8E0B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultSetDidClose:]', symObjAddr: 0x9B8, symBinAddr: 0x4A30, symSize: 0x44 }
+  - { offset: 0x8E5D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase clearCachedStatements]', symObjAddr: 0x9FC, symBinAddr: 0x4A74, symSize: 0x1A0 }
+  - { offset: 0x8EBC, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase cachedStatementForQuery:]', symObjAddr: 0xB9C, symBinAddr: 0x4C14, symSize: 0x70 }
+  - { offset: 0x8F12, size: 0x8, addend: 0x0, symName: '___49-[SqfliteDarwinDatabase cachedStatementForQuery:]_block_invoke', symObjAddr: 0xC0C, symBinAddr: 0x4C84, symSize: 0x2C }
+  - { offset: 0x8F5F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setCachedStatement:forQuery:]', symObjAddr: 0xC38, symBinAddr: 0x4CB0, symSize: 0xD4 }
+  - { offset: 0x8FCE, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase rekey:]', symObjAddr: 0xD0C, symBinAddr: 0x4D84, symSize: 0xAC }
+  - { offset: 0x904A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase rekeyWithData:]', symObjAddr: 0xDB8, symBinAddr: 0x4E30, symSize: 0x8 }
+  - { offset: 0x9089, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setKey:]', symObjAddr: 0xDC0, symBinAddr: 0x4E38, symSize: 0xAC }
+  - { offset: 0x90F3, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setKeyWithData:]', symObjAddr: 0xE6C, symBinAddr: 0x4EE4, symSize: 0x8 }
+  - { offset: 0x9131, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabase storeableDateFormat:]', symObjAddr: 0xE74, symBinAddr: 0x4EEC, symSize: 0xAC }
+  - { offset: 0x9183, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase hasDateFormatter]', symObjAddr: 0xF20, symBinAddr: 0x4F98, symSize: 0x10 }
+  - { offset: 0x91B9, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setDateFormat:]', symObjAddr: 0xF30, symBinAddr: 0x4FA8, symSize: 0xC }
+  - { offset: 0x91FB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase dateFromString:]', symObjAddr: 0xF3C, symBinAddr: 0x4FB4, symSize: 0x8 }
+  - { offset: 0x9240, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase stringFromDate:]', symObjAddr: 0xF44, symBinAddr: 0x4FBC, symSize: 0x8 }
+  - { offset: 0x9285, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase goodConnection]', symObjAddr: 0xF4C, symBinAddr: 0x4FC4, symSize: 0x64 }
+  - { offset: 0x92CB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase warnInUse]', symObjAddr: 0xFB0, symBinAddr: 0x5028, symSize: 0x28 }
+  - { offset: 0x930A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase databaseExists]', symObjAddr: 0xFD8, symBinAddr: 0x5050, symSize: 0x3C }
+  - { offset: 0x934C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase lastErrorMessage]', symObjAddr: 0x1014, symBinAddr: 0x508C, symSize: 0x30 }
+  - { offset: 0x93A2, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase hadError]', symObjAddr: 0x1044, symBinAddr: 0x50BC, symSize: 0x20 }
+  - { offset: 0x93E8, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase lastErrorCode]', symObjAddr: 0x1064, symBinAddr: 0x50DC, symSize: 0x8 }
+  - { offset: 0x943F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase lastExtendedErrorCode]', symObjAddr: 0x106C, symBinAddr: 0x50E4, symSize: 0x8 }
+  - { offset: 0x9495, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase errorWithMessage:]', symObjAddr: 0x1074, symBinAddr: 0x50EC, symSize: 0x88 }
+  - { offset: 0x94F7, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase lastError]', symObjAddr: 0x10FC, symBinAddr: 0x5174, symSize: 0x50 }
+  - { offset: 0x952D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase lastInsertRowId]', symObjAddr: 0x114C, symBinAddr: 0x51C4, symSize: 0x4C }
+  - { offset: 0x9592, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase changes]', symObjAddr: 0x1198, symBinAddr: 0x5210, symSize: 0x4C }
+  - { offset: 0x95F7, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase bindObject:toColumn:inStatement:]', symObjAddr: 0x11E4, symBinAddr: 0x525C, symSize: 0x3FC }
+  - { offset: 0x97E1, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase extractSQL:argumentsList:intoString:arguments:]', symObjAddr: 0x15E0, symBinAddr: 0x5658, symSize: 0x4A4 }
+  - { offset: 0x98D7, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQuery:withParameterDictionary:]', symObjAddr: 0x1A84, symBinAddr: 0x5AFC, symSize: 0x14 }
+  - { offset: 0x9929, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQuery:withArgumentsInArray:orDictionary:orVAList:shouldBind:]', symObjAddr: 0x1A98, symBinAddr: 0x5B10, symSize: 0x2E4 }
+  - { offset: 0x9A7F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase bindStatement:WithArgumentsInArray:orDictionary:orVAList:]', symObjAddr: 0x1D7C, symBinAddr: 0x5DF4, symSize: 0x420 }
+  - { offset: 0x9AC3, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase bindStatement:WithArgumentsInArray:orDictionary:orVAList:]', symObjAddr: 0x1D7C, symBinAddr: 0x5DF4, symSize: 0x420 }
+  - { offset: 0x9CCC, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQuery:]', symObjAddr: 0x219C, symBinAddr: 0x6214, symSize: 0x3C }
+  - { offset: 0x9D32, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQueryWithFormat:]', symObjAddr: 0x21D8, symBinAddr: 0x6250, symSize: 0xCC }
+  - { offset: 0x9DA9, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQuery:withArgumentsInArray:]', symObjAddr: 0x22A4, symBinAddr: 0x631C, symSize: 0x10 }
+  - { offset: 0x9DFA, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQuery:values:error:]', symObjAddr: 0x22B4, symBinAddr: 0x632C, symSize: 0x68 }
+  - { offset: 0x9E70, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeQuery:withVAList:]', symObjAddr: 0x231C, symBinAddr: 0x6394, symSize: 0x14 }
+  - { offset: 0x9EC4, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:error:withArgumentsInArray:orDictionary:orVAList:]', symObjAddr: 0x2330, symBinAddr: 0x63A8, symSize: 0xA0 }
+  - { offset: 0x9F6B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:]', symObjAddr: 0x23D0, symBinAddr: 0x6448, symSize: 0x34 }
+  - { offset: 0x9FD2, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:withArgumentsInArray:]', symObjAddr: 0x2404, symBinAddr: 0x647C, symSize: 0x14 }
+  - { offset: 0xA025, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:values:error:]', symObjAddr: 0x2418, symBinAddr: 0x6490, symSize: 0x18 }
+  - { offset: 0xA088, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:withParameterDictionary:]', symObjAddr: 0x2430, symBinAddr: 0x64A8, symSize: 0x14 }
+  - { offset: 0xA0DB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:withVAList:]', symObjAddr: 0x2444, symBinAddr: 0x64BC, symSize: 0x14 }
+  - { offset: 0xA12F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdateWithFormat:]', symObjAddr: 0x2458, symBinAddr: 0x64D0, symSize: 0xC4 }
+  - { offset: 0xA1A6, size: 0x8, addend: 0x0, symName: _SqfliteDarwinDBExecuteBulkSQLCallback, symObjAddr: 0x251C, symBinAddr: 0x6594, symSize: 0x130 }
+  - { offset: 0xA288, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeStatements:]', symObjAddr: 0x264C, symBinAddr: 0x66C4, symSize: 0x8 }
+  - { offset: 0xA2CB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeStatements:withResultBlock:]', symObjAddr: 0x2654, symBinAddr: 0x66CC, symSize: 0xE4 }
+  - { offset: 0xA3E0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase executeUpdate:withErrorAndBindings:]', symObjAddr: 0x2738, symBinAddr: 0x67B0, symSize: 0x30 }
+  - { offset: 0xA457, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase update:withErrorAndBindings:]', symObjAddr: 0x2768, symBinAddr: 0x67E0, symSize: 0x30 }
+  - { offset: 0xA4CE, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase prepare:]', symObjAddr: 0x2798, symBinAddr: 0x6810, symSize: 0x14 }
+  - { offset: 0xA511, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase rollback]', symObjAddr: 0x27AC, symBinAddr: 0x6824, symSize: 0x30 }
+  - { offset: 0xA554, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase commit]', symObjAddr: 0x27DC, symBinAddr: 0x6854, symSize: 0x30 }
+  - { offset: 0xA597, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase beginTransaction]', symObjAddr: 0x280C, symBinAddr: 0x6884, symSize: 0x34 }
+  - { offset: 0xA5DA, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase beginDeferredTransaction]', symObjAddr: 0x2840, symBinAddr: 0x68B8, symSize: 0x34 }
+  - { offset: 0xA61D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase beginImmediateTransaction]', symObjAddr: 0x2874, symBinAddr: 0x68EC, symSize: 0x34 }
+  - { offset: 0xA660, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase beginExclusiveTransaction]', symObjAddr: 0x28A8, symBinAddr: 0x6920, symSize: 0x34 }
+  - { offset: 0xA6A3, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase inTransaction]', symObjAddr: 0x28DC, symBinAddr: 0x6954, symSize: 0x8 }
+  - { offset: 0xA6D9, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase interrupt]', symObjAddr: 0x28E4, symBinAddr: 0x695C, symSize: 0x30 }
+  - { offset: 0xA747, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase startSavePointWithName:error:]', symObjAddr: 0x2914, symBinAddr: 0x698C, symSize: 0xB4 }
+  - { offset: 0xA7CD, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase releaseSavePointWithName:error:]', symObjAddr: 0x29C8, symBinAddr: 0x6A40, symSize: 0xB4 }
+  - { offset: 0xA853, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase rollbackToSavePointWithName:error:]', symObjAddr: 0x2A7C, symBinAddr: 0x6AF4, symSize: 0xB4 }
+  - { offset: 0xA8D9, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase checkpoint:error:]', symObjAddr: 0x2C6C, symBinAddr: 0x6CE4, symSize: 0x14 }
+  - { offset: 0xA92C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase checkpoint:name:error:]', symObjAddr: 0x2C80, symBinAddr: 0x6CF8, symSize: 0x10 }
+  - { offset: 0xA98E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase checkpoint:name:logFrameCount:checkpointCount:error:]', symObjAddr: 0x2C90, symBinAddr: 0x6D08, symSize: 0xF0 }
+  - { offset: 0xAA63, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase shouldCacheStatements]', symObjAddr: 0x2D80, symBinAddr: 0x6DF8, symSize: 0x8 }
+  - { offset: 0xAA9A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase shouldCacheStatements]', symObjAddr: 0x2D80, symBinAddr: 0x6DF8, symSize: 0x8 }
+  - { offset: 0xAAD0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setShouldCacheStatements:]', symObjAddr: 0x2D88, symBinAddr: 0x6E00, symSize: 0x74 }
+  - { offset: 0xAB0F, size: 0x8, addend: 0x0, symName: _SqfliteDarwinDBBlockSQLiteCallBackFunction, symObjAddr: 0x2DFC, symBinAddr: 0x6E74, symSize: 0x74 }
+  - { offset: 0xABB8, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase makeFunctionNamed:maximumArguments:withBlock:]', symObjAddr: 0x2E70, symBinAddr: 0x6EE8, symSize: 0x4 }
+  - { offset: 0xAC15, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase makeFunctionNamed:arguments:block:]', symObjAddr: 0x2E74, symBinAddr: 0x6EEC, symSize: 0xDC }
+  - { offset: 0xAD18, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase valueType:]', symObjAddr: 0x2F50, symBinAddr: 0x6FC8, symSize: 0x8 }
+  - { offset: 0xAD83, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase valueInt:]', symObjAddr: 0x2F58, symBinAddr: 0x6FD0, symSize: 0x8 }
+  - { offset: 0xADEE, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase valueLong:]', symObjAddr: 0x2F60, symBinAddr: 0x6FD8, symSize: 0x8 }
+  - { offset: 0xAE59, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase valueDouble:]', symObjAddr: 0x2F68, symBinAddr: 0x6FE0, symSize: 0x8 }
+  - { offset: 0xAEC3, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase valueData:]', symObjAddr: 0x2F70, symBinAddr: 0x6FE8, symSize: 0x5C }
+  - { offset: 0xAF73, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase valueString:]', symObjAddr: 0x2FCC, symBinAddr: 0x7044, symSize: 0x34 }
+  - { offset: 0xAFFE, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultNullInContext:]', symObjAddr: 0x3000, symBinAddr: 0x7078, symSize: 0x8 }
+  - { offset: 0xB061, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultInt:context:]', symObjAddr: 0x3008, symBinAddr: 0x7080, symSize: 0xC }
+  - { offset: 0xB0E0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultLong:context:]', symObjAddr: 0x3014, symBinAddr: 0x708C, symSize: 0xC }
+  - { offset: 0xB15F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultDouble:context:]', symObjAddr: 0x3020, symBinAddr: 0x7098, symSize: 0x8 }
+  - { offset: 0xB1E0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultData:context:]', symObjAddr: 0x3028, symBinAddr: 0x70A0, symSize: 0x60 }
+  - { offset: 0xB25A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultString:context:]', symObjAddr: 0x3088, symBinAddr: 0x7100, symSize: 0x38 }
+  - { offset: 0xB2D4, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultError:context:]', symObjAddr: 0x30C0, symBinAddr: 0x7138, symSize: 0x34 }
+  - { offset: 0xB349, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultErrorCode:context:]', symObjAddr: 0x30F4, symBinAddr: 0x716C, symSize: 0xC }
+  - { offset: 0xB3C8, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultErrorNoMemoryInContext:]', symObjAddr: 0x3100, symBinAddr: 0x7178, symSize: 0x8 }
+  - { offset: 0xB42B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase resultErrorTooBigInContext:]', symObjAddr: 0x3108, symBinAddr: 0x7180, symSize: 0x8 }
+  - { offset: 0xB48E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase traceExecution]', symObjAddr: 0x3110, symBinAddr: 0x7188, symSize: 0xC }
+  - { offset: 0xB4C2, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setTraceExecution:]', symObjAddr: 0x311C, symBinAddr: 0x7194, symSize: 0x8 }
+  - { offset: 0xB4FD, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase checkedOut]', symObjAddr: 0x3124, symBinAddr: 0x719C, symSize: 0xC }
+  - { offset: 0xB531, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setCheckedOut:]', symObjAddr: 0x3130, symBinAddr: 0x71A8, symSize: 0x8 }
+  - { offset: 0xB56C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase crashOnErrors]', symObjAddr: 0x3138, symBinAddr: 0x71B0, symSize: 0xC }
+  - { offset: 0xB5A0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setCrashOnErrors:]', symObjAddr: 0x3144, symBinAddr: 0x71BC, symSize: 0x8 }
+  - { offset: 0xB5DB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase logsErrors]', symObjAddr: 0x314C, symBinAddr: 0x71C4, symSize: 0xC }
+  - { offset: 0xB60F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setLogsErrors:]', symObjAddr: 0x3158, symBinAddr: 0x71D0, symSize: 0x8 }
+  - { offset: 0xB649, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase cachedStatements]', symObjAddr: 0x3160, symBinAddr: 0x71D8, symSize: 0xC }
+  - { offset: 0xB67D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setCachedStatements:]', symObjAddr: 0x316C, symBinAddr: 0x71E4, symSize: 0x8 }
+  - { offset: 0xB6B9, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase isOpen]', symObjAddr: 0x3174, symBinAddr: 0x71EC, symSize: 0x8 }
+  - { offset: 0xB6ED, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase setIsOpen:]', symObjAddr: 0x317C, symBinAddr: 0x71F4, symSize: 0x8 }
+  - { offset: 0xB726, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase isInTransaction]', symObjAddr: 0x3184, symBinAddr: 0x71FC, symSize: 0x8 }
+  - { offset: 0xB75C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase databasePath]', symObjAddr: 0x318C, symBinAddr: 0x7204, symSize: 0x8 }
+  - { offset: 0xB791, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase .cxx_destruct]', symObjAddr: 0x3194, symBinAddr: 0x720C, symSize: 0x54 }
+  - { offset: 0xB7C2, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement dealloc]', symObjAddr: 0x31E8, symBinAddr: 0x7260, symSize: 0x44 }
+  - { offset: 0xB7F4, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement close]', symObjAddr: 0x322C, symBinAddr: 0x72A4, symSize: 0x30 }
+  - { offset: 0xB833, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement reset]', symObjAddr: 0x325C, symBinAddr: 0x72D4, symSize: 0x2C }
+  - { offset: 0xB884, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement description]', symObjAddr: 0x3288, symBinAddr: 0x7300, symSize: 0x90 }
+  - { offset: 0xB8BA, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement useCount]', symObjAddr: 0x3318, symBinAddr: 0x7390, symSize: 0x8 }
+  - { offset: 0xB8F0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement setUseCount:]', symObjAddr: 0x3320, symBinAddr: 0x7398, symSize: 0x8 }
+  - { offset: 0xB92B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement query]', symObjAddr: 0x3328, symBinAddr: 0x73A0, symSize: 0xC }
+  - { offset: 0xB961, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement setQuery:]', symObjAddr: 0x3334, symBinAddr: 0x73AC, symSize: 0x8 }
+  - { offset: 0xB99E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement statement]', symObjAddr: 0x333C, symBinAddr: 0x73B4, symSize: 0x8 }
+  - { offset: 0xB9D4, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement setStatement:]', symObjAddr: 0x3344, symBinAddr: 0x73BC, symSize: 0x8 }
+  - { offset: 0xBA0F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement inUse]', symObjAddr: 0x334C, symBinAddr: 0x73C4, symSize: 0xC }
+  - { offset: 0xBA45, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement setInUse:]', symObjAddr: 0x3358, symBinAddr: 0x73D0, symSize: 0x8 }
+  - { offset: 0xBA81, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinStatement .cxx_destruct]', symObjAddr: 0x3360, symBinAddr: 0x73D8, symSize: 0xC }
+  - { offset: 0xBE75, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) stringForQuery:]', symObjAddr: 0x0, symBinAddr: 0x73E4, symSize: 0x8C }
+  - { offset: 0xBF04, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) stringForQuery:]', symObjAddr: 0x0, symBinAddr: 0x73E4, symSize: 0x8C }
+  - { offset: 0xBF78, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) intForQuery:]', symObjAddr: 0x8C, symBinAddr: 0x7470, symSize: 0x88 }
+  - { offset: 0xBFEC, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) longForQuery:]', symObjAddr: 0x114, symBinAddr: 0x74F8, symSize: 0x84 }
+  - { offset: 0xC060, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) boolForQuery:]', symObjAddr: 0x198, symBinAddr: 0x757C, symSize: 0x88 }
+  - { offset: 0xC0D0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) doubleForQuery:]', symObjAddr: 0x220, symBinAddr: 0x7604, symSize: 0x8C }
+  - { offset: 0xC144, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) dataForQuery:]', symObjAddr: 0x2AC, symBinAddr: 0x7690, symSize: 0x8C }
+  - { offset: 0xC1B8, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) dateForQuery:]', symObjAddr: 0x338, symBinAddr: 0x771C, symSize: 0x8C }
+  - { offset: 0xC22C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) tableExists:]', symObjAddr: 0x3C4, symBinAddr: 0x77A8, symSize: 0x84 }
+  - { offset: 0xC28F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) getSchema]', symObjAddr: 0x448, symBinAddr: 0x782C, symSize: 0xC }
+  - { offset: 0xC2CD, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) getTableSchema:]', symObjAddr: 0x454, symBinAddr: 0x7838, symSize: 0x6C }
+  - { offset: 0xC320, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) columnExists:inTableWithName:]', symObjAddr: 0x4C0, symBinAddr: 0x78A4, symSize: 0x110 }
+  - { offset: 0xC392, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) applicationID]', symObjAddr: 0x5D0, symBinAddr: 0x79B4, symSize: 0x64 }
+  - { offset: 0xC3E6, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) setApplicationID:]', symObjAddr: 0x634, symBinAddr: 0x7A18, symSize: 0x78 }
+  - { offset: 0xC446, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) userVersion]', symObjAddr: 0x6AC, symBinAddr: 0x7A90, symSize: 0x64 }
+  - { offset: 0xC49A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) setUserVersion:]', symObjAddr: 0x710, symBinAddr: 0x7AF4, symSize: 0x78 }
+  - { offset: 0xC4FB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) columnExists:columnName:]', symObjAddr: 0x788, symBinAddr: 0x7B6C, symSize: 0x10 }
+  - { offset: 0xC54B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabase(SqfliteDarwinDatabaseAdditions) validateSQL:error:]', symObjAddr: 0x798, symBinAddr: 0x7B7C, symSize: 0x140 }
+  - { offset: 0xC8AC, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabaseQueue databaseQueueWithPath:]', symObjAddr: 0x0, symBinAddr: 0x7CBC, symSize: 0x48 }
+  - { offset: 0xC8C5, size: 0x8, addend: 0x0, symName: _kDispatchQueueSpecificKey, symObjAddr: 0x1400, symBinAddr: 0x1C060, symSize: 0x0 }
+  - { offset: 0xC8EC, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inSavePoint:]', symObjAddr: 0x928, symBinAddr: 0x85E4, symSize: 0xDC }
+  - { offset: 0xC917, size: 0x8, addend: 0x0, symName: '_inSavePoint:.savePointIdx', symObjAddr: 0x8570, symBinAddr: 0x22B78, symSize: 0x0 }
+  - { offset: 0xCBD0, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabaseQueue databaseQueueWithPath:]', symObjAddr: 0x0, symBinAddr: 0x7CBC, symSize: 0x48 }
+  - { offset: 0xCC23, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabaseQueue databaseQueueWithURL:]', symObjAddr: 0x48, symBinAddr: 0x7D04, symSize: 0x54 }
+  - { offset: 0xCC66, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabaseQueue databaseQueueWithPath:flags:]', symObjAddr: 0x9C, symBinAddr: 0x7D58, symSize: 0x58 }
+  - { offset: 0xCCC8, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabaseQueue databaseQueueWithURL:flags:]', symObjAddr: 0xF4, symBinAddr: 0x7DB0, symSize: 0x64 }
+  - { offset: 0xCD1A, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinDatabaseQueue databaseClass]', symObjAddr: 0x158, symBinAddr: 0x7E14, symSize: 0xC }
+  - { offset: 0xCD4A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue initWithURL:flags:vfs:]', symObjAddr: 0x164, symBinAddr: 0x7E20, symSize: 0x78 }
+  - { offset: 0xCDAB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue initWithPath:flags:vfs:]', symObjAddr: 0x1DC, symBinAddr: 0x7E98, symSize: 0x188 }
+  - { offset: 0xCEAF, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue initWithPath:flags:]', symObjAddr: 0x364, symBinAddr: 0x8020, symSize: 0x8 }
+  - { offset: 0xCEFD, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue initWithURL:flags:]', symObjAddr: 0x36C, symBinAddr: 0x8028, symSize: 0x60 }
+  - { offset: 0xCF4F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue initWithURL:]', symObjAddr: 0x3CC, symBinAddr: 0x8088, symSize: 0x4C }
+  - { offset: 0xCF92, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue initWithPath:]', symObjAddr: 0x418, symBinAddr: 0x80D4, symSize: 0xC }
+  - { offset: 0xCFD2, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue init]', symObjAddr: 0x424, symBinAddr: 0x80E0, symSize: 0x8 }
+  - { offset: 0xD004, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue dealloc]', symObjAddr: 0x42C, symBinAddr: 0x80E8, symSize: 0x50 }
+  - { offset: 0xD034, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue close]', symObjAddr: 0x47C, symBinAddr: 0x8138, symSize: 0x58 }
+  - { offset: 0xD092, size: 0x8, addend: 0x0, symName: '___35-[SqfliteDarwinDatabaseQueue close]_block_invoke', symObjAddr: 0x4D4, symBinAddr: 0x8190, symSize: 0x34 }
+  - { offset: 0xD0D1, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0x508, symBinAddr: 0x81C4, symSize: 0x8 }
+  - { offset: 0xD0F8, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0x510, symBinAddr: 0x81CC, symSize: 0x8 }
+  - { offset: 0xD116, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue interrupt]', symObjAddr: 0x518, symBinAddr: 0x81D4, symSize: 0x30 }
+  - { offset: 0xD146, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue database]', symObjAddr: 0x548, symBinAddr: 0x8204, symSize: 0xA8 }
+  - { offset: 0xD19E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inDatabase:]', symObjAddr: 0x5F0, symBinAddr: 0x82AC, symSize: 0xBC }
+  - { offset: 0xD217, size: 0x8, addend: 0x0, symName: '___41-[SqfliteDarwinDatabaseQueue inDatabase:]_block_invoke', symObjAddr: 0x6AC, symBinAddr: 0x8368, symSize: 0x5C }
+  - { offset: 0xD234, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inDatabase:].cold.1', symObjAddr: 0xE20, symBinAddr: 0xF6E0, symSize: 0x28 }
+  - { offset: 0xD24B, size: 0x8, addend: 0x0, symName: '___41-[SqfliteDarwinDatabaseQueue inDatabase:]_block_invoke', symObjAddr: 0x6AC, symBinAddr: 0x8368, symSize: 0x5C }
+  - { offset: 0xD2D8, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b, symObjAddr: 0x708, symBinAddr: 0x83C4, symSize: 0x34 }
+  - { offset: 0xD301, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s, symObjAddr: 0x73C, symBinAddr: 0x83F8, symSize: 0x28 }
+  - { offset: 0xD31F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue beginTransaction:withBlock:]', symObjAddr: 0x764, symBinAddr: 0x8420, symSize: 0x90 }
+  - { offset: 0xD387, size: 0x8, addend: 0x0, symName: '___57-[SqfliteDarwinDatabaseQueue beginTransaction:withBlock:]_block_invoke', symObjAddr: 0x7F4, symBinAddr: 0x84B0, symSize: 0x104 }
+  - { offset: 0xD423, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inTransaction:]', symObjAddr: 0x8F8, symBinAddr: 0x85B4, symSize: 0xC }
+  - { offset: 0xD461, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inDeferredTransaction:]', symObjAddr: 0x904, symBinAddr: 0x85C0, symSize: 0xC }
+  - { offset: 0xD49F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inExclusiveTransaction:]', symObjAddr: 0x910, symBinAddr: 0x85CC, symSize: 0xC }
+  - { offset: 0xD4DD, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue inImmediateTransaction:]', symObjAddr: 0x91C, symBinAddr: 0x85D8, symSize: 0xC }
+  - { offset: 0xD51B, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0xA04, symBinAddr: 0x86C0, symSize: 0x10 }
+  - { offset: 0xD540, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0xA14, symBinAddr: 0x86D0, symSize: 0x8 }
+  - { offset: 0xD55F, size: 0x8, addend: 0x0, symName: '___42-[SqfliteDarwinDatabaseQueue inSavePoint:]_block_invoke', symObjAddr: 0xA1C, symBinAddr: 0x86D8, symSize: 0x184 }
+  - { offset: 0xD60E, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b48r, symObjAddr: 0xBA0, symBinAddr: 0x885C, symSize: 0x44 }
+  - { offset: 0xD637, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48r, symObjAddr: 0xBE4, symBinAddr: 0x88A0, symSize: 0x34 }
+  - { offset: 0xD656, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue checkpoint:error:]', symObjAddr: 0xC18, symBinAddr: 0x88D4, symSize: 0x14 }
+  - { offset: 0xD6A9, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue checkpoint:name:error:]', symObjAddr: 0xC2C, symBinAddr: 0x88E8, symSize: 0x10 }
+  - { offset: 0xD70B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue checkpoint:name:logFrameCount:checkpointCount:error:]', symObjAddr: 0xC3C, symBinAddr: 0x88F8, symSize: 0xDC }
+  - { offset: 0xD7C1, size: 0x8, addend: 0x0, symName: '___82-[SqfliteDarwinDatabaseQueue checkpoint:name:logFrameCount:checkpointCount:error:]_block_invoke', symObjAddr: 0xD18, symBinAddr: 0x89D4, symSize: 0x54 }
+  - { offset: 0xD863, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48r, symObjAddr: 0xD6C, symBinAddr: 0x8A28, symSize: 0x3C }
+  - { offset: 0xD88B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue path]', symObjAddr: 0xDA8, symBinAddr: 0x8A64, symSize: 0xC }
+  - { offset: 0xD8BF, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue setPath:]', symObjAddr: 0xDB4, symBinAddr: 0x8A70, symSize: 0x8 }
+  - { offset: 0xD8FA, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue openFlags]', symObjAddr: 0xDBC, symBinAddr: 0x8A78, symSize: 0x8 }
+  - { offset: 0xD92E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue vfsName]', symObjAddr: 0xDC4, symBinAddr: 0x8A80, symSize: 0xC }
+  - { offset: 0xD962, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue setVfsName:]', symObjAddr: 0xDD0, symBinAddr: 0x8A8C, symSize: 0x8 }
+  - { offset: 0xD99D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinDatabaseQueue .cxx_destruct]', symObjAddr: 0xDD8, symBinAddr: 0x8A94, symSize: 0x48 }
+  - { offset: 0xDE85, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinResultSet resultSetWithStatement:usingParentDatabase:shouldAutoClose:]', symObjAddr: 0x0, symBinAddr: 0x8ADC, symSize: 0x94 }
+  - { offset: 0xE1C5, size: 0x8, addend: 0x0, symName: '+[SqfliteDarwinResultSet resultSetWithStatement:usingParentDatabase:shouldAutoClose:]', symObjAddr: 0x0, symBinAddr: 0x8ADC, symSize: 0x94 }
+  - { offset: 0xE233, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dealloc]', symObjAddr: 0x94, symBinAddr: 0x8B70, symSize: 0x5C }
+  - { offset: 0xE263, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet close]', symObjAddr: 0xF0, symBinAddr: 0x8BCC, symSize: 0x44 }
+  - { offset: 0xE293, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet columnCount]', symObjAddr: 0x134, symBinAddr: 0x8C10, symSize: 0x18 }
+  - { offset: 0xE2ED, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet columnNameToIndexMap]', symObjAddr: 0x14C, symBinAddr: 0x8C28, symSize: 0x11C }
+  - { offset: 0xE389, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet kvcMagic:]', symObjAddr: 0x268, symBinAddr: 0x8D44, symSize: 0xE8 }
+  - { offset: 0xE484, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet resultDict]', symObjAddr: 0x350, symBinAddr: 0x8E2C, symSize: 0x124 }
+  - { offset: 0xE563, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet resultDictionary]', symObjAddr: 0x474, symBinAddr: 0x8F50, symSize: 0x108 }
+  - { offset: 0xE651, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet next]', symObjAddr: 0x57C, symBinAddr: 0x9058, symSize: 0x8 }
+  - { offset: 0xE683, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet nextWithError:]', symObjAddr: 0x584, symBinAddr: 0x9060, symSize: 0x1C }
+  - { offset: 0xE6D7, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet step]', symObjAddr: 0x5A0, symBinAddr: 0x907C, symSize: 0x8 }
+  - { offset: 0xE709, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet stepWithError:]', symObjAddr: 0x5A8, symBinAddr: 0x9084, symSize: 0x1C }
+  - { offset: 0xE75C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet internalStepWithError:]', symObjAddr: 0x5C4, symBinAddr: 0x90A0, symSize: 0x1C4 }
+  - { offset: 0xE847, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet hasAnotherRow]', symObjAddr: 0x788, symBinAddr: 0x9264, symSize: 0x24 }
+  - { offset: 0xE89B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet columnIndexForName:]', symObjAddr: 0x7AC, symBinAddr: 0x9288, symSize: 0xAC }
+  - { offset: 0xE8FB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet intForColumn:]', symObjAddr: 0x858, symBinAddr: 0x9334, symSize: 0x28 }
+  - { offset: 0xE93E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet intForColumnIndex:]', symObjAddr: 0x880, symBinAddr: 0x935C, symSize: 0x28 }
+  - { offset: 0xE9A7, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet longForColumn:]', symObjAddr: 0x8A8, symBinAddr: 0x9384, symSize: 0x28 }
+  - { offset: 0xE9EC, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet longForColumnIndex:]', symObjAddr: 0x8D0, symBinAddr: 0x93AC, symSize: 0x28 }
+  - { offset: 0xEA57, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet longLongIntForColumn:]', symObjAddr: 0x8F8, symBinAddr: 0x93D4, symSize: 0x28 }
+  - { offset: 0xEA9C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet longLongIntForColumnIndex:]', symObjAddr: 0x920, symBinAddr: 0x93FC, symSize: 0x28 }
+  - { offset: 0xEAEF, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet unsignedLongLongIntForColumn:]', symObjAddr: 0x948, symBinAddr: 0x9424, symSize: 0x28 }
+  - { offset: 0xEB35, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet unsignedLongLongIntForColumnIndex:]', symObjAddr: 0x970, symBinAddr: 0x944C, symSize: 0x4 }
+  - { offset: 0xEB78, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet boolForColumn:]', symObjAddr: 0x974, symBinAddr: 0x9450, symSize: 0x28 }
+  - { offset: 0xEBBE, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet boolForColumnIndex:]', symObjAddr: 0x99C, symBinAddr: 0x9478, symSize: 0x1C }
+  - { offset: 0xEC03, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet doubleForColumn:]', symObjAddr: 0x9B8, symBinAddr: 0x9494, symSize: 0x28 }
+  - { offset: 0xEC48, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet doubleForColumnIndex:]', symObjAddr: 0x9E0, symBinAddr: 0x94BC, symSize: 0x28 }
+  - { offset: 0xECB3, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet stringForColumnIndex:]', symObjAddr: 0xA08, symBinAddr: 0x94E4, symSize: 0x8C }
+  - { offset: 0xED55, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet stringForColumn:]', symObjAddr: 0xA94, symBinAddr: 0x9570, symSize: 0x28 }
+  - { offset: 0xED9A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dateForColumn:]', symObjAddr: 0xABC, symBinAddr: 0x9598, symSize: 0x28 }
+  - { offset: 0xEDDF, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dateForColumnIndex:]', symObjAddr: 0xAE4, symBinAddr: 0x95C0, symSize: 0xDC }
+  - { offset: 0xEE45, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dataForColumn:]', symObjAddr: 0xBC0, symBinAddr: 0x969C, symSize: 0x28 }
+  - { offset: 0xEE8A, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dataForColumnIndex:]', symObjAddr: 0xBE8, symBinAddr: 0x96C4, symSize: 0xB0 }
+  - { offset: 0xEF68, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dataNoCopyForColumn:]', symObjAddr: 0xC98, symBinAddr: 0x9774, symSize: 0x28 }
+  - { offset: 0xEFAD, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet dataNoCopyForColumnIndex:]', symObjAddr: 0xCC0, symBinAddr: 0x979C, symSize: 0xB0 }
+  - { offset: 0xF06C, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet columnIndexIsNull:]', symObjAddr: 0xD70, symBinAddr: 0x984C, symSize: 0x34 }
+  - { offset: 0xF0C6, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet columnIsNull:]', symObjAddr: 0xDA4, symBinAddr: 0x9880, symSize: 0x28 }
+  - { offset: 0xF10B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet UTF8StringForColumnIndex:]', symObjAddr: 0xDCC, symBinAddr: 0x98A8, symSize: 0x6C }
+  - { offset: 0xF17F, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet UTF8StringForColumn:]', symObjAddr: 0xE38, symBinAddr: 0x9914, symSize: 0x28 }
+  - { offset: 0xF1C5, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet UTF8StringForColumnName:]', symObjAddr: 0xE60, symBinAddr: 0x993C, symSize: 0x4 }
+  - { offset: 0xF207, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet objectForColumnIndex:]', symObjAddr: 0xE64, symBinAddr: 0x9940, symSize: 0x11C }
+  - { offset: 0xF28E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet objectForColumnName:]', symObjAddr: 0xF80, symBinAddr: 0x9A5C, symSize: 0x4 }
+  - { offset: 0xF2D0, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet objectForColumn:]', symObjAddr: 0xF84, symBinAddr: 0x9A60, symSize: 0x28 }
+  - { offset: 0xF315, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet typeForColumn:]', symObjAddr: 0xFAC, symBinAddr: 0x9A88, symSize: 0x60 }
+  - { offset: 0xF368, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet typeForColumnIndex:]', symObjAddr: 0x100C, symBinAddr: 0x9AE8, symSize: 0x28 }
+  - { offset: 0xF3BB, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet columnNameForIndex:]', symObjAddr: 0x1034, symBinAddr: 0x9B10, symSize: 0x3C }
+  - { offset: 0xF415, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet objectAtIndexedSubscript:]', symObjAddr: 0x1070, symBinAddr: 0x9B4C, symSize: 0x4 }
+  - { offset: 0xF458, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet objectForKeyedSubscript:]', symObjAddr: 0x1074, symBinAddr: 0x9B50, symSize: 0x4 }
+  - { offset: 0xF49B, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet bindWithArray:orDictionary:orVAList:]', symObjAddr: 0x1078, symBinAddr: 0x9B54, symSize: 0x94 }
+  - { offset: 0xF502, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet bindWithArray:]', symObjAddr: 0x110C, symBinAddr: 0x9BE8, symSize: 0xC }
+  - { offset: 0xF545, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet bindWithDictionary:]', symObjAddr: 0x1118, symBinAddr: 0x9BF4, symSize: 0x10 }
+  - { offset: 0xF588, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet parentDB]', symObjAddr: 0x1128, symBinAddr: 0x9C04, symSize: 0x8 }
+  - { offset: 0xF5BC, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet setParentDB:]', symObjAddr: 0x1130, symBinAddr: 0x9C0C, symSize: 0xC }
+  - { offset: 0xF5FA, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet query]', symObjAddr: 0x113C, symBinAddr: 0x9C18, symSize: 0xC }
+  - { offset: 0xF62E, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet setQuery:]', symObjAddr: 0x1148, symBinAddr: 0x9C24, symSize: 0x8 }
+  - { offset: 0xF669, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet statement]', symObjAddr: 0x1150, symBinAddr: 0x9C2C, symSize: 0xC }
+  - { offset: 0xF69D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet setStatement:]', symObjAddr: 0x115C, symBinAddr: 0x9C38, symSize: 0x8 }
+  - { offset: 0xF6D9, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet shouldAutoClose]', symObjAddr: 0x1164, symBinAddr: 0x9C40, symSize: 0x8 }
+  - { offset: 0xF70D, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet setShouldAutoClose:]', symObjAddr: 0x116C, symBinAddr: 0x9C48, symSize: 0x8 }
+  - { offset: 0xF745, size: 0x8, addend: 0x0, symName: '-[SqfliteDarwinResultSet .cxx_destruct]', symObjAddr: 0x1174, symBinAddr: 0x9C50, symSize: 0x48 }
+  - { offset: 0xF83A, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase init]', symObjAddr: 0x0, symBinAddr: 0x9C98, symSize: 0xA4 }
+  - { offset: 0xFAAB, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase init]', symObjAddr: 0x0, symBinAddr: 0x9C98, symSize: 0xA4 }
+  - { offset: 0xFB14, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase inDatabase:]', symObjAddr: 0xA4, symBinAddr: 0x9D3C, symSize: 0xAC }
+  - { offset: 0xFB8C, size: 0x8, addend: 0x0, symName: '___30-[SqfliteDatabase inDatabase:]_block_invoke', symObjAddr: 0x150, symBinAddr: 0x9DE8, symSize: 0x3C }
+  - { offset: 0xFBDA, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbHandleError:result:]', symObjAddr: 0x1E8, symBinAddr: 0x9E24, symSize: 0xE0 }
+  - { offset: 0xFC3D, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbHandleError:operation:]', symObjAddr: 0x2C8, symBinAddr: 0x9F04, symSize: 0x1DC }
+  - { offset: 0xFCCA, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase leaveTransactionIfRolledBack:]', symObjAddr: 0x4A4, symBinAddr: 0xA0E0, symSize: 0x88 }
+  - { offset: 0xFD6E, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase leaveTransactionOnError:sql:]', symObjAddr: 0x52C, symBinAddr: 0xA168, symSize: 0xA8 }
+  - { offset: 0xFDE3, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbRunQueuedOperations:]', symObjAddr: 0x5D4, symBinAddr: 0xA210, symSize: 0xE0 }
+  - { offset: 0xFE5F, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase wrapSqlOperationHandler:operation:handler:]', symObjAddr: 0x6B4, symBinAddr: 0xA2F0, symSize: 0x150 }
+  - { offset: 0xFF27, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbDoExecute:operation:]', symObjAddr: 0x804, symBinAddr: 0xA440, symSize: 0x84 }
+  - { offset: 0xFF79, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbExecute:operation:]', symObjAddr: 0x888, symBinAddr: 0xA4C4, symSize: 0x50 }
+  - { offset: 0xFFC7, size: 0x8, addend: 0x0, symName: '___39-[SqfliteDatabase dbExecute:operation:]_block_invoke', symObjAddr: 0x8D8, symBinAddr: 0xA514, symSize: 0x1F4 }
+  - { offset: 0x1009C, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbExecuteOrError:operation:]', symObjAddr: 0xADC, symBinAddr: 0xA708, symSize: 0x194 }
+  - { offset: 0x10182, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbInsert:operation:]', symObjAddr: 0xC70, symBinAddr: 0xA89C, symSize: 0x50 }
+  - { offset: 0x101D1, size: 0x8, addend: 0x0, symName: '___38-[SqfliteDatabase dbInsert:operation:]_block_invoke', symObjAddr: 0xCC0, symBinAddr: 0xA8EC, symSize: 0x10 }
+  - { offset: 0x1022D, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbDoInsert:operation:]', symObjAddr: 0xCD0, symBinAddr: 0xA8FC, symSize: 0x148 }
+  - { offset: 0x102D4, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbUpdate:operation:]', symObjAddr: 0xE18, symBinAddr: 0xAA44, symSize: 0x50 }
+  - { offset: 0x10326, size: 0x8, addend: 0x0, symName: '___38-[SqfliteDatabase dbUpdate:operation:]_block_invoke', symObjAddr: 0xE68, symBinAddr: 0xAA94, symSize: 0x10 }
+  - { offset: 0x10387, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbDoUpdate:operation:]', symObjAddr: 0xE78, symBinAddr: 0xAAA4, symSize: 0x11C }
+  - { offset: 0x10407, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbQuery:operation:]', symObjAddr: 0xF94, symBinAddr: 0xABC0, symSize: 0x50 }
+  - { offset: 0x10459, size: 0x8, addend: 0x0, symName: '___37-[SqfliteDatabase dbQuery:operation:]_block_invoke', symObjAddr: 0xFE4, symBinAddr: 0xAC10, symSize: 0x10 }
+  - { offset: 0x104BA, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbDoQuery:operation:]', symObjAddr: 0xFF4, symBinAddr: 0xAC20, symSize: 0x2A0 }
+  - { offset: 0x105E2, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbQueryCursorNext:operation:]', symObjAddr: 0x1294, symBinAddr: 0xAEC0, symSize: 0x29C }
+  - { offset: 0x106F6, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dbBatch:operation:]', symObjAddr: 0x1530, symBinAddr: 0xB15C, symSize: 0x3E4 }
+  - { offset: 0x107C0, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase closeCursorById:]', symObjAddr: 0x1914, symBinAddr: 0xB540, symSize: 0x44 }
+  - { offset: 0x10812, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase closeCursor:]', symObjAddr: 0x1958, symBinAddr: 0xB584, symSize: 0xA0 }
+  - { offset: 0x1087D, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase databaseId]', symObjAddr: 0x19F8, symBinAddr: 0xB624, symSize: 0xC }
+  - { offset: 0x108B1, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setDatabaseId:]', symObjAddr: 0x1A04, symBinAddr: 0xB630, symSize: 0x8 }
+  - { offset: 0x108EC, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase fmDatabaseQueue]', symObjAddr: 0x1A0C, symBinAddr: 0xB638, symSize: 0xC }
+  - { offset: 0x10920, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setFmDatabaseQueue:]', symObjAddr: 0x1A18, symBinAddr: 0xB644, symSize: 0x8 }
+  - { offset: 0x1095C, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase dispatchQueue]', symObjAddr: 0x1A20, symBinAddr: 0xB64C, symSize: 0xC }
+  - { offset: 0x10990, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase cursorMap]', symObjAddr: 0x1A2C, symBinAddr: 0xB658, symSize: 0xC }
+  - { offset: 0x109C4, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setCursorMap:]', symObjAddr: 0x1A38, symBinAddr: 0xB664, symSize: 0x8 }
+  - { offset: 0x109FF, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase logLevel]', symObjAddr: 0x1A40, symBinAddr: 0xB66C, symSize: 0x8 }
+  - { offset: 0x10A33, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setLogLevel:]', symObjAddr: 0x1A48, symBinAddr: 0xB674, symSize: 0x8 }
+  - { offset: 0x10A6C, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase currentTransactionId]', symObjAddr: 0x1A50, symBinAddr: 0xB67C, symSize: 0xC }
+  - { offset: 0x10AA0, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setCurrentTransactionId:]', symObjAddr: 0x1A5C, symBinAddr: 0xB688, symSize: 0x8 }
+  - { offset: 0x10ADB, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase noTransactionOperationQueue]', symObjAddr: 0x1A64, symBinAddr: 0xB690, symSize: 0xC }
+  - { offset: 0x10B0F, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setNoTransactionOperationQueue:]', symObjAddr: 0x1A70, symBinAddr: 0xB69C, symSize: 0x8 }
+  - { offset: 0x10B4A, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase lastCursorId]', symObjAddr: 0x1A78, symBinAddr: 0xB6A4, symSize: 0x8 }
+  - { offset: 0x10B7E, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setLastCursorId:]', symObjAddr: 0x1A80, symBinAddr: 0xB6AC, symSize: 0x8 }
+  - { offset: 0x10BB7, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase lastTransactionId]', symObjAddr: 0x1A88, symBinAddr: 0xB6B4, symSize: 0x8 }
+  - { offset: 0x10BEB, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setLastTransactionId:]', symObjAddr: 0x1A90, symBinAddr: 0xB6BC, symSize: 0x8 }
+  - { offset: 0x10C24, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase path]', symObjAddr: 0x1A98, symBinAddr: 0xB6C4, symSize: 0xC }
+  - { offset: 0x10C58, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setPath:]', symObjAddr: 0x1AA4, symBinAddr: 0xB6D0, symSize: 0x8 }
+  - { offset: 0x10C93, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase singleInstance]', symObjAddr: 0x1AAC, symBinAddr: 0xB6D8, symSize: 0x8 }
+  - { offset: 0x10CC7, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setSingleInstance:]', symObjAddr: 0x1AB4, symBinAddr: 0xB6E0, symSize: 0x8 }
+  - { offset: 0x10CFF, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase inTransaction]', symObjAddr: 0x1ABC, symBinAddr: 0xB6E8, symSize: 0x8 }
+  - { offset: 0x10D33, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase setInTransaction:]', symObjAddr: 0x1AC4, symBinAddr: 0xB6F0, symSize: 0x8 }
+  - { offset: 0x10D6B, size: 0x8, addend: 0x0, symName: '-[SqfliteDatabase .cxx_destruct]', symObjAddr: 0x1ACC, symBinAddr: 0xB6F8, symSize: 0x6C }
+  - { offset: 0x113FC, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getMethod]', symObjAddr: 0x0, symBinAddr: 0xB764, symSize: 0x8 }
+  - { offset: 0x1177C, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getMethod]', symObjAddr: 0x0, symBinAddr: 0xB764, symSize: 0x8 }
+  - { offset: 0x117AC, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getSql]', symObjAddr: 0x8, symBinAddr: 0xB76C, symSize: 0x8 }
+  - { offset: 0x117DC, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getSqlArguments]', symObjAddr: 0x10, symBinAddr: 0xB774, symSize: 0x8 }
+  - { offset: 0x1180C, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getNoResult]', symObjAddr: 0x18, symBinAddr: 0xB77C, symSize: 0x8 }
+  - { offset: 0x1183C, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getContinueOnError]', symObjAddr: 0x20, symBinAddr: 0xB784, symSize: 0x8 }
+  - { offset: 0x1186D, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation success:]', symObjAddr: 0x28, symBinAddr: 0xB78C, symSize: 0x4 }
+  - { offset: 0x118A5, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation error:]', symObjAddr: 0x2C, symBinAddr: 0xB790, symSize: 0x4 }
+  - { offset: 0x118DC, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getArgument:]', symObjAddr: 0x30, symBinAddr: 0xB794, symSize: 0x8 }
+  - { offset: 0x11917, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation hasArgument:]', symObjAddr: 0x38, symBinAddr: 0xB79C, symSize: 0x8 }
+  - { offset: 0x11952, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getTransactionId]', symObjAddr: 0x40, symBinAddr: 0xB7A4, symSize: 0x70 }
+  - { offset: 0x11996, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation getInTransactionChange]', symObjAddr: 0xB0, symBinAddr: 0xB814, symSize: 0x10 }
+  - { offset: 0x119C8, size: 0x8, addend: 0x0, symName: '-[SqfliteOperation hasNullTransactionId]', symObjAddr: 0xC0, symBinAddr: 0xB824, symSize: 0x60 }
+  - { offset: 0x119FC, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation getMethod]', symObjAddr: 0x120, symBinAddr: 0xB884, symSize: 0x14 }
+  - { offset: 0x11A30, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation getSql]', symObjAddr: 0x134, symBinAddr: 0xB898, symSize: 0x14 }
+  - { offset: 0x11A64, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation getSqlArguments]', symObjAddr: 0x148, symBinAddr: 0xB8AC, symSize: 0x60 }
+  - { offset: 0x11AA8, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation getNoResult]', symObjAddr: 0x1A8, symBinAddr: 0xB90C, symSize: 0x8 }
+  - { offset: 0x11ADC, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation getContinueOnError]', symObjAddr: 0x1B0, symBinAddr: 0xB914, symSize: 0x8 }
+  - { offset: 0x11B11, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation success:]', symObjAddr: 0x1B8, symBinAddr: 0xB91C, symSize: 0x4 }
+  - { offset: 0x11B4E, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation error:]', symObjAddr: 0x1BC, symBinAddr: 0xB920, symSize: 0x4 }
+  - { offset: 0x11B8A, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation handleSuccess:]', symObjAddr: 0x1C0, symBinAddr: 0xB924, symSize: 0xD4 }
+  - { offset: 0x11BC9, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation handleErrorContinue:]', symObjAddr: 0x294, symBinAddr: 0xB9F8, symSize: 0x1E8 }
+  - { offset: 0x11C28, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation handleError:]', symObjAddr: 0x47C, symBinAddr: 0xBBE0, symSize: 0x10 }
+  - { offset: 0x11C7A, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation isTransactionClosed]', symObjAddr: 0x48C, symBinAddr: 0xBBF0, symSize: 0xA8 }
+  - { offset: 0x11CBE, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation getArgument:]', symObjAddr: 0x534, symBinAddr: 0xBC98, symSize: 0x8 }
+  - { offset: 0x11D00, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation hasArgument:]', symObjAddr: 0x53C, symBinAddr: 0xBCA0, symSize: 0x34 }
+  - { offset: 0x11D43, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation dictionary]', symObjAddr: 0x570, symBinAddr: 0xBCD4, symSize: 0xC }
+  - { offset: 0x11D77, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation setDictionary:]', symObjAddr: 0x57C, symBinAddr: 0xBCE0, symSize: 0x8 }
+  - { offset: 0x11DB2, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation results]', symObjAddr: 0x584, symBinAddr: 0xBCE8, symSize: 0xC }
+  - { offset: 0x11DE6, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation setResults:]', symObjAddr: 0x590, symBinAddr: 0xBCF4, symSize: 0x8 }
+  - { offset: 0x11E21, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation error]', symObjAddr: 0x598, symBinAddr: 0xBCFC, symSize: 0xC }
+  - { offset: 0x11E55, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation setError:]', symObjAddr: 0x5A4, symBinAddr: 0xBD08, symSize: 0x8 }
+  - { offset: 0x11E90, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation noResult]', symObjAddr: 0x5AC, symBinAddr: 0xBD10, symSize: 0xC }
+  - { offset: 0x11EC4, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation setNoResult:]', symObjAddr: 0x5B8, symBinAddr: 0xBD1C, symSize: 0x8 }
+  - { offset: 0x11EFD, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation continueOnError]', symObjAddr: 0x5C0, symBinAddr: 0xBD24, symSize: 0xC }
+  - { offset: 0x11F31, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation setContinueOnError:]', symObjAddr: 0x5CC, symBinAddr: 0xBD30, symSize: 0x8 }
+  - { offset: 0x11F6A, size: 0x8, addend: 0x0, symName: '-[SqfliteBatchOperation .cxx_destruct]', symObjAddr: 0x5D4, symBinAddr: 0xBD38, symSize: 0x3C }
+  - { offset: 0x11F9A, size: 0x8, addend: 0x0, symName: '+[SqfliteMethodCallOperation newWithCall:result:]', symObjAddr: 0x610, symBinAddr: 0xBD74, symSize: 0x78 }
+  - { offset: 0x11FF9, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation getMethod]', symObjAddr: 0x688, symBinAddr: 0xBDEC, symSize: 0x8 }
+  - { offset: 0x1202D, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation getSql]', symObjAddr: 0x690, symBinAddr: 0xBDF4, symSize: 0x54 }
+  - { offset: 0x12061, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation getNoResult]', symObjAddr: 0x6E4, symBinAddr: 0xBE48, symSize: 0x68 }
+  - { offset: 0x120A5, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation getContinueOnError]', symObjAddr: 0x74C, symBinAddr: 0xBEB0, symSize: 0x68 }
+  - { offset: 0x120E9, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation getSqlArguments]', symObjAddr: 0x7B4, symBinAddr: 0xBF18, symSize: 0x78 }
+  - { offset: 0x1212E, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation success:]', symObjAddr: 0x82C, symBinAddr: 0xBF90, symSize: 0x10 }
+  - { offset: 0x12182, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation error:]', symObjAddr: 0x83C, symBinAddr: 0xBFA0, symSize: 0x10 }
+  - { offset: 0x121D5, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation getArgument:]', symObjAddr: 0x84C, symBinAddr: 0xBFB0, symSize: 0x6C }
+  - { offset: 0x12218, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation flutterMethodCall]', symObjAddr: 0x8B8, symBinAddr: 0xC01C, symSize: 0xC }
+  - { offset: 0x1224C, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation setFlutterMethodCall:]', symObjAddr: 0x8C4, symBinAddr: 0xC028, symSize: 0x8 }
+  - { offset: 0x12288, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation flutterResult]', symObjAddr: 0x8CC, symBinAddr: 0xC030, symSize: 0xC }
+  - { offset: 0x122BC, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation setFlutterResult:]', symObjAddr: 0x8D8, symBinAddr: 0xC03C, symSize: 0x8 }
+  - { offset: 0x122F8, size: 0x8, addend: 0x0, symName: '-[SqfliteMethodCallOperation .cxx_destruct]', symObjAddr: 0x8E0, symBinAddr: 0xC044, symSize: 0x30 }
+  - { offset: 0x12328, size: 0x8, addend: 0x0, symName: '-[SqfliteQueuedOperation operation]', symObjAddr: 0x910, symBinAddr: 0xC074, symSize: 0xC }
+  - { offset: 0x1235C, size: 0x8, addend: 0x0, symName: '-[SqfliteQueuedOperation setOperation:]', symObjAddr: 0x91C, symBinAddr: 0xC080, symSize: 0x8 }
+  - { offset: 0x12397, size: 0x8, addend: 0x0, symName: '-[SqfliteQueuedOperation handler]', symObjAddr: 0x924, symBinAddr: 0xC088, symSize: 0xC }
+  - { offset: 0x123CB, size: 0x8, addend: 0x0, symName: '-[SqfliteQueuedOperation setHandler:]', symObjAddr: 0x930, symBinAddr: 0xC094, symSize: 0x8 }
+  - { offset: 0x12406, size: 0x8, addend: 0x0, symName: '-[SqfliteQueuedOperation .cxx_destruct]', symObjAddr: 0x938, symBinAddr: 0xC09C, symSize: 0x30 }
+  - { offset: 0x124CC, size: 0x8, addend: 0x0, symName: _sqfliteHasSqlLogLevel, symObjAddr: 0x0, symBinAddr: 0xC0CC, symSize: 0xC }
+  - { offset: 0x125AC, size: 0x8, addend: 0x0, symName: _SqfliteMethodExecute, symObjAddr: 0x4578, symBinAddr: 0x1C188, symSize: 0x0 }
+  - { offset: 0x125C1, size: 0x8, addend: 0x0, symName: _SqfliteMethodInsert, symObjAddr: 0x4580, symBinAddr: 0x1C190, symSize: 0x0 }
+  - { offset: 0x125D6, size: 0x8, addend: 0x0, symName: _SqfliteMethodUpdate, symObjAddr: 0x4588, symBinAddr: 0x1C198, symSize: 0x0 }
+  - { offset: 0x125EB, size: 0x8, addend: 0x0, symName: _SqfliteMethodQuery, symObjAddr: 0x4590, symBinAddr: 0x1C1A0, symSize: 0x0 }
+  - { offset: 0x12600, size: 0x8, addend: 0x0, symName: _SqliteErrorCode, symObjAddr: 0x4598, symBinAddr: 0x1C1A8, symSize: 0x0 }
+  - { offset: 0x12615, size: 0x8, addend: 0x0, symName: _SqfliteErrorBadParam, symObjAddr: 0x45A0, symBinAddr: 0x1C1B0, symSize: 0x0 }
+  - { offset: 0x1262A, size: 0x8, addend: 0x0, symName: _SqfliteFsErrorCode, symObjAddr: 0x45A8, symBinAddr: 0x1C1B8, symSize: 0x0 }
+  - { offset: 0x1263F, size: 0x8, addend: 0x0, symName: _SqfliteParamSql, symObjAddr: 0x45B0, symBinAddr: 0x1C1C0, symSize: 0x0 }
+  - { offset: 0x12654, size: 0x8, addend: 0x0, symName: _SqfliteParamSqlArguments, symObjAddr: 0x45B8, symBinAddr: 0x1C1C8, symSize: 0x0 }
+  - { offset: 0x12669, size: 0x8, addend: 0x0, symName: _SqfliteParamInTransactionChange, symObjAddr: 0x45C0, symBinAddr: 0x1C1D0, symSize: 0x0 }
+  - { offset: 0x1267E, size: 0x8, addend: 0x0, symName: _SqfliteParamTransactionId, symObjAddr: 0x45C8, symBinAddr: 0x1C1D8, symSize: 0x0 }
+  - { offset: 0x12693, size: 0x8, addend: 0x0, symName: _SqfliteParamTransactionClosed, symObjAddr: 0x45D0, symBinAddr: 0x1C1E0, symSize: 0x0 }
+  - { offset: 0x126A8, size: 0x8, addend: 0x0, symName: _SqfliteParamNoResult, symObjAddr: 0x45D8, symBinAddr: 0x1C1E8, symSize: 0x0 }
+  - { offset: 0x126BD, size: 0x8, addend: 0x0, symName: _SqfliteParamContinueOnError, symObjAddr: 0x45E0, symBinAddr: 0x1C1F0, symSize: 0x0 }
+  - { offset: 0x126D2, size: 0x8, addend: 0x0, symName: _SqfliteParamMethod, symObjAddr: 0x45E8, symBinAddr: 0x1C1F8, symSize: 0x0 }
+  - { offset: 0x126E7, size: 0x8, addend: 0x0, symName: _SqfliteParamResult, symObjAddr: 0x45F0, symBinAddr: 0x1C200, symSize: 0x0 }
+  - { offset: 0x126FC, size: 0x8, addend: 0x0, symName: _SqfliteParamError, symObjAddr: 0x45F8, symBinAddr: 0x1C208, symSize: 0x0 }
+  - { offset: 0x12711, size: 0x8, addend: 0x0, symName: _SqfliteParamErrorCode, symObjAddr: 0x4600, symBinAddr: 0x1C210, symSize: 0x0 }
+  - { offset: 0x12726, size: 0x8, addend: 0x0, symName: _SqfliteParamErrorMessage, symObjAddr: 0x4608, symBinAddr: 0x1C218, symSize: 0x0 }
+  - { offset: 0x1273B, size: 0x8, addend: 0x0, symName: _SqfliteParamErrorData, symObjAddr: 0x4610, symBinAddr: 0x1C220, symSize: 0x0 }
+  - { offset: 0x12750, size: 0x8, addend: 0x0, symName: _SqfliteSqlPragmaSqliteDefensiveOff, symObjAddr: 0x4618, symBinAddr: 0x1C228, symSize: 0x0 }
+  - { offset: 0x127AC, size: 0x8, addend: 0x0, symName: _logLevel, symObjAddr: 0x12A40, symBinAddr: 0x22B80, symSize: 0x0 }
+  - { offset: 0x127C1, size: 0x8, addend: 0x0, symName: __lastDatabaseId, symObjAddr: 0x12A48, symBinAddr: 0x22B88, symSize: 0x0 }
+  - { offset: 0x127DD, size: 0x8, addend: 0x0, symName: __databaseOpenCount, symObjAddr: 0x12A50, symBinAddr: 0x22B90, symSize: 0x0 }
+  - { offset: 0x12897, size: 0x8, addend: 0x0, symName: _sqfliteHasSqlLogLevel, symObjAddr: 0x0, symBinAddr: 0xC0CC, symSize: 0xC }
+  - { offset: 0x128C1, size: 0x8, addend: 0x0, symName: _sqfliteHasVerboseLogLevel, symObjAddr: 0xC, symBinAddr: 0xC0D8, symSize: 0xC }
+  - { offset: 0x128EA, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin registerWithRegistrar:]', symObjAddr: 0x18, symBinAddr: 0xC0E4, symSize: 0x10C }
+  - { offset: 0x12945, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin init]', symObjAddr: 0x124, symBinAddr: 0xC1F0, symSize: 0xB8 }
+  - { offset: 0x12979, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin getDatabaseOrError:result:]', symObjAddr: 0x1DC, symBinAddr: 0xC2A8, symSize: 0x100 }
+  - { offset: 0x12A21, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleError:result:]', symObjAddr: 0x2DC, symBinAddr: 0xC3A8, symSize: 0xD8 }
+  - { offset: 0x12A84, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleError:operation:]', symObjAddr: 0x3B4, symBinAddr: 0xC480, symSize: 0x16C }
+  - { offset: 0x12B0D, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin toSqlValue:]', symObjAddr: 0x520, symBinAddr: 0xC5EC, symSize: 0x134 }
+  - { offset: 0x12BD0, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin fromSqlValue:]', symObjAddr: 0x654, symBinAddr: 0xC720, symSize: 0x90 }
+  - { offset: 0x12C0F, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin arrayIsEmpty:]', symObjAddr: 0x6E4, symBinAddr: 0xC7B0, symSize: 0x84 }
+  - { offset: 0x12C4E, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin toSqlArguments:]', symObjAddr: 0x768, symBinAddr: 0xC834, symSize: 0xD8 }
+  - { offset: 0x12CBC, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin fromSqlDictionary:]', symObjAddr: 0x840, symBinAddr: 0xC90C, symSize: 0x94 }
+  - { offset: 0x12D0C, size: 0x8, addend: 0x0, symName: '___35+[SqflitePlugin fromSqlDictionary:]_block_invoke', symObjAddr: 0x8D4, symBinAddr: 0xC9A0, symSize: 0x70 }
+  - { offset: 0x12D6F, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin rsObjectForColumn:index:]', symObjAddr: 0x954, symBinAddr: 0xCA10, symSize: 0x150 }
+  - { offset: 0x12E42, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin resultSetToResults:cursorPageSize:]', symObjAddr: 0xAA4, symBinAddr: 0xCB60, symSize: 0x10 }
+  - { offset: 0x12E91, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin resultSetToResults:cursorPageSize:error:]', symObjAddr: 0xAB4, symBinAddr: 0xCB70, symSize: 0x2B0 }
+  - { offset: 0x12FA3, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin query:fmdb:operation:]', symObjAddr: 0xD64, symBinAddr: 0xCE20, symSize: 0x290 }
+  - { offset: 0x130BE, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleQueryCall:result:]', symObjAddr: 0xFF4, symBinAddr: 0xD0B0, symSize: 0xF0 }
+  - { offset: 0x13121, size: 0x8, addend: 0x0, symName: '___40-[SqflitePlugin handleQueryCall:result:]_block_invoke', symObjAddr: 0x10E4, symBinAddr: 0xD1A0, symSize: 0x78 }
+  - { offset: 0x131AD, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48b, symObjAddr: 0x115C, symBinAddr: 0xD218, symSize: 0x3C }
+  - { offset: 0x131D6, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s, symObjAddr: 0x1198, symBinAddr: 0xD254, symSize: 0x30 }
+  - { offset: 0x131F5, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleQueryCursorNextCall:result:]', symObjAddr: 0x11C8, symBinAddr: 0xD284, symSize: 0xF0 }
+  - { offset: 0x13258, size: 0x8, addend: 0x0, symName: '___50-[SqflitePlugin handleQueryCursorNextCall:result:]_block_invoke', symObjAddr: 0x12B8, symBinAddr: 0xD374, symSize: 0x78 }
+  - { offset: 0x132E4, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleInsertCall:result:]', symObjAddr: 0x1330, symBinAddr: 0xD3EC, symSize: 0xF0 }
+  - { offset: 0x13347, size: 0x8, addend: 0x0, symName: '___41-[SqflitePlugin handleInsertCall:result:]_block_invoke', symObjAddr: 0x1420, symBinAddr: 0xD4DC, symSize: 0x78 }
+  - { offset: 0x133D3, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleUpdateCall:result:]', symObjAddr: 0x1498, symBinAddr: 0xD554, symSize: 0xF0 }
+  - { offset: 0x13436, size: 0x8, addend: 0x0, symName: '___41-[SqflitePlugin handleUpdateCall:result:]_block_invoke', symObjAddr: 0x1588, symBinAddr: 0xD644, symSize: 0x78 }
+  - { offset: 0x134C2, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleExecuteCall:result:]', symObjAddr: 0x1600, symBinAddr: 0xD6BC, symSize: 0xF0 }
+  - { offset: 0x13525, size: 0x8, addend: 0x0, symName: '___42-[SqflitePlugin handleExecuteCall:result:]_block_invoke', symObjAddr: 0x16F0, symBinAddr: 0xD7AC, symSize: 0x78 }
+  - { offset: 0x135B1, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleBatchCall:result:]', symObjAddr: 0x1768, symBinAddr: 0xD824, symSize: 0xF0 }
+  - { offset: 0x13614, size: 0x8, addend: 0x0, symName: '___40-[SqflitePlugin handleBatchCall:result:]_block_invoke', symObjAddr: 0x1858, symBinAddr: 0xD914, symSize: 0x78 }
+  - { offset: 0x136A0, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin isInMemoryPath:]', symObjAddr: 0x18D0, symBinAddr: 0xD98C, symSize: 0x10 }
+  - { offset: 0x136E1, size: 0x8, addend: 0x0, symName: '+[SqflitePlugin makeOpenResult:recovered:recoveredInTransaction:]', symObjAddr: 0x18E0, symBinAddr: 0xD99C, symSize: 0xD8 }
+  - { offset: 0x13753, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleOpenDatabaseCall:result:]', symObjAddr: 0x19B8, symBinAddr: 0xDA74, symSize: 0x5DC }
+  - { offset: 0x13922, size: 0x8, addend: 0x0, symName: '___47-[SqflitePlugin handleOpenDatabaseCall:result:]_block_invoke', symObjAddr: 0x1F94, symBinAddr: 0xE050, symSize: 0x1C }
+  - { offset: 0x1398C, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleCloseDatabaseCall:result:]', symObjAddr: 0x1FB0, symBinAddr: 0xE06C, symSize: 0xF8 }
+  - { offset: 0x139FC, size: 0x8, addend: 0x0, symName: '___48-[SqflitePlugin handleCloseDatabaseCall:result:]_block_invoke', symObjAddr: 0x20A8, symBinAddr: 0xE164, symSize: 0x10 }
+  - { offset: 0x13A4B, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b, symObjAddr: 0x20B8, symBinAddr: 0xE174, symSize: 0x10 }
+  - { offset: 0x13A74, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin closeDatabase:callback:]', symObjAddr: 0x20C8, symBinAddr: 0xE184, symSize: 0x238 }
+  - { offset: 0x13B84, size: 0x8, addend: 0x0, symName: '___40-[SqflitePlugin closeDatabase:callback:]_block_invoke', symObjAddr: 0x2300, symBinAddr: 0xE3BC, symSize: 0x2C }
+  - { offset: 0x13BDD, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin deleteSimpleFile:]', symObjAddr: 0x2388, symBinAddr: 0xE3E8, symSize: 0xB8 }
+  - { offset: 0x13C38, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin deleteDatabaseFile:]', symObjAddr: 0x2440, symBinAddr: 0xE4A0, symSize: 0xF8 }
+  - { offset: 0x13C94, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleDeleteDatabaseCall:result:]', symObjAddr: 0x2538, symBinAddr: 0xE598, symSize: 0x1F8 }
+  - { offset: 0x13D38, size: 0x8, addend: 0x0, symName: '___49-[SqflitePlugin handleDeleteDatabaseCall:result:]_block_invoke', symObjAddr: 0x2730, symBinAddr: 0xE790, symSize: 0x34 }
+  - { offset: 0x13DAB, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin databaseExists:]', symObjAddr: 0x2764, symBinAddr: 0xE7C4, symSize: 0x8C }
+  - { offset: 0x13E07, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleDatabaseExistsCall:result:]', symObjAddr: 0x27F0, symBinAddr: 0xE850, symSize: 0xB8 }
+  - { offset: 0x13E92, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleDebugCall:result:]', symObjAddr: 0x28A8, symBinAddr: 0xE908, symSize: 0x224 }
+  - { offset: 0x13F3C, size: 0x8, addend: 0x0, symName: '___40-[SqflitePlugin handleDebugCall:result:]_block_invoke', symObjAddr: 0x2ACC, symBinAddr: 0xEB2C, symSize: 0x170 }
+  - { offset: 0x13FD5, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0x2C3C, symBinAddr: 0xEC9C, symSize: 0x28 }
+  - { offset: 0x13FFE, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleDebugModeCall:result:]', symObjAddr: 0x2C64, symBinAddr: 0xECC4, symSize: 0x88 }
+  - { offset: 0x14091, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleOptionsCall:result:]', symObjAddr: 0x2CEC, symBinAddr: 0xED4C, symSize: 0xAC }
+  - { offset: 0x14114, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleGetDatabasesPath:result:]', symObjAddr: 0x2D98, symBinAddr: 0xEDF8, symSize: 0x7C }
+  - { offset: 0x141C7, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleDarwinCreateUnprotectedFolder:result:]', symObjAddr: 0x2E14, symBinAddr: 0xEE74, symSize: 0x284 }
+  - { offset: 0x142C3, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin handleMethodCall:result:]', symObjAddr: 0x3098, symBinAddr: 0xF0F8, symSize: 0x548 }
+  - { offset: 0x1433F, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin databaseMap]', symObjAddr: 0x35E0, symBinAddr: 0xF640, symSize: 0xC }
+  - { offset: 0x14373, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin setDatabaseMap:]', symObjAddr: 0x35EC, symBinAddr: 0xF64C, symSize: 0x8 }
+  - { offset: 0x143AE, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin mapLock]', symObjAddr: 0x35F4, symBinAddr: 0xF654, symSize: 0xC }
+  - { offset: 0x143E2, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin setMapLock:]', symObjAddr: 0x3600, symBinAddr: 0xF660, symSize: 0x8 }
+  - { offset: 0x1441D, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin singleInstanceDatabaseMap]', symObjAddr: 0x3608, symBinAddr: 0xF668, symSize: 0xC }
+  - { offset: 0x14451, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin setSingleInstanceDatabaseMap:]', symObjAddr: 0x3614, symBinAddr: 0xF674, symSize: 0x8 }
+  - { offset: 0x1448C, size: 0x8, addend: 0x0, symName: '-[SqflitePlugin .cxx_destruct]', symObjAddr: 0x361C, symBinAddr: 0xF67C, symSize: 0x3C }
 ...

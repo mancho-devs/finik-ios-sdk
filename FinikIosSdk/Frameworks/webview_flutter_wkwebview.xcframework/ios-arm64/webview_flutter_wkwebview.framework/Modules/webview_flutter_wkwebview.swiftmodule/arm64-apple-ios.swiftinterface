@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.3 effective-5.10 (swiftlang-6.3.0.123.5 clang-2100.0.123.102)
-// swift-module-flags: -target arm64-apple-ios13.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name webview_flutter_wkwebview
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3
+// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name webview_flutter_wkwebview
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
 import Darwin
 import Flutter
 import Foundation
@@ -16,22 +16,22 @@ import _SwiftConcurrencyShims
 @_hasMissingDesignatedInitializers open class FlutterAssetManager {
   @objc deinit
 }
-@objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor @preconcurrency public class NavigationDelegateImpl : ObjectiveC.NSObject, WebKit.WKNavigationDelegate {
-  @_Concurrency.MainActor @preconcurrency @objc public func webView(_ webView: WebKit.WKWebView, didFinish navigation: WebKit.WKNavigation!)
-  @_Concurrency.MainActor @preconcurrency @objc public func webView(_ webView: WebKit.WKWebView, didStartProvisionalNavigation navigation: WebKit.WKNavigation!)
-  @_Concurrency.MainActor @preconcurrency @objc public func webView(_ webView: WebKit.WKWebView, didFail navigation: WebKit.WKNavigation!, withError error: any Swift.Error)
-  @_Concurrency.MainActor @preconcurrency @objc public func webView(_ webView: WebKit.WKWebView, didFailProvisionalNavigation navigation: WebKit.WKNavigation!, withError error: any Swift.Error)
-  @_Concurrency.MainActor @preconcurrency @objc public func webViewWebContentProcessDidTerminate(_ webView: WebKit.WKWebView)
-  @_Concurrency.MainActor @preconcurrency @objc public func webView(_ webView: WebKit.WKWebView, decidePolicyFor navigationAction: WebKit.WKNavigationAction, decisionHandler: @escaping @_Concurrency.MainActor (WebKit.WKNavigationActionPolicy) -> Swift.Void)
-  @_Concurrency.MainActor @preconcurrency @objc public func webView(_ webView: WebKit.WKWebView, decidePolicyFor navigationResponse: WebKit.WKNavigationResponse, decisionHandler: @escaping @_Concurrency.MainActor (WebKit.WKNavigationResponsePolicy) -> Swift.Void)
-  @_Concurrency.MainActor @preconcurrency @objc public func webView(_ webView: WebKit.WKWebView, didReceive challenge: Foundation.URLAuthenticationChallenge, completionHandler: @escaping @_Concurrency.MainActor (Foundation.URLSession.AuthChallengeDisposition, Foundation.URLCredential?) -> Swift.Void)
+@objc @_hasMissingDesignatedInitializers @_Concurrency::MainActor @preconcurrency public class NavigationDelegateImpl : ObjectiveC::NSObject, WebKit::WKNavigationDelegate {
+  @_Concurrency::MainActor @preconcurrency @objc public func webView(_ webView: WebKit::WKWebView, didFinish navigation: WebKit::WKNavigation!)
+  @_Concurrency::MainActor @preconcurrency @objc public func webView(_ webView: WebKit::WKWebView, didStartProvisionalNavigation navigation: WebKit::WKNavigation!)
+  @_Concurrency::MainActor @preconcurrency @objc public func webView(_ webView: WebKit::WKWebView, didFail navigation: WebKit::WKNavigation!, withError error: any Swift::Error)
+  @_Concurrency::MainActor @preconcurrency @objc public func webView(_ webView: WebKit::WKWebView, didFailProvisionalNavigation navigation: WebKit::WKNavigation!, withError error: any Swift::Error)
+  @_Concurrency::MainActor @preconcurrency @objc public func webViewWebContentProcessDidTerminate(_ webView: WebKit::WKWebView)
+  @_Concurrency::MainActor @preconcurrency @objc public func webView(_ webView: WebKit::WKWebView, decidePolicyFor navigationAction: WebKit::WKNavigationAction, decisionHandler: @escaping @_Concurrency::MainActor (WebKit::WKNavigationActionPolicy) -> Swift::Void)
+  @_Concurrency::MainActor @preconcurrency @objc public func webView(_ webView: WebKit::WKWebView, decidePolicyFor navigationResponse: WebKit::WKNavigationResponse, decisionHandler: @escaping @_Concurrency::MainActor (WebKit::WKNavigationResponsePolicy) -> Swift::Void)
+  @_Concurrency::MainActor @preconcurrency @objc public func webView(_ webView: WebKit::WKWebView, didReceive challenge: Foundation::URLAuthenticationChallenge, completionHandler: @escaping @_Concurrency::MainActor (Foundation::URLSession.Foundation::AuthChallengeDisposition, Foundation::URLCredential?) -> Swift::Void)
   @objc deinit
 }
-@_hasMissingDesignatedInitializers open class ProxyAPIRegistrar : webview_flutter_wkwebview.WebKitLibraryPigeonProxyApiRegistrar {
+@_hasMissingDesignatedInitializers open class ProxyAPIRegistrar : webview_flutter_wkwebview::WebKitLibraryPigeonProxyApiRegistrar {
   @objc deinit
 }
 @_hasMissingDesignatedInitializers open class WebKitLibraryPigeonProxyApiRegistrar {
-  public var ignoreCallsToDart: Swift.Bool
+  public var ignoreCallsToDart: Swift::Bool
   @objc deinit
 }
 @_hasMissingDesignatedInitializers open class PigeonApiDelegateURLResponse {
@@ -40,14 +40,20 @@ import _SwiftConcurrencyShims
 @_hasMissingDesignatedInitializers open class PigeonApiDelegateWKWebView {
   @objc deinit
 }
-@objc @_hasMissingDesignatedInitializers public class WebViewFlutterPlugin : ObjectiveC.NSObject, Flutter.FlutterPlugin {
-  @objc public static func register(with registrar: any Flutter.FlutterPluginRegistrar)
-  @objc public func detachFromEngine(for registrar: any Flutter.FlutterPluginRegistrar)
+@objc @_hasMissingDesignatedInitializers public class WebViewFlutterPlugin : ObjectiveC::NSObject, Flutter::FlutterPlugin {
+  @objc public static func register(with registrar: any Flutter::FlutterPluginRegistrar)
+  @objc public func detachFromEngine(for registrar: any Flutter::FlutterPluginRegistrar)
   @objc deinit
 }
-@_inheritsConvenienceInitializers @objc(FWFWebViewFlutterWKWebViewExternalAPI) public class FWFWebViewFlutterWKWebViewExternalAPI : ObjectiveC.NSObject {
-  @objc(webViewForIdentifier:withPluginRegistry:) public static func webView(forIdentifier identifier: Swift.Int64, withPluginRegistry registry: any Flutter.FlutterPluginRegistry) -> WebKit.WKWebView?
+extension webview_flutter_wkwebview::WebViewFlutterPlugin : Flutter::FlutterApplicationLifeCycleDelegate, Flutter::FlutterSceneLifeCycleDelegate {
+  @objc dynamic public func applicationWillTerminate(_ application: UIKit::UIApplication)
+  @objc dynamic public func sceneDidDisconnect(_ scene: UIKit::UIScene)
+}
+@_inheritsConvenienceInitializers @objc(FWFWebViewFlutterWKWebViewExternalAPI) public class FWFWebViewFlutterWKWebViewExternalAPI : ObjectiveC::NSObject {
+  @available(*, deprecated, message: "Use webView(forIdentifier:withPluginRegistrar:) instead.")
+  @objc(webViewForIdentifier:withPluginRegistry:) public static func webView(forIdentifier identifier: Swift::Int64, withPluginRegistry registry: any Flutter::FlutterPluginRegistry) -> WebKit::WKWebView?
+  @objc(webViewForIdentifier:withPluginRegistrar:) public static func webView(forIdentifier identifier: Swift::Int64, withPluginRegistrar registrar: any Flutter::FlutterPluginRegistrar) -> WebKit::WKWebView?
   @objc override dynamic public init()
   @objc deinit
 }
-extension webview_flutter_wkwebview.NavigationDelegateImpl : Swift.Sendable {}
+extension webview_flutter_wkwebview::NavigationDelegateImpl : Swift::Sendable {}

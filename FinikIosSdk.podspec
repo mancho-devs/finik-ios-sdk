@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'FinikIosSdk'
-  s.version          = '3.1.10'
+  s.version          = '4.4.2'
   s.summary          = 'Flutter-integrated Finik iOS SDK for seamless payments'
 
   s.description      = <<-DESC
@@ -26,10 +26,10 @@ Pod::Spec.new do |s|
 
 
   s.swift_version    = '5.0'
-  s.ios.deployment_target = '13.0'
+  s.ios.deployment_target = '15.0'
 
   s.source_files = 'FinikIosSdk/Classes/**/*'
   s.vendored_frameworks = 'FinikIosSdk/Frameworks/*'
 
-  s.dependency 'FinikFlutterEngine'
+  s.dependency 'FinikFlutterEngine', '3.50.0'
 end

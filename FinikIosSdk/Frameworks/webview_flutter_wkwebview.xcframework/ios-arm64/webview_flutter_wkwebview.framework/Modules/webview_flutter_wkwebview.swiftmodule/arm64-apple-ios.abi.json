@@ -36,6 +36,23 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "webview_flutter_wkwebview"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "webview_flutter_wkwebview",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Flutter",
         "printedName": "Flutter",
         "declKind": "Import",
@@ -1336,6 +1353,66 @@
               "Override"
             ],
             "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "applicationWillTerminate",
+            "printedName": "applicationWillTerminate(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIApplication",
+                "printedName": "UIKit.UIApplication",
+                "usr": "c:objc(cs)UIApplication"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@webview_flutter_wkwebview@objc(cs)WebViewFlutterPlugin(im)applicationWillTerminate:",
+            "mangledName": "$s25webview_flutter_wkwebview20WebViewFlutterPluginC24applicationWillTerminateyySo13UIApplicationCF",
+            "moduleName": "webview_flutter_wkwebview",
+            "objc_name": "applicationWillTerminate:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "sceneDidDisconnect",
+            "printedName": "sceneDidDisconnect(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIScene",
+                "printedName": "UIKit.UIScene",
+                "usr": "c:objc(cs)UIScene"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@webview_flutter_wkwebview@objc(cs)WebViewFlutterPlugin(im)sceneDidDisconnect:",
+            "mangledName": "$s25webview_flutter_wkwebview20WebViewFlutterPluginC18sceneDidDisconnectyySo7UISceneCF",
+            "moduleName": "webview_flutter_wkwebview",
+            "objc_name": "sceneDidDisconnect:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Class",
@@ -1476,7 +1553,55 @@
             "mangledName": "$s25webview_flutter_wkwebview022FWFWebViewFlutterWKWebE11ExternalAPIC03webE013forIdentifier18withPluginRegistrySo0gE0CSgs5Int64V_So0fnO0_ptFZ",
             "moduleName": "webview_flutter_wkwebview",
             "static": true,
+            "deprecated": true,
             "objc_name": "webViewForIdentifier:withPluginRegistry:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "Available",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "webView",
+            "printedName": "webView(forIdentifier:withPluginRegistrar:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "WebKit.WKWebView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WKWebView",
+                    "printedName": "WebKit.WKWebView",
+                    "usr": "c:objc(cs)WKWebView"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int64",
+                "printedName": "Swift.Int64",
+                "usr": "s:s5Int64V"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FlutterPluginRegistrar",
+                "printedName": "any Flutter.FlutterPluginRegistrar",
+                "usr": "c:objc(pl)FlutterPluginRegistrar"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@webview_flutter_wkwebview@objc(cs)FWFWebViewFlutterWKWebViewExternalAPI(cm)webViewForIdentifier:withPluginRegistrar:",
+            "mangledName": "$s25webview_flutter_wkwebview022FWFWebViewFlutterWKWebE11ExternalAPIC03webE013forIdentifier19withPluginRegistrarSo0gE0CSgs5Int64V_So0fnO0_ptFZ",
+            "moduleName": "webview_flutter_wkwebview",
+            "static": true,
+            "objc_name": "webViewForIdentifier:withPluginRegistrar:",
             "declAttributes": [
               "Final",
               "AccessControl",
@@ -1608,611 +1733,611 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 2303,
+      "offset": 2492,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 4751,
+      "offset": 4940,
       "length": 5,
       "value": "65536"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "StringLiteral",
-      "offset": 4805,
+      "offset": 4994,
       "length": 36,
       "value": "\"WebKitLibraryPigeonInstanceManager\""
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "BooleanLiteral",
-      "offset": 25392,
+      "offset": 25827,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 50780,
+      "offset": 51882,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 50904,
+      "offset": 52006,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51067,
+      "offset": 52169,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51251,
+      "offset": 52353,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51510,
+      "offset": 52626,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51640,
+      "offset": 52756,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51767,
+      "offset": 52883,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51897,
+      "offset": 53013,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 51966,
+      "offset": 53082,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 52435,
+      "offset": 53565,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 52591,
+      "offset": 53721,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 52857,
-      "length": 1,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 53057,
-      "length": 1,
-      "value": "3"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 53330,
-      "length": 1,
-      "value": "4"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 53399,
-      "length": 1,
-      "value": "5"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 53769,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 53918,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
       "offset": 53987,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 54253,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54348,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54443,
-      "length": 1,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54521,
+      "offset": 54187,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 54783,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54830,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54873,
-      "length": 1,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54946,
-      "length": 1,
-      "value": "3"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 54996,
+      "offset": 54460,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55050,
+      "offset": 54529,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55101,
-      "length": 1,
-      "value": "6"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 55158,
-      "length": 1,
-      "value": "7"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 55439,
+      "offset": 54913,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55486,
+      "offset": 55062,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55543,
+      "offset": 55131,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55829,
+      "offset": 55411,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55876,
+      "offset": 55506,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 55933,
+      "offset": 55601,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 56218,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 56320,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 56442,
-      "length": 1,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
-      "kind": "IntegerLiteral",
-      "offset": 56521,
+      "offset": 55679,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 56631,
+      "offset": 55955,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 56002,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 56045,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 56118,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 56168,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 56774,
+      "offset": 56222,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 56859,
+      "offset": 56273,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 56950,
+      "offset": 56330,
       "length": 1,
       "value": "7"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57024,
+      "offset": 56625,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 56672,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 56729,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57029,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57076,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57133,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57432,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57534,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57656,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57735,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57845,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 57988,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 58073,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 58164,
+      "length": 1,
+      "value": "7"
+    },
+    {
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 58238,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57148,
+      "offset": 58362,
       "length": 1,
       "value": "9"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57237,
+      "offset": 58451,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57360,
+      "offset": 58574,
       "length": 2,
       "value": "11"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57436,
+      "offset": 58650,
       "length": 2,
       "value": "12"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57520,
+      "offset": 58734,
       "length": 2,
       "value": "13"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57590,
+      "offset": 58804,
       "length": 2,
       "value": "14"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57804,
+      "offset": 59032,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57863,
+      "offset": 59091,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 57943,
+      "offset": 59171,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58000,
+      "offset": 59228,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58063,
+      "offset": 59291,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58146,
+      "offset": 59374,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58215,
+      "offset": 59443,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58460,
+      "offset": 59702,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58527,
+      "offset": 59769,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58610,
+      "offset": 59852,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58865,
+      "offset": 60121,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 58962,
+      "offset": 60218,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59029,
+      "offset": 60285,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59098,
+      "offset": 60354,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59375,
+      "offset": 60645,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59517,
+      "offset": 60787,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59591,
+      "offset": 60861,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59756,
+      "offset": 61026,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 59825,
+      "offset": 61095,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60067,
+      "offset": 61351,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60150,
+      "offset": 61434,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60226,
+      "offset": 61510,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60416,
+      "offset": 61700,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60657,
+      "offset": 61955,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60796,
+      "offset": 62094,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60881,
+      "offset": 62179,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 60969,
+      "offset": 62267,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 61052,
+      "offset": 62350,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 61142,
+      "offset": 62440,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 61214,
+      "offset": 62512,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 61288,
+      "offset": 62586,
       "length": 1,
       "value": "7"
     },
     {
-      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.23.5\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
+      "filePath": "\/Users\/k.asanov\/.pub-cache\/hosted\/pub.dev\/webview_flutter_wkwebview-3.26.2\/darwin\/webview_flutter_wkwebview\/Sources\/webview_flutter_wkwebview\/WebKitLibrary.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 61357,
+      "offset": 62655,
       "length": 1,
       "value": "8"
     }
