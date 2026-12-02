@@ -1,11 +1,195 @@
 {
   "object" : {
     "artifacts" : [
+      {
+        "kind" : {
+          "xcframework" : {
 
+          }
+        },
+        "packageRef" : {
+          "identity" : "finik-ios-sdk",
+          "kind" : "root",
+          "location" : "/Users/k.asanov/Projects/finik-ios-sdk",
+          "name" : "finik-ios-sdk"
+        },
+        "path" : "/Users/k.asanov/Projects/finik-ios-sdk/FinikIosSdk/Frameworks/sqflite_darwin.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "sqflite_darwin"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "finik-ios-sdk",
+          "kind" : "root",
+          "location" : "/Users/k.asanov/Projects/finik-ios-sdk",
+          "name" : "finik-ios-sdk"
+        },
+        "path" : "/Users/k.asanov/Projects/finik-ios-sdk/FinikIosSdk/Frameworks/objective_c.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "objective_c"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "finik-ios-sdk",
+          "kind" : "root",
+          "location" : "/Users/k.asanov/Projects/finik-ios-sdk",
+          "name" : "finik-ios-sdk"
+        },
+        "path" : "/Users/k.asanov/Projects/finik-ios-sdk/FinikIosSdk/Frameworks/connectivity_plus.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "connectivity_plus"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "finik-ios-sdk",
+          "kind" : "root",
+          "location" : "/Users/k.asanov/Projects/finik-ios-sdk",
+          "name" : "finik-ios-sdk"
+        },
+        "path" : "/Users/k.asanov/Projects/finik-ios-sdk/FinikIosSdk/Frameworks/FlutterPluginRegistrant.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "FlutterPluginRegistrant"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "finik-ios-sdk",
+          "kind" : "root",
+          "location" : "/Users/k.asanov/Projects/finik-ios-sdk",
+          "name" : "finik-ios-sdk"
+        },
+        "path" : "/Users/k.asanov/Projects/finik-ios-sdk/.build/artifacts/finik-ios-sdk/Flutter/Flutter.xcframework",
+        "source" : {
+          "checksum" : "22d4b68f7d87bbb570f0297e2c81a681df765b30e07ba908a5c8c77c2aee5e7e",
+          "type" : "remote",
+          "url" : "https://storage.googleapis.com/flutter_infra_release/flutter/371f77202a73e8dff57a8b3bff75bca55c090aee/ios-release/artifacts.zip"
+        },
+        "targetName" : "Flutter"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "finik-ios-sdk",
+          "kind" : "root",
+          "location" : "/Users/k.asanov/Projects/finik-ios-sdk",
+          "name" : "finik-ios-sdk"
+        },
+        "path" : "/Users/k.asanov/Projects/finik-ios-sdk/FinikIosSdk/Frameworks/App.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "App"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "finik-ios-sdk",
+          "kind" : "root",
+          "location" : "/Users/k.asanov/Projects/finik-ios-sdk",
+          "name" : "finik-ios-sdk"
+        },
+        "path" : "/Users/k.asanov/Projects/finik-ios-sdk/FinikIosSdk/Frameworks/url_launcher_ios.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "url_launcher_ios"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "finik-ios-sdk",
+          "kind" : "root",
+          "location" : "/Users/k.asanov/Projects/finik-ios-sdk",
+          "name" : "finik-ios-sdk"
+        },
+        "path" : "/Users/k.asanov/Projects/finik-ios-sdk/FinikIosSdk/Frameworks/device_info_plus.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "device_info_plus"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "finik-ios-sdk",
+          "kind" : "root",
+          "location" : "/Users/k.asanov/Projects/finik-ios-sdk",
+          "name" : "finik-ios-sdk"
+        },
+        "path" : "/Users/k.asanov/Projects/finik-ios-sdk/FinikIosSdk/Frameworks/webview_flutter_wkwebview.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "webview_flutter_wkwebview"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "finik-ios-sdk",
+          "kind" : "root",
+          "location" : "/Users/k.asanov/Projects/finik-ios-sdk",
+          "name" : "finik-ios-sdk"
+        },
+        "path" : "/Users/k.asanov/Projects/finik-ios-sdk/FinikIosSdk/Frameworks/share_plus.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "share_plus"
+      }
     ],
     "dependencies" : [
 
+    ],
+    "prebuilts" : [
+
     ]
   },
-  "version" : 6
+  "version" : 7
 }
