@@ -16,35 +16,48 @@ modules via `.xcframework`.
 To run the example:
 
 1. Clone the repo
-2. Run pod install in Example/ directory
+2. Open `Example/FinikIosSdk.xcodeproj` (the SDK is linked as a local Swift package, Xcode resolves it automatically)
 3. Run on a real device (simulator is not supported with Flutter release xcframework)
 
 ## Getting Started
 
-### 🔧 Installation
+### 🔧 Installation (Swift Package Manager)
 
-Add this line to your Podfile:
-
-```ruby
-pod 'FinikIosSdk', '~> "LASTEST_VERSION"'
-```
-
-## Ensure you are using dynamic frameworks:
+In Xcode: **File → Add Package Dependencies…**, enter the repository URL and pick the latest version:
 
 ```
-target 'YOUR_PROJECT_NAME' do
-    use_frameworks!
-    # Pods for YOUR_PROJECT_NAME
-end
+https://github.com/mancho-devs/finik-ios-sdk
 ```
 
-## Enable Flutter post-install step (if you integrate a Flutter module):
+Then add the `FinikIosSdk` library to your app target.
 
+Or, in a `Package.swift`:
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/mancho-devs/finik-ios-sdk", from: "LATEST_VERSION")
+],
+targets: [
+    .target(name: "YourApp", dependencies: [
+        .product(name: "FinikIosSdk", package: "finik-ios-sdk")
+    ])
+]
 ```
-post_install do |installer|
-  flutter_post_install(installer) if defined?(flutter_post_install)
-end
-```
+
+The Flutter engine is downloaded automatically from Google's official storage during package resolution
+(~130 MB, only on first resolve).
+
+> **Note:** your app must not contain another Flutter engine (e.g. your own Flutter module of a different version),
+> otherwise the two engines will conflict.
+
+### Migrating from CocoaPods
+
+CocoaPods trunk became read-only on December 2, 2026, so new SDK versions are distributed via Swift Package Manager
+only. Versions up to `3.1.10` remain installable from CocoaPods.
+
+1. Remove `pod 'FinikIosSdk'` from your `Podfile` and run `pod install`
+2. Add the package as described above
+3. Raise your deployment target to iOS 15.0
 
 ## Screenshots
 
@@ -202,7 +215,7 @@ CreateItemHandlerWidget(
     maxAvailableAmount: 1000.0,
     startDate: DateComponents(year: 2025, month: 7, day: 1),
     endDate: DateComponents(year: 2025, month: 12, day: 31),
-    mcc: 'YOUR_MERCHANT_CATEGORY_CODE',
+    mcc: "YOUR_MERCHANT_CATEGORY_CODE",
     visibilityType: VisibilityType.PRIVATE,
     actionLabelType: ActionLabelType.BUY,
     requiredFields: [
@@ -241,7 +254,8 @@ GetItemHandlerWidget(
 
 ## Requirements
 
-- iOS 13.0 or later
+- iOS 15.0 or later
+- Xcode 15 or later
 
 ## 🙋‍♂️ Contributing
 
